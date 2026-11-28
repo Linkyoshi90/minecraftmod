@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": ["S", "B", "G"],
+  "key": {
+    "S": { "item": "minecraft:slime_ball" },
+    "B": { "item": "minecraft:glass_bottle" },
+    "G": { "item": "minecraft:glowstone_dust" }
+  },
+  "result": { "id": "harmontide:swelling_draught", "count": 1 }
+}

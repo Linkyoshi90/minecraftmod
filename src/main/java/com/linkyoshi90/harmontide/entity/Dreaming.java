@@ -131,7 +131,8 @@ public final class Dreaming {
         if (player.getRandom().nextInt(ODDS) != 0) return;
         AbstractMonsterGirl source = nearest(level, player);
         if (source == null) return;
-        if (player.getRandom().nextBoolean() && Condom.allows(source, player)) beginChase(level, player, source);
+        if (Play.locked(player)) beginMine(level, player, source);
+        else if (player.getRandom().nextBoolean() && Condom.allows(source, player)) beginChase(level, player, source);
         else beginMine(level, player, source);
     }
 
@@ -277,7 +278,7 @@ public final class Dreaming {
         bare(girl);
         if (girl instanceof Bonded bonded) bonded.blushFor(WAKE + 40);
         pay(player, girl);
-        player.displayClientMessage(Component.translatable("message.harmontide.dream.caught", girl.getDisplayName(), sessionPaid(player)).withStyle(ChatFormatting.LIGHT_PURPLE), false);
+        player.displayClientMessage(Component.translatable(Condom.line(girl, player, "message.harmontide.dream.caught"), girl.getDisplayName(), sessionPaid(player)).withStyle(ChatFormatting.LIGHT_PURPLE), false);
     }
 
     private static void stepAct(MinecraftServer server, ServerPlayer player, Session session) {
@@ -411,7 +412,7 @@ public final class Dreaming {
         AbstractMonsterGirl best = null;
         double bestDist = Double.MAX_VALUE;
         for (AbstractMonsterGirl girl : level.getEntitiesOfClass(AbstractMonsterGirl.class, player.getBoundingBox().inflate(DreamVisits.RANGE),
-                g -> DreamVisits.VISITORS.contains(g.getSpecies()) && Nsfw.adult(g, player) && !g.getPersistentData().getBoolean(COPY) && !NpcSex.active(g))) {
+                g -> DreamVisits.VISITORS.contains(g.getSpecies()) && Nsfw.adult(g, player) && !g.getPersistentData().getBoolean(COPY) && !Play.busy(g) && !NpcSex.active(g) && !com.linkyoshi90.harmontide.entity.ai.ShareBedGoal.offeringOral(g))) {
             double dist = girl.distanceToSqr(player);
             if (dist < bestDist) {
                 bestDist = dist;

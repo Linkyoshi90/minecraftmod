@@ -178,12 +178,13 @@ public final class WildEncounter {
     }
 
     private static boolean eligible(Mob mob, Player player) {
-        return Nsfw.on() && player instanceof ServerPlayer && !player.isSpectator() && !player.isCreative() && player.isAlive()
+        return Nsfw.on() && player instanceof ServerPlayer && !Play.locked(player) && !player.isSpectator() && !player.isCreative() && player.isAlive()
                 && open(mob, player) && Condom.allows(mob, player);
     }
 
     private static boolean busy(Mob mob) {
-        if (MorningOral.pending(mob) || MorningOral.posing(mob) || Breastfeed.active(mob) || Group.active(mob) || Bathing.active(mob) || Dreaming.active(mob) || NpcSex.active(mob) || Encounters.of(mob) != null) return true;
+        if (Play.busy(mob)) return true;
+        if (MorningOral.pending(mob) || MorningOral.posing(mob) || Breastfeed.active(mob) || Group.active(mob) || Bathing.active(mob) || Dreaming.active(mob) || NpcSex.active(mob) || Encounters.of(mob) != null || com.linkyoshi90.harmontide.entity.ai.ShareBedGoal.offeringOral(mob)) return true;
         if (mob instanceof Bonded bonded && bonded.getGestation().getSharingWith() != null) return true;
         if (mob instanceof AbstractMonsterGirl girl) {
             if (Courtship.snaring(girl)) return true;
@@ -209,7 +210,7 @@ public final class WildEncounter {
         double dz = player.getZ() - mob.getZ();
         session.yaw = (float) (Mth.atan2(dz, dx) * Mth.RAD_TO_DEG) - 90.0F;
         if (mob instanceof Bonded bonded) bonded.blushFor(TACKLE + SCENE + 40);
-        player.displayClientMessage(Component.translatable("message.harmontide.wild_encounter", mob.getDisplayName())
+        player.displayClientMessage(Component.translatable(Condom.line(mob, player, "message.harmontide.wild_encounter"), mob.getDisplayName())
                 .withStyle(ChatFormatting.LIGHT_PURPLE), false);
         level.sendParticles(ParticleTypes.HEART, mob.getX(), mob.getEyeY() + 0.2, mob.getZ(), 4, 0.2, 0.1, 0.2, 0.0);
     }
@@ -310,7 +311,7 @@ public final class WildEncounter {
                     .withStyle(ChatFormatting.LIGHT_PURPLE), false);
         }
         level.sendParticles(ParticleTypes.HEART, mob.getX(), mob.getY() + mob.getBbHeight() + 0.3, mob.getZ(), 6, 0.3, 0.2, 0.3, 0.0);
-        player.displayClientMessage(Component.translatable("message.harmontide.wild_encounter.done", mob.getDisplayName())
+        player.displayClientMessage(Component.translatable(Condom.line(mob, player, "message.harmontide.wild_encounter.done"), mob.getDisplayName())
                 .withStyle(ChatFormatting.LIGHT_PURPLE), false);
     }
 

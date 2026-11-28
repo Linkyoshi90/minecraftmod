@@ -116,6 +116,10 @@ public final class Nsfw {
         boolean allowed = kind == Kind.BED || kind == Kind.MORNING
                 ? on() && adult(mob, player) && Condom.allows(mob, player) : close(mob, player);
         if (!allowed) return null;
+        if ((kind == Kind.BED || kind == Kind.MORNING) && Condom.grownOffspring(mob, player) && !man(mob)) {
+            String which = kind == Kind.BED ? "nsfw_kin_bed" : "nsfw_kin_morning";
+            return "message.harmontide." + which + "." + mob.getRandom().nextInt(3);
+        }
         return "message.harmontide." + kind.key + "." + mob.getRandom().nextInt(kind.lines);
     }
 
@@ -150,6 +154,7 @@ public final class Nsfw {
     }
 
     public static boolean rock(ServerLevel level, Mob mob, Player player, Vec3 spot, float yaw, @Nullable BlockPos bed) {
+        if (Play.locked(player)) return false;
         if (!on() || !adult(mob, player) || !Condom.allows(mob, player)) return false;
         if (bipedal(mob)) kneel(level, mob, spot, yaw, bed);
         else if (quadruped(mob)) sitBack(level, mob, spot, yaw, bed);

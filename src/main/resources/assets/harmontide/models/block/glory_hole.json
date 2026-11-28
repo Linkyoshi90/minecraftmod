@@ -1,0 +1,21 @@
+{
+  "textures": {
+    "particle": "minecraft:block/stone_bricks",
+    "stone": "minecraft:block/stone_bricks",
+    "front": "minecraft:block/stone"
+  },
+  "elements": [
+    {
+      "from": [0, 0, 4],
+      "to": [16, 16, 12],
+      "faces": {
+        "north": { "texture": "#front" },
+        "south": { "texture": "#stone" },
+        "east": { "texture": "#stone" },
+        "west": { "texture": "#stone" },
+        "up": { "texture": "#stone" },
+        "down": { "texture": "#stone" }
+      }
+    }
+  ]
+}

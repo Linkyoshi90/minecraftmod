@@ -1214,6 +1214,10 @@ public class Interior extends SavedData {
         LeviathanEvent event = LeviathanEvent.get(level.getServer().overworld());
         if (event.phase != LeviathanEvent.LANDED || event.run != run.id) return;
         if (LeviathanEvent.nsfwEntry() && !toucher.isSpectator() && inside(level)) {
+            if (com.linkyoshi90.harmontide.entity.Play.locked(toucher)) {
+                reward(level, pos, toucher, false);
+                return;
+            }
             if (!HUMPS.isEmpty()) return;
             beginHump(level, pos, r, toucher);
             return;

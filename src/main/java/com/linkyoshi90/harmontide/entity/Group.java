@@ -33,8 +33,10 @@ import java.util.UUID;
 /**
  * Sometimes a second grown girl joins a bed scene. One keeps the body's own ride ({@link Nsfw#rock}).
  * The other sits over his face. After one round they trade places and stay that way.
- * A mother and her grown daughter may share it, and they say so. A grown daughter still needs a condom
- * and does not conceive from being the guest. The young, the men, and anyone of childlike height stay out.
+ * A mother and her grown daughter may share it, and they say so. If either girl is his grown daughter
+ * and they are not mother and daughter, the join and the trade still say that the taboo has her.
+ * A grown daughter still needs a condom and does not conceive from being the guest.
+ * The young, the men, and anyone of childlike height stay out.
  * Nobody is jealous, and nobody is sent away. The rolls stay off on the game-test server.
  */
 @EventBusSubscriber(modid = HarmontideMod.MODID)
@@ -250,13 +252,14 @@ public final class Group {
 
     /** Grown, close, and free. A daughter of his needs a condom in hand. Men and the young fail {@link Nsfw#close}. */
     private static boolean welcome(Mob mob, Mob rider, ServerPlayer player) {
+        if (Play.locked(player) || Play.busy(mob)) return false;
         if (mob == rider || !mob.isAlive() || mob.isBaby() || mob.isPassenger() || mob.isSleeping()) return false;
         if (mob.getTarget() != null) return false;
         if (!(mob instanceof Bonded bonded) || bonded.isOrderedToSit()) return false;
         if (bonded.getGestation().getSharingWith() != null) return false;
         if (Orders.holdsPlace(mob) || active(mob)) return false;
         if (!Nsfw.close(mob, player)) return false;
-        if (WildEncounter.active(mob) || Breastfeed.active(mob) || Horniness.active(mob) || Bathing.active(mob) || Dreaming.active(mob) || NpcSex.active(mob)) return false;
+        if (WildEncounter.active(mob) || Breastfeed.active(mob) || Horniness.active(mob) || Bathing.active(mob) || Dreaming.active(mob) || NpcSex.active(mob) || com.linkyoshi90.harmontide.entity.ai.ShareBedGoal.offeringOral(mob)) return false;
         if (MorningOral.posing(mob) || MorningOral.pending(mob)) return false;
         if (Nsfw.kneeling(mob) || Nsfw.sittingBack(mob) || Nsfw.coupling(mob) || Nsfw.standing(mob)) return false;
         return !working(mob);
@@ -292,9 +295,11 @@ public final class Group {
         }
         Mob mother = motherOf(rider, guest);
         MutableComponent line;
-        if (mother == null) line = Component.translatable("message.harmontide.group.join", guest.getDisplayName(), rider.getDisplayName());
-        else if (mother == rider) line = Component.translatable("message.harmontide.group.kin.daughter", rider.getDisplayName(), guest.getDisplayName());
-        else line = Component.translatable("message.harmontide.group.kin.mother", guest.getDisplayName(), rider.getDisplayName());
+        if (mother == rider) line = Component.translatable("message.harmontide.group.kin.daughter", rider.getDisplayName(), guest.getDisplayName());
+        else if (mother != null) line = Component.translatable("message.harmontide.group.kin.mother", guest.getDisplayName(), rider.getDisplayName());
+        else if (Condom.kin(guest, player) || Condom.kin(rider, player)) {
+            line = Component.translatable("message.harmontide.group.kin.join", guest.getDisplayName(), rider.getDisplayName());
+        } else line = Component.translatable("message.harmontide.group.join", guest.getDisplayName(), rider.getDisplayName());
         player.displayClientMessage(line.withStyle(ChatFormatting.LIGHT_PURPLE), false);
         level.sendParticles(ParticleTypes.HEART, guest.getX(), guest.getEyeY(), guest.getZ(), 5, 0.25, 0.15, 0.25, 0.0);
     }
@@ -302,7 +307,9 @@ public final class Group {
     private static void switched(ServerPlayer player, Mob rider, Mob guest, Session session) {
         if (rider instanceof Bonded bonded) bonded.addAffection(player, 2);
         if (guest instanceof Bonded bonded) bonded.addAffection(player, 2);
-        String key = session.kin ? "message.harmontide.group.kin.switch" : "message.harmontide.group.switch";
+        String key = session.kin ? "message.harmontide.group.kin.switch"
+                : Condom.kin(guest, player) || Condom.kin(rider, player) ? "message.harmontide.group.kin.swap"
+                : "message.harmontide.group.switch";
         player.displayClientMessage(Component.translatable(key, guest.getDisplayName(), rider.getDisplayName()).withStyle(ChatFormatting.LIGHT_PURPLE), false);
     }
 
@@ -401,6 +408,22 @@ public final class Group {
     @Nullable
     private static Mob mob(ServerLevel level, UUID id) {
         return level.getEntity(id) instanceof Mob mob ? mob : null;
+    }
+
+    /** The one who bore or nursed the other, if either did. */
+    @Nullable
+    static Mob kinMother(Mob a, Mob b) {
+        return motherOf(a, b);
+    }
+
+    /** The same father, and neither bore the other. Men stay on the ordinary lines. */
+    static boolean sisters(Mob a, Mob b) {
+        if (a == null || b == null || a == b || motherOf(a, b) != null) return false;
+        if (!(a instanceof Bonded ba) || !(b instanceof Bonded bb)) return false;
+        if (Nsfw.man(a) || Nsfw.man(b)) return false;
+        UUID fa = ba.getFather();
+        UUID fb = bb.getFather();
+        return fa != null && fa.equals(fb);
     }
 
     @Nullable

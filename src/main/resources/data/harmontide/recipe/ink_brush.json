@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": ["I", "F", "S"],
+  "key": {
+    "I": { "item": "minecraft:ink_sac" },
+    "F": { "item": "minecraft:feather" },
+    "S": { "item": "minecraft:stick" }
+  },
+  "result": { "id": "harmontide:ink_brush", "count": 1 }
+}

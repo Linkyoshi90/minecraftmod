@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": ["RRR", "PPP", "S S"],
+  "key": {
+    "R": { "item": "minecraft:red_wool" },
+    "P": { "tag": "minecraft:planks" },
+    "S": { "item": "minecraft:stick" }
+  },
+  "result": { "id": "harmontide:stage", "count": 1 }
+}

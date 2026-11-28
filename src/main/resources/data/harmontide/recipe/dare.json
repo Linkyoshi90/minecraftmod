@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [" F ", "GNG", " F "],
+  "key": {
+    "F": { "item": "minecraft:feather" },
+    "G": { "item": "minecraft:gold_nugget" },
+    "N": { "item": "minecraft:red_dye" }
+  },
+  "result": { "id": "harmontide:dare", "count": 1 }
+}

@@ -119,6 +119,26 @@ public final class ModBlocks {
             com.linkyoshi90.harmontide.block.CradleBlock::new,
             BlockBehaviour.Properties.of().mapColor(MapColor.WOOD).strength(1.0F).sound(SoundType.WOOD).noOcclusion());
 
+    /** Adult furniture. It is only a scene while the adult option is on (block/PlayBlocks). */
+    public static final DeferredBlock<com.linkyoshi90.harmontide.block.PlayBlocks.Pillory> PILLORY = BLOCKS.registerBlock("pillory",
+            com.linkyoshi90.harmontide.block.PlayBlocks.Pillory::new,
+            BlockBehaviour.Properties.of().mapColor(MapColor.WOOD).strength(2.0F).sound(SoundType.WOOD).noOcclusion());
+    public static final DeferredBlock<com.linkyoshi90.harmontide.block.PlayBlocks.Bench> SPANKING_BENCH = BLOCKS.registerBlock("spanking_bench",
+            com.linkyoshi90.harmontide.block.PlayBlocks.Bench::new,
+            BlockBehaviour.Properties.of().mapColor(MapColor.WOOD).strength(2.0F).sound(SoundType.WOOD).noOcclusion());
+    public static final DeferredBlock<com.linkyoshi90.harmontide.block.PlayBlocks.Glory> GLORY_HOLE = BLOCKS.registerBlock("glory_hole",
+            com.linkyoshi90.harmontide.block.PlayBlocks.Glory::new,
+            BlockBehaviour.Properties.of().mapColor(MapColor.STONE).strength(2.5F).sound(SoundType.STONE).noOcclusion().requiresCorrectToolForDrops());
+    public static final DeferredBlock<com.linkyoshi90.harmontide.block.PlayBlocks.Exam> EXAM_TABLE = BLOCKS.registerBlock("exam_table",
+            com.linkyoshi90.harmontide.block.PlayBlocks.Exam::new,
+            BlockBehaviour.Properties.of().mapColor(MapColor.METAL).strength(2.5F).sound(SoundType.METAL).noOcclusion().requiresCorrectToolForDrops());
+    public static final DeferredBlock<com.linkyoshi90.harmontide.block.PlayBlocks.Chest> TOY_CHEST = BLOCKS.registerBlock("toy_chest",
+            com.linkyoshi90.harmontide.block.PlayBlocks.Chest::new,
+            BlockBehaviour.Properties.of().mapColor(MapColor.WOOD).strength(2.0F).sound(SoundType.WOOD).noOcclusion());
+    public static final DeferredBlock<com.linkyoshi90.harmontide.block.PlayBlocks.Stage> STAGE = BLOCKS.registerBlock("stage",
+            com.linkyoshi90.harmontide.block.PlayBlocks.Stage::new,
+            BlockBehaviour.Properties.of().mapColor(MapColor.WOOD).strength(2.0F).sound(SoundType.WOOD).noOcclusion());
+
     /** The nectar fluid's block (see ModFluids). */
     public static final DeferredBlock<net.minecraft.world.level.block.LiquidBlock> NECTAR = BLOCKS.register("nectar",
             () -> new net.minecraft.world.level.block.LiquidBlock(ModFluids.NECTAR.get(),

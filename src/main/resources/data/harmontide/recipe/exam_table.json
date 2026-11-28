@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": ["WWW", "III", "S S"],
+  "key": {
+    "W": { "item": "minecraft:white_wool" },
+    "I": { "item": "minecraft:iron_ingot" },
+    "S": { "item": "minecraft:stick" }
+  },
+  "result": { "id": "harmontide:exam_table", "count": 1 }
+}

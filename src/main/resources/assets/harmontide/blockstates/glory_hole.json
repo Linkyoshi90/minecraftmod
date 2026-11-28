@@ -1,0 +1,8 @@
+{
+  "variants": {
+    "facing=north": { "model": "harmontide:block/glory_hole", "y": 0 },
+    "facing=east": { "model": "harmontide:block/glory_hole", "y": 90 },
+    "facing=south": { "model": "harmontide:block/glory_hole", "y": 180 },
+    "facing=west": { "model": "harmontide:block/glory_hole", "y": 270 }
+  }
+}

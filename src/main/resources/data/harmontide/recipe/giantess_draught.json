@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [" D ", "GAG", " G "],
+  "key": {
+    "D": { "item": "minecraft:dragon_breath" },
+    "G": { "item": "minecraft:gold_ingot" },
+    "A": { "item": "minecraft:apple" }
+  },
+  "result": { "id": "harmontide:giantess_draught", "count": 1 }
+}

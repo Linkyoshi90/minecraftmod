@@ -1,0 +1,8 @@
+{
+  "variants": {
+    "facing=north": { "model": "harmontide:block/pillory", "y": 0 },
+    "facing=east": { "model": "harmontide:block/pillory", "y": 90 },
+    "facing=south": { "model": "harmontide:block/pillory", "y": 180 },
+    "facing=west": { "model": "harmontide:block/pillory", "y": 270 }
+  }
+}

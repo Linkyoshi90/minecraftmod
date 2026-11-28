@@ -1,0 +1,8 @@
+{
+  "variants": {
+    "facing=north": { "model": "harmontide:block/toy_chest", "y": 0 },
+    "facing=east": { "model": "harmontide:block/toy_chest", "y": 90 },
+    "facing=south": { "model": "harmontide:block/toy_chest", "y": 180 },
+    "facing=west": { "model": "harmontide:block/toy_chest", "y": 270 }
+  }
+}

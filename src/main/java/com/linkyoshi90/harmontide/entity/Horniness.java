@@ -156,7 +156,7 @@ public final class Horniness {
         SCENES.put(mob.getUUID(), new Scene(player.getUUID(), new Vec3(player.getX(), player.getY(), player.getZ()), out, girlYaw, hisYaw));
         mob.getPersistentData().putLong(NEXT, level.getGameTime() + SCENE + COOLDOWN_YES);
         stand(mob);
-        player.displayClientMessage(Component.translatable("message.harmontide.season.stand", mob.getDisplayName()).withStyle(ChatFormatting.LIGHT_PURPLE), false);
+        player.displayClientMessage(Component.translatable(Condom.line(mob, player, "message.harmontide.season.stand"), mob.getDisplayName()).withStyle(ChatFormatting.LIGHT_PURPLE), false);
         level.sendParticles(ParticleTypes.HEART, mob.getX(), mob.getEyeY() + 0.2, mob.getZ(), 6, 0.3, 0.2, 0.3, 0.0);
         if (mob instanceof Bonded bonded) bonded.blushFor(SCENE + 40);
     }
@@ -191,7 +191,7 @@ public final class Horniness {
             if (slow != null && slow.getAmplifier() == 3 && slow.getDuration() <= 15) player.removeEffect(MobEffects.MOVEMENT_SLOWDOWN);
         }
         if (!finished || mob == null || player == null || !(mob.level() instanceof ServerLevel level)) return;
-        player.displayClientMessage(Component.translatable("message.harmontide.season.done", mob.getDisplayName()).withStyle(ChatFormatting.LIGHT_PURPLE), false);
+        player.displayClientMessage(Component.translatable(Condom.line(mob, player, "message.harmontide.season.done"), mob.getDisplayName()).withStyle(ChatFormatting.LIGHT_PURPLE), false);
         if (mob instanceof Bonded bonded) bonded.addAffection(player, 6);
         boolean daughter = Condom.grownOffspring(mob, player);
         if (daughter) {
@@ -215,13 +215,14 @@ public final class Horniness {
     }
 
     private static boolean ready(Mob mob, Player player) {
-        return player != null && !player.isSpectator() && player.isAlive() && !player.isSleeping() && !mob.isPassenger() && !player.isPassenger()
+        return player != null && !Play.locked(player) && !player.isSpectator() && player.isAlive() && !player.isSleeping() && !mob.isPassenger() && !player.isPassenger()
                 && !HandMilking.isOpen(player) && Nsfw.close(mob, player) && MatingSeason.inSeason(mob) && !busy(mob);
     }
 
     private static boolean busy(Mob mob) {
+        if (Play.busy(mob)) return true;
         if (mob.isSleeping() || mob.getTarget() != null || mob.isPassenger()) return true;
-        if (WildEncounter.active(mob) || Breastfeed.active(mob) || MorningOral.posing(mob) || MorningOral.pending(mob) || Group.active(mob) || Bathing.active(mob) || Dreaming.active(mob) || NpcSex.active(mob)) return true;
+        if (WildEncounter.active(mob) || Breastfeed.active(mob) || MorningOral.posing(mob) || MorningOral.pending(mob) || Group.active(mob) || Bathing.active(mob) || Dreaming.active(mob) || NpcSex.active(mob) || com.linkyoshi90.harmontide.entity.ai.ShareBedGoal.offeringOral(mob)) return true;
         if (Nsfw.kneeling(mob) || Nsfw.sittingBack(mob) || Nsfw.coupling(mob)) return true;
         if (mob instanceof AbstractMonsterGirl girl) {
             AbstractMonsterGirl.Action action = girl.getAction();

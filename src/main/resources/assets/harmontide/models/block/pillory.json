@@ -1,0 +1,21 @@
+{
+  "textures": {
+    "particle": "minecraft:block/oak_planks",
+    "wood": "minecraft:block/oak_planks",
+    "front": "minecraft:block/iron_block"
+  },
+  "elements": [
+    {
+      "from": [2, 0, 4],
+      "to": [14, 16, 12],
+      "faces": {
+        "north": { "texture": "#front" },
+        "south": { "texture": "#wood" },
+        "east": { "texture": "#wood" },
+        "west": { "texture": "#wood" },
+        "up": { "texture": "#wood" },
+        "down": { "texture": "#wood" }
+      }
+    }
+  ]
+}

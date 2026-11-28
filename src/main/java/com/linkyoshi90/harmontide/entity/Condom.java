@@ -63,6 +63,23 @@ public final class Condom {
         return false;
     }
 
+    /**
+     * His grown daughter, and not one of the men. The kin lines are hers: the condom, and that the taboo excites her.
+     * A son does not get her wording.
+     */
+    public static boolean kin(Mob mob, Player player) {
+        return mob != null && player != null && grownOffspring(mob, player) && !Nsfw.man(mob);
+    }
+
+    /**
+     * A line about sex with him. His grown daughter gets the kin wording.
+     * Anyone else keeps the ordinary line.
+     */
+    public static String line(Mob mob, Player player, String key) {
+        if (kin(mob, player)) return key + "_kin";
+        return key;
+    }
+
     /** She would have come to bed, and she says why she will not. Quiet for a minute afterwards. */
     public static void mention(ServerLevel level, Mob mob, Player player) {
         if (!grownOffspring(mob, player) || carrying(player) || !(mob instanceof Bonded bonded)) return;

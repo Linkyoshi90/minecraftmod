@@ -1,0 +1,8 @@
+{
+  "variants": {
+    "facing=north": { "model": "harmontide:block/spanking_bench", "y": 0 },
+    "facing=east": { "model": "harmontide:block/spanking_bench", "y": 90 },
+    "facing=south": { "model": "harmontide:block/spanking_bench", "y": 180 },
+    "facing=west": { "model": "harmontide:block/spanking_bench", "y": 270 }
+  }
+}

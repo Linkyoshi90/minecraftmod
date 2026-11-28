@@ -30,7 +30,8 @@ import java.util.UUID;
  * Befriended girls in season sometimes run to each other. Two on two legs grind hips together. Two taurs, one wears
  * a strap and takes the other from behind. A girl may instead catch an adult villager. Two adult male minotaurs may
  * take each other from behind, and that does not make a calf. The young, anyone of childlike height, and baby villagers
- * stay out. None of this conceives, and nobody is sent away for it. The rolls stay off on the game-test server.
+ * stay out. A mother and daughter, or two sisters, say so when the pose starts. None of this conceives,
+ * and nobody is sent away for it. The rolls stay off on the game-test server.
  */
 @EventBusSubscriber(modid = HarmontideMod.MODID)
 public final class NpcSex {
@@ -365,8 +366,10 @@ public final class NpcSex {
     }
 
     private static boolean busy(Mob mob) {
+        if (Play.busy(mob)) return true;
         if (WildEncounter.active(mob) || Breastfeed.active(mob) || Horniness.active(mob) || Group.active(mob)
-                || Bathing.active(mob) || Dreaming.active(mob) || MorningOral.posing(mob) || MorningOral.pending(mob)) return true;
+                || Bathing.active(mob) || Dreaming.active(mob) || MorningOral.posing(mob) || MorningOral.pending(mob)
+                || com.linkyoshi90.harmontide.entity.ai.ShareBedGoal.offeringOral(mob)) return true;
         if (Nsfw.kneeling(mob) || Nsfw.sittingBack(mob) || Nsfw.coupling(mob) || Nsfw.facing(mob)) return true;
         if (mob instanceof AbstractMonsterGirl girl) {
             AbstractMonsterGirl.Action action = girl.getAction();
@@ -394,7 +397,8 @@ public final class NpcSex {
 
     private static void tell(Mob lead, Mob other, Pair pair) {
         if (!(lead.level() instanceof ServerLevel level)) return;
-        String key = switch (pair.kind) {
+        String kin = kinKey(lead, other, pair);
+        String key = kin != null ? kin : switch (pair.kind) {
             case TRIBE -> "message.harmontide.npc.tribe";
             case MOUNT -> "message.harmontide.npc.mount";
             case BULLS -> "message.harmontide.npc.bulls";
@@ -406,6 +410,21 @@ public final class NpcSex {
         for (ServerPlayer player : level.players()) {
             if (player.distanceToSqr(lead) <= 32 * 32) player.displayClientMessage(line, false);
         }
+    }
+
+    /** Mother and daughter, or sisters, at the moment the pose starts. Men and a villager keep the ordinary line. */
+    @Nullable
+    private static String kinKey(Mob lead, Mob other, Pair pair) {
+        if (pair.kind != Kind.TRIBE && pair.kind != Kind.MOUNT) return null;
+        if (Nsfw.man(lead) || Nsfw.man(other)) return null;
+        boolean mount = pair.kind == Kind.MOUNT;
+        if (Group.kinMother(lead, other) != null) {
+            return mount ? "message.harmontide.npc.kin.mount" : "message.harmontide.npc.kin.tribe";
+        }
+        if (Group.sisters(lead, other)) {
+            return mount ? "message.harmontide.npc.kin.sisters.mount" : "message.harmontide.npc.kin.sisters.tribe";
+        }
+        return null;
     }
 
     private static void hold(Mob mob, double x, double y, double z, float yaw) {

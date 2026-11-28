@@ -16,6 +16,10 @@
     "harmontide:realm_door",
     "harmontide:realm_trapdoor",
     "harmontide:realm_button",
-    "harmontide:realm_pressure_plate"
+    "harmontide:realm_pressure_plate",
+    "harmontide:pillory",
+    "harmontide:spanking_bench",
+    "harmontide:toy_chest",
+    "harmontide:stage"
   ]
 }

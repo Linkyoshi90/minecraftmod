@@ -208,6 +208,34 @@ public final class ModItems {
     public static final DeferredItem<BlockItem> FRIDGE = ITEMS.registerSimpleBlockItem(ModBlocks.FRIDGE);
     public static final DeferredItem<BlockItem> NESTING_BOX = ITEMS.registerSimpleBlockItem(ModBlocks.NESTING_BOX);
     public static final DeferredItem<BlockItem> CRADLE = ITEMS.registerSimpleBlockItem(ModBlocks.CRADLE);
+    public static final DeferredItem<BlockItem> PILLORY = ITEMS.registerSimpleBlockItem(ModBlocks.PILLORY);
+    public static final DeferredItem<BlockItem> SPANKING_BENCH = ITEMS.registerSimpleBlockItem(ModBlocks.SPANKING_BENCH);
+    public static final DeferredItem<BlockItem> GLORY_HOLE = ITEMS.registerSimpleBlockItem(ModBlocks.GLORY_HOLE);
+    public static final DeferredItem<BlockItem> EXAM_TABLE = ITEMS.registerSimpleBlockItem(ModBlocks.EXAM_TABLE);
+    public static final DeferredItem<BlockItem> TOY_CHEST = ITEMS.registerSimpleBlockItem(ModBlocks.TOY_CHEST);
+    public static final DeferredItem<BlockItem> STAGE = ITEMS.registerSimpleBlockItem(ModBlocks.STAGE);
+    public static final DeferredItem<com.linkyoshi90.harmontide.item.PlayItem> ROPE = ITEMS.register("rope",
+            () -> new com.linkyoshi90.harmontide.item.PlayItem(new Item.Properties().stacksTo(16), com.linkyoshi90.harmontide.item.PlayItem.Kind.ROPE));
+    public static final DeferredItem<com.linkyoshi90.harmontide.item.PlayItem> WAX_CANDLE = ITEMS.register("wax_candle",
+            () -> new com.linkyoshi90.harmontide.item.PlayItem(new Item.Properties().stacksTo(16), com.linkyoshi90.harmontide.item.PlayItem.Kind.CANDLE));
+    public static final DeferredItem<com.linkyoshi90.harmontide.item.PlayItem> INK_BRUSH = ITEMS.register("ink_brush",
+            () -> new com.linkyoshi90.harmontide.item.PlayItem(new Item.Properties().stacksTo(16), com.linkyoshi90.harmontide.item.PlayItem.Kind.BRUSH));
+    public static final DeferredItem<com.linkyoshi90.harmontide.item.PlayItem> BLINDFOLD = ITEMS.register("blindfold",
+            () -> new com.linkyoshi90.harmontide.item.PlayItem(new Item.Properties().stacksTo(16), com.linkyoshi90.harmontide.item.PlayItem.Kind.BLINDFOLD));
+    public static final DeferredItem<com.linkyoshi90.harmontide.item.PlayItem> HYPNOSIS_FOCUS = ITEMS.register("hypnosis_focus",
+            () -> new com.linkyoshi90.harmontide.item.PlayItem(new Item.Properties().stacksTo(16), com.linkyoshi90.harmontide.item.PlayItem.Kind.FOCUS));
+    public static final DeferredItem<com.linkyoshi90.harmontide.item.PlayItem> CHASTITY_BELT = ITEMS.register("chastity_belt",
+            () -> new com.linkyoshi90.harmontide.item.PlayItem(new Item.Properties().stacksTo(1), com.linkyoshi90.harmontide.item.PlayItem.Kind.BELT));
+    public static final DeferredItem<com.linkyoshi90.harmontide.item.PlayItem> GIANTESS_DRAUGHT = ITEMS.register("giantess_draught",
+            () -> new com.linkyoshi90.harmontide.item.PlayItem(new Item.Properties().stacksTo(16), com.linkyoshi90.harmontide.item.PlayItem.Kind.GIANTESS));
+    public static final DeferredItem<com.linkyoshi90.harmontide.item.PlayItem> STONE_GAZE_DRAUGHT = ITEMS.register("stone_gaze_draught",
+            () -> new com.linkyoshi90.harmontide.item.PlayItem(new Item.Properties().stacksTo(16), com.linkyoshi90.harmontide.item.PlayItem.Kind.STONE));
+    public static final DeferredItem<com.linkyoshi90.harmontide.item.PlayItem> COLLAR = ITEMS.register("collar",
+            () -> new com.linkyoshi90.harmontide.item.PlayItem(new Item.Properties().stacksTo(1), com.linkyoshi90.harmontide.item.PlayItem.Kind.COLLAR));
+    public static final DeferredItem<com.linkyoshi90.harmontide.item.PlayItem> DARE = ITEMS.register("dare",
+            () -> new com.linkyoshi90.harmontide.item.PlayItem(new Item.Properties().stacksTo(16), com.linkyoshi90.harmontide.item.PlayItem.Kind.DARE));
+    public static final DeferredItem<com.linkyoshi90.harmontide.item.PlayItem> SWELLING_DRAUGHT = ITEMS.register("swelling_draught",
+            () -> new com.linkyoshi90.harmontide.item.PlayItem(new Item.Properties().stacksTo(16), com.linkyoshi90.harmontide.item.PlayItem.Kind.SWELL));
     public static final DeferredItem<com.linkyoshi90.harmontide.item.FriendCompassItem> FRIEND_COMPASS = ITEMS.register("friend_compass", () -> new com.linkyoshi90.harmontide.item.FriendCompassItem(new Item.Properties().stacksTo(1)));
     public static final DeferredItem<Item> FRIENDSHIP_BRACELET = ITEMS.registerSimpleItem("friendship_bracelet", new Item.Properties().stacksTo(16));
     /** Given for meeting every kind on one branch of the tree of life (Journal.branch); in the offhand it gives that branch's milk's first effect. */

@@ -137,7 +137,7 @@ public final class Bathing {
         stand(mob);
         bare(mob);
         if (mob instanceof Bonded bonded) bonded.blushFor(SCENE + 40);
-        player.displayClientMessage(Component.translatable("message.harmontide.spring.sex", mob.getDisplayName()).withStyle(ChatFormatting.LIGHT_PURPLE), false);
+        player.displayClientMessage(Component.translatable(Condom.line(mob, player, "message.harmontide.spring.sex"), mob.getDisplayName()).withStyle(ChatFormatting.LIGHT_PURPLE), false);
         level.sendParticles(ParticleTypes.HEART, mob.getX(), mob.getEyeY(), mob.getZ(), 5, 0.25, 0.15, 0.25, 0.0);
     }
 
@@ -173,7 +173,7 @@ public final class Bathing {
             if (slow != null && slow.getAmplifier() == 3 && slow.getDuration() <= 15) player.removeEffect(MobEffects.MOVEMENT_SLOWDOWN);
         }
         if (!finished || mob == null || player == null || !(mob.level() instanceof ServerLevel level)) return;
-        player.displayClientMessage(Component.translatable("message.harmontide.spring.done", mob.getDisplayName()).withStyle(ChatFormatting.LIGHT_PURPLE), false);
+        player.displayClientMessage(Component.translatable(Condom.line(mob, player, "message.harmontide.spring.done"), mob.getDisplayName()).withStyle(ChatFormatting.LIGHT_PURPLE), false);
         if (mob instanceof Bonded bonded) bonded.addAffection(player, 6);
         if (Condom.grownOffspring(mob, player)) {
             if (!Condom.take(player)) Condom.mention(level, mob, player);
@@ -187,14 +187,15 @@ public final class Bathing {
     }
 
     private static boolean ready(Mob mob, ServerPlayer player) {
-        return player.isAlive() && !player.isSpectator() && !player.isSleeping() && !mob.isPassenger() && !player.isPassenger()
+        return !Play.locked(player) && player.isAlive() && !player.isSpectator() && !player.isSleeping() && !mob.isPassenger() && !player.isPassenger()
                 && HotSprings.inSpring(mob) && HotSprings.inSpring(player) && mob.distanceToSqr(player) <= HotSprings.NEAR * HotSprings.NEAR
                 && !HandMilking.isOpen(player) && Nsfw.close(mob, player) && !busy(mob);
     }
 
     private static boolean busy(Mob mob) {
+        if (Play.busy(mob)) return true;
         if (mob.isSleeping() || mob.getTarget() != null || mob.isPassenger() || active(mob)) return true;
-        if (WildEncounter.active(mob) || Breastfeed.active(mob) || Horniness.active(mob) || Group.active(mob) || Dreaming.active(mob) || NpcSex.active(mob)) return true;
+        if (WildEncounter.active(mob) || Breastfeed.active(mob) || Horniness.active(mob) || Group.active(mob) || Dreaming.active(mob) || NpcSex.active(mob) || com.linkyoshi90.harmontide.entity.ai.ShareBedGoal.offeringOral(mob)) return true;
         if (MorningOral.posing(mob) || MorningOral.pending(mob)) return true;
         if (Nsfw.kneeling(mob) || Nsfw.sittingBack(mob) || Nsfw.coupling(mob) || Nsfw.standing(mob) || Nsfw.facing(mob)) return true;
         if (mob instanceof Bonded bonded && bonded.getGestation().getSharingWith() != null) return true;

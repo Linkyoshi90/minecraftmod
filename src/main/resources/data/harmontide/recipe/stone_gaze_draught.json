@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [" P ", "SAS", " P "],
+  "key": {
+    "P": { "item": "minecraft:prismarine_crystals" },
+    "S": { "item": "minecraft:stone" },
+    "A": { "item": "minecraft:amethyst_shard" }
+  },
+  "result": { "id": "harmontide:stone_gaze_draught", "count": 1 }
+}

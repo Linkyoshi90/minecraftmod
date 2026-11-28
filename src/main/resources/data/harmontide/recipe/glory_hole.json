@@ -1,0 +1,9 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": ["SSS", "S S", "SSS"],
+  "key": {
+    "S": { "item": "minecraft:stone_bricks" }
+  },
+  "result": { "id": "harmontide:glory_hole", "count": 1 }
+}

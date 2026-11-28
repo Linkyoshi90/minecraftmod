@@ -18,7 +18,7 @@ import java.util.Set;
 
 /**
  * While she is with him in the bed, the bars and the sleep fade stay off so the scene can be seen.
- * Out in the world he is not asleep, so a tackle leaves the bars where they are. Chat stays.
+ * Out in the world he is not asleep, so a tackle leaves the bars where they are. Chat stays unless he hides it.
  */
 @EventBusSubscriber(modid = HarmontideMod.MODID, value = Dist.CLIENT)
 public final class BedSceneHud {
@@ -44,13 +44,18 @@ public final class BedSceneHud {
 
     @SubscribeEvent
     public static void onLayer(RenderGuiLayerEvent.Pre event) {
-        if (!HIDDEN.contains(event.getName())) return;
+        boolean chat = event.getName().equals(VanillaGuiLayers.CHAT);
+        if (!chat && !HIDDEN.contains(event.getName())) return;
         Minecraft mc = Minecraft.getInstance();
         if (mc.player == null || mc.level == null) return;
         int now = mc.player.tickCount;
         if (checked != now) {
             checked = now;
             hide = inBed(mc);
+        }
+        if (chat) {
+            if (BedCallScreen.hidingChat() && mc.player.isSleeping()) event.setCanceled(true);
+            return;
         }
         if (hide) event.setCanceled(true);
     }
