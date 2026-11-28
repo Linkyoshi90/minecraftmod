@@ -224,7 +224,7 @@ public class LeviathanEvent extends SavedData {
         }
         if (now % 5 == 0) {                                                            // crouch at her opening to climb in
             Vec3 door = this.entrance();
-            for (ServerPlayer p : level.players()) {
+            for (ServerPlayer p : List.copyOf(level.players())) {          // a copy: climbing in takes them out of this level
                 double d = p.position().distanceTo(door);
                 if (d < 3.0 && p.isCrouching() && !p.isSpectator()) {
                     Interior.enter(p, this);
