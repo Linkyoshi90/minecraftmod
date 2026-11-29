@@ -74,6 +74,30 @@ final class HarpyTestUtil {
         }
     }
 
+    /**
+     * Runs checks with the nsfw option set one way, then puts back whatever the dev config had. The plain behaviour (a bucket fills at
+     * once, a friend cuddles in bed) is only there with nsfw off; with it on, the same click opens the milking minigame or a bed scene.
+     */
+    static void withNsfw(boolean on, Runnable checks) {
+        boolean was = com.linkyoshi90.harmontide.HarmontideConfig.NSFW.get();
+        try {
+            com.linkyoshi90.harmontide.HarmontideConfig.NSFW.set(on);
+            checks.run();
+        } finally {
+            com.linkyoshi90.harmontide.HarmontideConfig.NSFW.set(was);
+        }
+    }
+
+    /**
+     * For a test that runs over many ticks: nsfw off from now on, and what to call to put the dev config's value back once it is done.
+     * (If the test times out first, the rest of that test run keeps nsfw off; the config file itself is never written.)
+     */
+    static Runnable nsfwOffUntilDone() {
+        boolean was = com.linkyoshi90.harmontide.HarmontideConfig.NSFW.get();
+        com.linkyoshi90.harmontide.HarmontideConfig.NSFW.set(false);
+        return () -> com.linkyoshi90.harmontide.HarmontideConfig.NSFW.set(was);
+    }
+
     static void check(boolean condition, String message) {
         if (!condition) throw new GameTestAssertException(message);
     }

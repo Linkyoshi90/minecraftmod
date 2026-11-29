@@ -31,17 +31,19 @@ public class MinotaurTests {
         ServerPlayer player = HarpyTestUtil.survivalPlayer(helper, new BlockPos(5, 2, 7));
         Minotaur cow = spawn(helper, GirlSpecies.CATTLE_MINOTAUR, new BlockPos(7, 2, 7));
         cow.setMale(false);
-        interact(cow, player, new ItemStack(Items.BUCKET));
-        check(player.getInventory().countItem(Items.MILK_BUCKET) == 1, "a bucket of milk");
-        player.getInventory().selected = 8;                                  // keep the milk, hold a fresh bucket
-        interact(cow, player, new ItemStack(Items.BUCKET));
-        check(player.getInventory().countItem(Items.MILK_BUCKET) == 1, "not again right away");
         Minotaur bull = spawn(helper, GirlSpecies.CATTLE_MINOTAUR, new BlockPos(10, 2, 10));
         bull.setMale(true);
-        player.getInventory().selected = 7;
-        interact(bull, player, new ItemStack(Items.BUCKET));
-        check(player.getInventory().countItem(Items.MILK_BUCKET) == 1, "bulls give no milk");
-        check(!bull.canShareBed(), "bulls never share a player's bed");
+        HarpyTestUtil.withNsfw(false, () -> {                                           // the plain bucket (nsfw on opens the minigame: NsfwTests)
+            interact(cow, player, new ItemStack(Items.BUCKET));
+            check(player.getInventory().countItem(Items.MILK_BUCKET) == 1, "a bucket of milk");
+            player.getInventory().selected = 8;                              // keep the milk, hold a fresh bucket
+            interact(cow, player, new ItemStack(Items.BUCKET));
+            check(player.getInventory().countItem(Items.MILK_BUCKET) == 1, "not again right away");
+            player.getInventory().selected = 7;
+            interact(bull, player, new ItemStack(Items.BUCKET));
+            check(player.getInventory().countItem(Items.MILK_BUCKET) == 1, "bulls give no milk");
+            check(!bull.canShareBed(), "bulls share no bed with nsfw off");
+        });
         check(bull.getBbHeight() > cow.getBbHeight(), "bulls are taller");
         CompoundTag tag = new CompoundTag();
         bull.saveWithoutId(tag);

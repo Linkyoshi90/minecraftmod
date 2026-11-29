@@ -100,6 +100,7 @@ public class RelationshipTests {
     @GameTest(template = PLATFORM, timeoutTicks = 500, batch = "trustedMobComesToTheBed")
     public static void trustedMobComesToTheBed(GameTestHelper helper) {
         helper.setDayTime(24000 + 18000);   // midnight, the night after the full moon
+        Runnable nsfwBack = HarpyTestUtil.nsfwOffUntilDone();                           // the cuddle; with nsfw on it is a bed scene (NsfwTests)
         bed(helper, new BlockPos(2, 2, 2));
         ServerPlayer player = HarpyTestUtil.survivalPlayer(helper, new BlockPos(2, 2, 2));
         Bullywug friend = helper.spawn(ModEntities.BULLYWUG.get(), new BlockPos(11, 2, 11));
@@ -117,6 +118,7 @@ public class RelationshipTests {
                 check(BedSharing.onNightSkipped(helper.getLevel()) == 1, "she should be expecting after the night");
                 player.stopSleeping();
                 HarpyTestUtil.remove(player);
+                nsfwBack.run();
                 helper.setDayTime(1000);   // back to morning: later tests share this world's clock
             });
         });
@@ -392,6 +394,7 @@ public class RelationshipTests {
         var level = helper.getLevel();
         check(!AnuranSpawnBlock.isStillWaterSource(level, helper.absolutePos(new BlockPos(10, 2, 11))),
                 "the pool's edge has open air beside it: not still enough");
+        Runnable nsfwBack = HarpyTestUtil.nsfwOffUntilDone();
         Bullywug frog = helper.spawn(ModEntities.BULLYWUG.get(), new BlockPos(3, 2, 3));
         frog.getGestation().conceive();
         frog.getGestation().setTicksLeft(0);
@@ -400,6 +403,7 @@ public class RelationshipTests {
             check(spawn.is(ModBlocks.ANURAN_SPAWN.get()), "no spawn yet");
             check(spawn.getValue(AnuranSpawnBlock.SPECIES) == AnuranSpawnBlock.Species.BULLYWUG, "wrong species");
             check(!frog.getGestation().isCarrying(), "she has laid");
+            nsfwBack.run();
         });
     }
 

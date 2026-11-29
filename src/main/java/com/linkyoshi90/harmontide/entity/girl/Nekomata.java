@@ -151,8 +151,10 @@ public class Nekomata extends AbstractMonsterGirl {
     public boolean blinkToFriend(ServerLevel level) {
         Player friend = this.bondedPlayer(com.linkyoshi90.harmontide.entity.Orders.AFFECTION, 96);
         if (friend == null || this.isOrderedToSit() || this.isPassenger() || this.distanceToSqr(friend) < 14 * 14) return false;
-        for (int i = 0; i < 12; i++) {
-            BlockPos p = friend.blockPosition().offset(this.random.nextInt(5) - 2, this.random.nextInt(3) - 1, this.random.nextInt(5) - 2);
+        java.util.List<BlockPos> spots = new java.util.ArrayList<>();                   // every spot beside the friend, in random order
+        for (BlockPos o : BlockPos.betweenClosed(-2, -1, -2, 2, 1, 2)) spots.add(friend.blockPosition().offset(o));
+        net.minecraft.Util.shuffle(spots, this.random);
+        for (BlockPos p : spots) {
             if (!level.getBlockState(p.below()).isSolid() || !level.getBlockState(p).isAir() || !level.getBlockState(p.above()).isAir()) continue;
             level.sendParticles(net.minecraft.core.particles.ParticleTypes.WITCH, this.getX(), this.getY() + 1, this.getZ(), 12, 0.3, 0.6, 0.3, 0.0);
             this.teleportTo(p.getX() + 0.5, p.getY(), p.getZ() + 0.5);

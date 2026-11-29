@@ -304,9 +304,18 @@ public class DemonRealmTests {
         ServerPlayer p = HarpyTestUtil.survivalPlayer(helper, new BlockPos(3, 2, 3));
         var cow = (com.linkyoshi90.harmontide.entity.girl.Minotaur) JackalopeTests.spawn(helper, GirlSpecies.HOLSTAUR_MINOTAUR, new BlockPos(5, 2, 5));
         cow.setNoAi(true);
-        p.setItemInHand(InteractionHand.MAIN_HAND, new ItemStack(net.minecraft.world.item.Items.GLASS_BOTTLE));
-        cow.interact(p, InteractionHand.MAIN_HAND);
-        check(p.getInventory().countItem(ModItems.HOLSTAUR_MILK.get()) == 3, "a holstaur fills bottles with her milk");
+        HarpyTestUtil.withNsfw(true, () -> {                                            // nsfw on: the bottle opens the milking minigame
+            p.setItemInHand(InteractionHand.MAIN_HAND, new ItemStack(net.minecraft.world.item.Items.GLASS_BOTTLE));
+            cow.interact(p, InteractionHand.MAIN_HAND);
+            check(com.linkyoshi90.harmontide.entity.HandMilking.isOpen(p) && p.getInventory().countItem(ModItems.HOLSTAUR_MILK.get()) == 0,
+                    "with nsfw on a holstaur is milked by hand into the bottle");
+            com.linkyoshi90.harmontide.entity.HandMilking.close(p);
+        });
+        HarpyTestUtil.withNsfw(false, () -> {
+            p.setItemInHand(InteractionHand.MAIN_HAND, new ItemStack(net.minecraft.world.item.Items.GLASS_BOTTLE));
+            cow.interact(p, InteractionHand.MAIN_HAND);
+            check(p.getInventory().countItem(ModItems.HOLSTAUR_MILK.get()) == 3, "a holstaur fills bottles with her milk");
+        });
         AbstractMonsterGirl friend = JackalopeTests.spawn(helper, GirlSpecies.SERVAL_NEKOMATA, new BlockPos(9, 2, 9));
         friend.setNoAi(true);
         friend.addAffection(p, 100);

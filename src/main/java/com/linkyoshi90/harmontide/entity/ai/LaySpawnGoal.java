@@ -22,6 +22,8 @@ import java.util.EnumSet;
 public class LaySpawnGoal extends Goal {
     public static final int SEARCH_RADIUS = 24;
     private static final double REACH_SQR = 6.25;
+    /** Once laying, she keeps at it unless she drifts this far off (a pond's current nudges a frog at its edge back and forth). */
+    private static final double LEAVE_SQR = 16.0;
     private static final int GIVE_UP_TICKS = 600;
     /** On her stomach at the water before the spawn mass is out. */
     private static final int PUSH_TICKS = 28;
@@ -87,7 +89,7 @@ public class LaySpawnGoal extends Goal {
         double x = this.waterPos.getX() + 0.5;
         double z = this.waterPos.getZ() + 0.5;
         this.mob.getLookControl().setLookAt(x, this.waterPos.getY(), z);
-        if (this.mob.distanceToSqr(x, this.waterPos.getY(), z) > REACH_SQR) {
+        if (this.mob.distanceToSqr(x, this.waterPos.getY(), z) > (this.laying > 0 ? LEAVE_SQR : REACH_SQR)) {
             if (this.laying > 0 && this.mob.getAction() == AbstractAnuran.Action.LAYING) this.mob.setAction(AbstractAnuran.Action.NONE);
             this.laying = 0;
             if (this.mob.getNavigation().isDone()) this.mob.getNavigation().moveTo(x, this.waterPos.getY(), z, 1.0);

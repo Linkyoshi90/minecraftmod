@@ -83,11 +83,20 @@ public class FourthWaveTests {
         player.interactOn(camel, InteractionHand.MAIN_HAND);
         check(player.getVehicle() == camel && camel.getControllingPassenger() == player, "a stranger may ride her");
         player.stopRiding();
-        player.setItemInHand(InteractionHand.MAIN_HAND, new ItemStack(Items.BUCKET, 2));
-        player.interactOn(camel, InteractionHand.MAIN_HAND);
-        check(player.getInventory().countItem(Items.MILK_BUCKET) == 1, "a bucket milks her");
-        player.interactOn(camel, InteractionHand.MAIN_HAND);
-        check(player.getInventory().countItem(Items.MILK_BUCKET) == 1, "but not twice in a row");
+        HarpyTestUtil.withNsfw(true, () -> {                                            // nsfw on: the bucket opens the milking minigame
+            player.setItemInHand(InteractionHand.MAIN_HAND, new ItemStack(Items.BUCKET, 2));
+            player.interactOn(camel, InteractionHand.MAIN_HAND);
+            check(com.linkyoshi90.harmontide.entity.HandMilking.isOpen(player) && player.getInventory().countItem(Items.MILK_BUCKET) == 0,
+                    "with nsfw on she is milked by hand, the pail waits");
+            com.linkyoshi90.harmontide.entity.HandMilking.close(player);
+        });
+        HarpyTestUtil.withNsfw(false, () -> {
+            player.setItemInHand(InteractionHand.MAIN_HAND, new ItemStack(Items.BUCKET, 2));
+            player.interactOn(camel, InteractionHand.MAIN_HAND);
+            check(player.getInventory().countItem(Items.MILK_BUCKET) == 1, "a bucket milks her");
+            player.interactOn(camel, InteractionHand.MAIN_HAND);
+            check(player.getInventory().countItem(Items.MILK_BUCKET) == 1, "but not twice in a row");
+        });
         HarpyTestUtil.remove(player);
         helper.succeed();
     }

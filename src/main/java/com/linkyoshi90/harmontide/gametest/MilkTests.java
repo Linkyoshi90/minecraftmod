@@ -191,11 +191,13 @@ public class MilkTests {
         cow.setNextMilk(helper.getLevel().getGameTime() + 5);
         helper.runAfterDelay(15, () -> {
             check(cow.isMilkFull() && cow.isDripping(), "her bell rang: she drips");
-            player.setItemInHand(InteractionHand.MAIN_HAND, new ItemStack(Items.BUCKET));
-            cow.interact(player, InteractionHand.MAIN_HAND);
-            check(!cow.isDripping(), "milking stops it");
-            check(cow.hasFlag(AbstractMonsterGirl.FLAG_BLUSHING), "a bucket embarrasses her too");
-            check(!cow.hasFlag(AbstractMonsterGirl.FLAG_HARNESSED), "but a bucket has no harness");
+            HarpyTestUtil.withNsfw(false, () -> {                                       // the plain bucket (nsfw on opens the minigame)
+                player.setItemInHand(InteractionHand.MAIN_HAND, new ItemStack(Items.BUCKET));
+                cow.interact(player, InteractionHand.MAIN_HAND);
+                check(!cow.isDripping(), "milking stops it");
+                check(cow.hasFlag(AbstractMonsterGirl.FLAG_BLUSHING), "a bucket embarrasses her too");
+                check(!cow.hasFlag(AbstractMonsterGirl.FLAG_HARNESSED), "but a bucket has no harness");
+            });
             restore(found);
             helper.succeed();
         });
