@@ -21,7 +21,8 @@ public final class HarmontideMod {
         container.registerConfig(ModConfig.Type.CLIENT, HarmontideClientConfig.SPEC);
         container.registerConfig(ModConfig.Type.COMMON, HarmontideConfig.SPEC);
         ModGirls.init();                                   // the later families' entity types and spawn eggs
-        com.linkyoshi90.harmontide.leviathan.LeviathanRegistry.init();   // the Dream-Leviathan's blocks, items and creatures
+        com.linkyoshi90.harmontide.leviathan.LeviathanRegistry.init();
+        com.linkyoshi90.harmontide.entity.EnderTruce.init();             // its attachment registers with the others   // the Dream-Leviathan's blocks, items and creatures
         com.linkyoshi90.harmontide.registry.ModFluids.FLUID_TYPES.register(modBus);
         com.linkyoshi90.harmontide.registry.ModFluids.FLUIDS.register(modBus);
         ModBlocks.BLOCKS.register(modBus);

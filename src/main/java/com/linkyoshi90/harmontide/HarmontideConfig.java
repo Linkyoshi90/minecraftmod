@@ -169,6 +169,7 @@ public final class HarmontideConfig {
     public static final ModConfigSpec.BooleanValue INSTINCTS;
     public static final ModConfigSpec.BooleanValue WORKSHOP;
     public static final ModConfigSpec.BooleanValue DREAM_LEVIATHAN;
+    public static final ModConfigSpec.BooleanValue ENDER_TRUCE;
     public static final ModConfigSpec.IntValue LEVIATHAN_FIRST_DAY;
     public static final ModConfigSpec.IntValue LEVIATHAN_DAYS;
     public static final ModConfigSpec.BooleanValue MONSTERIZATION;
@@ -360,6 +361,10 @@ public final class HarmontideConfig {
         DREAM_LEVIATHAN = BUILDER
                 .comment("The Dream-Leviathan: once per world a sick sky whale lands near a player; inside her are puzzle rooms and five waves of infection, and touching her egg-cell blesses you with a second heart bar and her egg. A dream horn calls her back. Off: she never comes (a horn does nothing).")
                 .define("dreamLeviathan", true);
+
+        ENDER_TRUCE = BUILDER
+                .comment("A truce with the Ender Dragon: once she is down to half her health, crouch and use a bed in the End and she comes to you instead of fighting on. She is at peace afterwards, the End opens as if she were slain, and you get three dragon daughters' eggs when you leave. (With nsfw off she only rests by the bed.)")
+                .define("enderTruce", true);
 
         LEVIATHAN_FIRST_DAY = BUILDER
                 .comment("The day (counted from the world's start) from which the Dream-Leviathan may make her first visit.")
@@ -805,6 +810,10 @@ public final class HarmontideConfig {
 
     public static boolean workshop() {
         return SPEC.isLoaded() ? WORKSHOP.get() : WORKSHOP.getDefault();
+    }
+
+    public static boolean enderTruce() {
+        return SPEC.isLoaded() ? ENDER_TRUCE.get() : ENDER_TRUCE.getDefault();
     }
 
     public static boolean dreamLeviathan() {

@@ -185,6 +185,9 @@ public final class ModItems {
     /** A tarantula's moult. */
     public static final DeferredItem<Item> EXOSKELETON = ITEMS.registerSimpleItem("exoskeleton", new Item.Properties().stacksTo(64));
     /** A piece of a crab's shed shell (entity/girl/Crustacean): mends any worn item at the smithing table (item/CrabMendRecipe). */
+    /** An egg of one of the Ender Dragon's daughters (entity/EnderTruce): the dragon kind is in its custom data. */
+    public static final DeferredItem<com.linkyoshi90.harmontide.item.DragonDaughterEggItem> DRAGON_DAUGHTER_EGG = ITEMS.register("dragon_daughter_egg",
+            () -> new com.linkyoshi90.harmontide.item.DragonDaughterEggItem(new Item.Properties().stacksTo(1).rarity(net.minecraft.world.item.Rarity.EPIC)));
     public static final DeferredItem<Item> CRAB_ARMOUR_PIECE = ITEMS.registerSimpleItem("crab_armour_piece", new Item.Properties().stacksTo(16));
     /** A woven nest for riflebirds to adopt and lay their eggs in. */
     public static final DeferredItem<BlockItem> RIFLEBIRD_NEST = ITEMS.registerSimpleBlockItem(ModBlocks.RIFLEBIRD_NEST);
