@@ -67,7 +67,8 @@ public class NsfwTests {
             check(Nsfw.callKey().equals("message.harmontide.call_friends_nsfw"), "the blunt call");
             check(!Nsfw.adult(young, player) && !Nsfw.rock(level, young, player, young.position(), 0.0F), "a baby stays out");
             check(!Nsfw.adult(fairy, player) && Nsfw.line(fairy, player, Nsfw.Kind.BED) == null, "childlike height stays out");
-            check(!Nsfw.adult(man, player), "he is a man");
+            HarpyTestUtil.withGaySex(false, () -> check(!Nsfw.adult(man, player), "he is a man (gay sex off)"));
+            HarpyTestUtil.withGaySex(true, () -> check(Nsfw.adult(man, player), "with gay sex on, he is a grown partner too"));
             grown.setFather(player.getUUID());
             check(Nsfw.adult(grown, player) && !grown.trustsEnoughForBed(player)
                     && !Nsfw.rock(level, grown, player, grown.position(), 0.0F), "no sex without a condom");
@@ -189,7 +190,8 @@ public class NsfwTests {
             HandMilking.close(who);
             check(!HandMilking.isOpen(who) && !dry.hasFlag(AbstractMonsterGirl.FLAG_BARE) && who.getMainHandItem().is(Items.BUCKET), "closing dresses her");
             check(!HandMilking.offer(level, fairy, who, InteractionHand.MAIN_HAND, false) && !HandMilking.isOpen(who), "a little one is not undressed");
-            check(!Nsfw.adult(bull, who) && !HandMilking.offer(level, bull, who, InteractionHand.MAIN_HAND, false), "a bull is not undressed");
+            HarpyTestUtil.withGaySex(false, () -> check(!Nsfw.adult(bull, who), "a bull is no partner (gay sex off)"));
+            check(!HandMilking.offer(level, bull, who, InteractionHand.MAIN_HAND, false), "a bull is not undressed for milking");
             who.getInventory().selected = 7;
             interact(bull, who, new ItemStack(Items.BUCKET));
             check(who.getInventory().countItem(Items.MILK_BUCKET) == 1 && !HandMilking.isOpen(who), "bulls give no milk");
@@ -336,7 +338,7 @@ public class NsfwTests {
             HarmontideConfig.NSFW.set(true);
             check(!WildEncounter.start(level, baby, player), "a baby stays out");
             check(!WildEncounter.start(level, fairy, player), "childlike height stays out");
-            check(!WildEncounter.start(level, man, player), "he is a man");
+            HarpyTestUtil.withGaySex(false, () -> check(!WildEncounter.start(level, man, player), "he is a man (gay sex off)"));
             check(!WildEncounter.start(level, daughter, player), "no condom, no catching her father");
             player.getInventory().add(new ItemStack(ModItems.CONDOM.get()));
             check(WildEncounter.start(level, daughter, player), "a condom, and she will");

@@ -60,6 +60,20 @@ final class HarpyTestUtil {
         });
     }
 
+    /**
+     * Runs checks with the gay sex option set one way, then puts back whatever the dev config had (the men share a bed only while it
+     * and nsfw are on, so the "he is a man" checks would otherwise depend on run/config/harmontide-common.toml).
+     */
+    static void withGaySex(boolean on, Runnable checks) {
+        boolean was = com.linkyoshi90.harmontide.HarmontideConfig.GAY_SEX.get();
+        try {
+            com.linkyoshi90.harmontide.HarmontideConfig.GAY_SEX.set(on);
+            checks.run();
+        } finally {
+            com.linkyoshi90.harmontide.HarmontideConfig.GAY_SEX.set(was);
+        }
+    }
+
     static void check(boolean condition, String message) {
         if (!condition) throw new GameTestAssertException(message);
     }

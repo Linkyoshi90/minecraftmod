@@ -199,7 +199,7 @@ public class FifthWaveTests {
         Vodyanoy vod = helper.spawn(ModEntities.VODYANOY.get(), new BlockPos(7, 2, 7));
         vod.setNoAi(true);
         vod.setAffection(friend.getUUID(), Orders.AFFECTION);
-        check(!vod.canShareBed(), "he is a man: no bed, no young");
+        HarpyTestUtil.withGaySex(false, () -> check(!vod.canShareBed(), "he is a man: no bed, no young (gay sex off)"));
         vod.bringFish(helper.getLevel());
         int fish = helper.getLevel().getEntitiesOfClass(ItemEntity.class, friend.getBoundingBox().inflate(1.5),
                 e -> e.getItem().is(Items.COD) || e.getItem().is(Items.SALMON)).size();

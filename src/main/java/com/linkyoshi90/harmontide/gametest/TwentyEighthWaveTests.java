@@ -103,7 +103,8 @@ public class TwentyEighthWaveTests {
             g.discard();
         }
         check(((AbstractMonsterGirl) still(helper, GirlSpecies.FAIRY_QUEEN_BUG, new BlockPos(1, 2, 1))).canShareBed(), "the Fairy Queen is grown");
-        check(!((AbstractMonsterGirl) still(helper, GirlSpecies.GANDHARVA_ELF, new BlockPos(3, 2, 1))).canShareBed(), "he is a man");
+        AbstractMonsterGirl gandharva = still(helper, GirlSpecies.GANDHARVA_ELF, new BlockPos(3, 2, 1));
+        HarpyTestUtil.withGaySex(false, () -> check(!gandharva.canShareBed(), "he is a man (gay sex off)"));
         helper.succeed();
     }
 

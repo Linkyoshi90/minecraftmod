@@ -109,7 +109,7 @@ public class SixthWaveTests {
         ServerPlayer player = HarpyTestUtil.survivalPlayer(helper, new BlockPos(2, 2, 2));
         Flora leshy = spawn(helper, GirlSpecies.LESHY_FLORA, new BlockPos(6, 2, 6));
         leshy.setNoAi(true);
-        check(!leshy.canShareBed(), "the leshy never shares a bed");
+        HarpyTestUtil.withGaySex(false, () -> check(!leshy.canShareBed(), "the leshy shares no bed (gay sex off)"));
         for (int i = 0; i < Flora.PLANTER_REWARD; i++) leshy.onSaplingPlanted(helper.getLevel(), player);
         check(leshy.getAffection(player) == 2, "planters win him over");
         check(!helper.getLevel().getEntitiesOfClass(ItemEntity.class, leshy.getBoundingBox().inflate(3), e -> e.getItem().is(Items.SPRUCE_SAPLING)).isEmpty(),
