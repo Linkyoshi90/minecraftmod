@@ -13,10 +13,12 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import harpy_lib as H  # noqa: E402
 from bird_shades import shade as S  # noqa: E402
 import gen_phoenix_harpy as P  # noqa: E402
+import phoenix_kits as PK  # noqa: E402
 import variant_tools as VT  # noqa: E402
 
 NAME = "motmora_harpy"
 P.NAME = NAME                                      # the phoenix script's model and animations, under her name
+PK.LOOK = "motmora"                                  # her own mesh on the phoenix's rig (phoenix_kits.py)
 
 NEVER = lambda r, g, b: False                      # no fire in her: nothing glows
 GOLDS = [(150, 100, 30), (210, 160, 50), (250, 210, 90), (255, 240, 170)]
@@ -26,7 +28,8 @@ def mot(hair, fea, silk, eye="#2a4a9a", leg="#3a3a5a"):
     return P.pvariant(S(hair, 6), S(fea, 7), S(eye), S(leg), S(silk), GOLDS, NEVER, (14, 20, 50), (30, 40, 80))
 
 
-DEFAULT = mot("#1e4ac8", "#2a5ad8", "#e0ecfc")
+# the blue-crowned motmot: a blue crown, green wings and tail, a cream huipil
+DEFAULT = mot("#2a7ac8", "#3a9a5a", "#efe0c4", "#c84a2a")
 P.DEFAULT = DEFAULT
 
 VARIANTS = {
@@ -42,10 +45,11 @@ VARIANTS = {
 
 
 if __name__ == "__main__":
-    P.declare_parts()
-    H.run(NAME, P.paint, P.build_model, P.animations, speak="strike", head_center=(0, 22.5 + P.L), body_center=(0, 15.5 + P.L),
+    PK.declare()
+    paint = PK.painter(P)
+    H.run(NAME, paint, PK.build_model, P.animations, speak="strike", head_center=(0, 22.5 + P.L), body_center=(0, 15.5 + P.L),
           main_views=[("idle", 0, 0, 0), ("idle", 0, -35, 12), ("idle", 0, 90, 0), ("idle", 0, 180, 0),
                       ("strike", 0.3, -25, 10), ("cry", 0.5, -20, 8), ("walk", 0.25, -35, 12), ("fly", 0.0, -20, 10)],
           face_views=[("idle", 0, 0, 0), ("strike", 0.4, 0, 0), ("cry", 0.5, 0, 0), ("idle", 0, -30, 8)])
-    VT.write_variants(NAME, "blue", P.paint, VARIANTS, P.build_model, P.animations,
+    VT.write_variants(NAME, "blue", paint, VARIANTS, PK.build_model, P.animations,
                       rows=[("idle", 0, -20, 6, 10, None), ("fly", 0.0, -20, 10, 10, None), ("idle", 0, -15, 0, 28, (0, 22.5 + P.L))])

@@ -15,9 +15,11 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import harpy_lib as H  # noqa: E402
 import variant_tools as VT  # noqa: E402
 import gen_crow_harpy as Cr  # noqa: E402
+import crow_kits as K  # noqa: E402
 
 NAME = "yatagarasu_harpy"
 Cr.NAME = NAME                                     # the crow's model and animations, under her name
+Cr.KIT = K.Kit(hair="hime", crest="sun", ruff="eri", wings="fingered", tail="wedge", outfit="kimono", prop="none")   # her own mesh on the crow's rig (crow_kits.py)
 
 SKIN = [(200, 156, 142), (226, 188, 172), (244, 214, 198), (252, 234, 220)]
 BLACK_LEGS = [(14, 14, 18), (30, 30, 36), (50, 50, 58), (76, 76, 86), (110, 110, 122)]
@@ -32,8 +34,9 @@ def bird(cloth, ruff, eye=BLUE_EYES, hair=BLACK_HAIR, fea=BLACK_FEA):
     return Cr.cvariant(hair=hair, fea=fea, eye=eye, leg=BLACK_LEGS, cloth=cloth, bead=GOLD, ruff=ruff, shift=1, gain=0.8, skin=SKIN)
 
 
+# the jungle crow: black all over with a blue-violet gloss; the pale blue is her kimono's
 DEFAULT = bird([(120, 160, 210), (150, 186, 228), (180, 210, 240), (210, 230, 250), (236, 244, 254)],
-               [(120, 160, 210), (150, 186, 228), (180, 210, 240), (210, 230, 250), (226, 238, 252), (240, 246, 254), (252, 254, 255)])
+               [(8, 8, 14), (18, 18, 28), (30, 30, 46), (48, 48, 72), (74, 76, 110), (110, 114, 150), (160, 164, 196)])
 
 VARIANTS = {
     # sun: white and gold, the crow of the sun herself

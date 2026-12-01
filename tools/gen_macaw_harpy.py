@@ -13,10 +13,12 @@ import sys
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import harpy_lib as H  # noqa: E402
 import gen_toucan_harpy as Tc  # noqa: E402
+import toucan_kits as TK  # noqa: E402
 from harpy_lib import rgb, ramp  # noqa: E402
 
 NAME = "macaw_harpy"
 Tc.NAME = NAME                                     # the toucan's model and animations, under her name
+TK.LOOK = "macaw"                                  # her own mesh on the toucan's rig (toucan_kits.py)
 
 R = lambda *c: ramp([rgb(*x) for x in c])
 DARK_BEAK = (R((30, 30, 36), (54, 54, 62), (84, 84, 94), (120, 120, 132)), R((14, 14, 18), (26, 26, 30), (44, 44, 50)))
@@ -57,7 +59,7 @@ def paint(v=None):
     """the toucan's painter with her skirt and jewellery recoloured (module globals there)"""
     v = v or DEFAULT
     Tc.LEAF, Tc.RING = v["leaf"], v["ring"]
-    return Tc.paint(v["pal"], v["bib"], v["beak"])
+    return TK.paint(Tc.paint(v["pal"], v["bib"], v["beak"]), v["pal"])
 
 
 def write_variants():
@@ -68,7 +70,7 @@ def write_variants():
 
 
 if __name__ == "__main__":
-    Tc.declare_parts()
-    H.run(NAME, paint, Tc.build_model, Tc.animations, speak="sing", head_center=(0, 22.5 + Tc.L), body_center=(0, 15.5 + Tc.L),
+    TK.declare()
+    H.run(NAME, paint, TK.build_model, Tc.animations, speak="sing", head_center=(0, 22.5 + Tc.L), body_center=(0, 15.5 + Tc.L),
           face_views=[("idle", 0, 0, 0), ("sing", 0.5, 0, 0), ("idle", 0, -40, 8)])
     write_variants()

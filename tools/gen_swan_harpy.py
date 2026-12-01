@@ -11,10 +11,12 @@ import sys
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import harpy_lib as H  # noqa: E402
 import gen_flamingo_harpy as Fl  # noqa: E402
+import flamingo_kits as FK  # noqa: E402
 from harpy_lib import rgb, ramp  # noqa: E402
 
 NAME = "swan_harpy"
 Fl.NAME = NAME                                     # the flamingo's model and animations, under her name
+FK.LOOK = "swan"                                  # her own mesh on the flamingo's rig (flamingo_kits.py)
 R = lambda *c: ramp([rgb(*x) for x in c])
 
 
@@ -49,12 +51,12 @@ def paint(v=None):
     v = v or DEFAULT
     Fl.LEAF, Fl.BLACK = v["skirt"], v["flight"]
     Fl.RING = ramp([rgb(196, 150, 50), rgb(232, 190, 80), rgb(250, 226, 150)])
-    return Fl.paint(v["pal"], v["bib"], v["beak"])
+    return FK.paint(Fl.paint(v["pal"], v["bib"], v["beak"]), v)
 
 
 if __name__ == "__main__":
-    Fl.declare_parts()
-    H.run(NAME, paint, Fl.build_model, Fl.animations, speak="sing", head_center=(0, 23.5 + Fl.L), body_center=(0, 15.5 + Fl.L),
+    FK.declare()
+    H.run(NAME, paint, FK.build_model, Fl.animations, speak="sing", head_center=(0, 23.5 + Fl.L), body_center=(0, 15.5 + Fl.L),
           face_views=[("idle", 0, 0, 0), ("sing", 0.5, 0, 0), ("stand1", 2.0, 0, 0), ("idle", 0, -40, 8)])
     tex_dir = os.path.join(H.REPO, "src", "main", "resources", "assets", "harmontide", "textures", "entity")
     for k, v in VARIANTS.items():

@@ -15,9 +15,11 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import harpy_lib as H  # noqa: E402
 import variant_tools as VT  # noqa: E402
 import gen_crow_harpy as Cr  # noqa: E402
+import crow_kits as K  # noqa: E402
 
 NAME = "ironbeak_harpy"
 Cr.NAME = NAME                                     # the crow's model and animations, under her name
+Cr.KIT = K.Kit(hair="messy", crest="jay", ruff="scarf", wings="pointed", tail="long", outfit="courier", prop="none")   # her own mesh on the crow's rig (crow_kits.py)
 
 SKIN = [(190, 146, 132), (216, 178, 162), (236, 206, 190), (248, 226, 212)]
 SILVER_LEGS = [(70, 76, 90), (110, 118, 134), (150, 158, 176), (190, 198, 214), (226, 232, 244)]

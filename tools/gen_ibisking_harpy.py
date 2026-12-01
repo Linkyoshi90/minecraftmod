@@ -13,10 +13,12 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import harpy_lib as H  # noqa: E402
 from bird_shades import shade as S  # noqa: E402
 import gen_flamingo_harpy as Fl  # noqa: E402
+import flamingo_kits as FK  # noqa: E402
 from harpy_lib import rgb, ramp  # noqa: E402
 
 NAME = "ibisking_harpy"
 Fl.NAME = NAME                                     # the flamingo's model and animations, under her name
+FK.LOOK = "ibisking"                                  # her own mesh on the flamingo's rig (flamingo_kits.py)
 
 R = lambda *c: ramp([rgb(*x) for x in c])
 
@@ -28,7 +30,8 @@ def ibis(hair, fea, flight, bib, skirt, eye="#c8a040"):
     return dict(pal=p, bib=R(*S(bib, 4)), skirt=R(*S(skirt, 4)), flight=R(*S(flight, 4)), beak=(R(*S("#2a2a34", 4)), R(*S("#14141c", 3))))
 
 
-DEFAULT = ibis("#1e3a8a", "#2a4a9a", "#14286a", "#e8c050", "#1e3a8a")
+# the sacred ibis: white, with a black head and neck (her hair) and black lace plumes; the deep blue is her robe and nemes
+DEFAULT = ibis("#1c1c22", "#eeeeea", "#16161c", "#f4f2ea", "#1e3a8a", eye="#5a3a2a")
 
 VARIANTS = {
     # ivory: the sacred white ibis
@@ -47,7 +50,7 @@ def paint(v=None):
     v = v or DEFAULT
     Fl.LEAF, Fl.BLACK = v["skirt"], v["flight"]
     Fl.RING = ramp([rgb(196, 150, 50), rgb(232, 190, 80), rgb(250, 226, 150)])           # gold bracers and pendant
-    return Fl.paint(v["pal"], v["bib"], v["beak"])
+    return FK.paint(Fl.paint(v["pal"], v["bib"], v["beak"]), v)
 
 
 def write_variants():
@@ -58,7 +61,7 @@ def write_variants():
 
 
 if __name__ == "__main__":
-    Fl.declare_parts()
-    H.run(NAME, paint, Fl.build_model, Fl.animations, speak="sing", head_center=(0, 23.5 + Fl.L), body_center=(0, 15.5 + Fl.L),
+    FK.declare()
+    H.run(NAME, paint, FK.build_model, Fl.animations, speak="sing", head_center=(0, 23.5 + Fl.L), body_center=(0, 15.5 + Fl.L),
           face_views=[("idle", 0, 0, 0), ("sing", 0.5, 0, 0), ("stand1", 2.0, 0, 0), ("idle", 0, -40, 8)])
     write_variants()

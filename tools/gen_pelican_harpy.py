@@ -11,11 +11,13 @@ import sys
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import harpy_lib as H  # noqa: E402
 import gen_seagull_harpy as S  # noqa: E402
+import seagull_kits as SK  # noqa: E402
 import variant_tools as VT  # noqa: E402
 from harpy_lib import rgb, ramp  # noqa: E402
 
 NAME = "pelican_harpy"
 S.NAME = NAME                                    # the gull's model and animations, under her name
+SK.LOOK = "pelican"                               # her own mesh on the gull's rig (seagull_kits.py)
 L = S.L
 
 ORANGE_LEGS = [rgb(150, 80, 10), rgb(206, 120, 20), rgb(236, 160, 40), rgb(248, 196, 80), rgb(252, 226, 150)]
@@ -42,12 +44,13 @@ VARIANTS = {
 
 
 def paint(v=DEFAULT):
-    return S.paint(*(v or DEFAULT))
+    v = v or DEFAULT
+    return SK.paint(S.paint(*v), *v)
 
 
 if __name__ == "__main__":
-    S.declare_parts()
-    H.run(NAME, paint, S.build_model, S.animations, speak="sing", head_center=(0, 22.5 + L), body_center=(0, 15.5 + L),
+    SK.declare()
+    H.run(NAME, paint, SK.build_model, S.animations, speak="sing", head_center=(0, 22.5 + L), body_center=(0, 15.5 + L),
           face_views=[("idle", 0, 0, 0), ("sing", 0.5, 0, 0), ("beg", 0.2, 0, 0), ("beg", 0.2, -30, 8)])
-    VT.write_variants(NAME, "white", paint, VARIANTS, S.build_model, S.animations,
+    VT.write_variants(NAME, "white", paint, VARIANTS, SK.build_model, S.animations,
                       rows=[("idle", 0, -20, 6, 10, None), ("fly", 0.4, -30, 10, 10, None), ("idle", 0, -15, 0, 30, (0, 22.5 + L))])

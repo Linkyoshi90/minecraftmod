@@ -14,10 +14,12 @@ import sys
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import harpy_lib as H  # noqa: E402
 import gen_phoenix_harpy as P  # noqa: E402
+import phoenix_kits as PK  # noqa: E402
 import variant_tools as VT  # noqa: E402
 
 NAME = "zhuque_harpy"
 P.NAME = NAME                                      # the phoenix script's model, animations and glow masks, under her name
+PK.LOOK = "zhuque"                                  # her own mesh on the phoenix's rig (phoenix_kits.py)
 
 HOT = lambda r, g, b: r >= 220 and g >= 120 and b < 140     # the gold tips of her flame glow
 JADE = [(10, 60, 40), (20, 96, 64), (36, 136, 90), (70, 176, 124), (120, 214, 168)]
@@ -62,11 +64,12 @@ VARIANTS = {
 
 
 if __name__ == "__main__":
-    P.declare_parts()
-    H.run(NAME, P.paint, P.build_model, P.animations, speak="strike", head_center=(0, 22.5 + P.L), body_center=(0, 15.5 + P.L),
+    PK.declare()
+    paint = PK.painter(P)
+    H.run(NAME, paint, PK.build_model, P.animations, speak="strike", head_center=(0, 22.5 + P.L), body_center=(0, 15.5 + P.L),
           main_views=[("idle", 0, 0, 0), ("idle", 0, -35, 12), ("idle", 0, 90, 0), ("idle", 0, 180, 0),
                       ("strike", 0.3, -25, 10), ("cry", 0.5, -20, 8), ("walk", 0.25, -35, 12), ("fly", 0.0, -20, 10)],
           face_views=[("idle", 0, 0, 0), ("strike", 0.4, 0, 0), ("cry", 0.5, 0, 0), ("idle", 0, -30, 8)])
-    VT.write_variants(NAME, "vermilion", P.paint, VARIANTS, P.build_model, P.animations,
+    VT.write_variants(NAME, "vermilion", paint, VARIANTS, PK.build_model, P.animations,
                       rows=[("idle", 0, -20, 6, 10, None), ("fly", 0.0, -20, 10, 10, None), ("idle", 0, -15, 0, 28, (0, 22.5 + P.L))],
                       glow=lambda tex, suffix: P.write_glowmask(tex, VARIANTS[suffix[1:]].hot if suffix else HOT, suffix))

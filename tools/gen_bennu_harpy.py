@@ -13,10 +13,12 @@ import sys
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import harpy_lib as H  # noqa: E402
 import gen_flamingo_harpy as Fl  # noqa: E402
+import flamingo_kits as FK  # noqa: E402
 from harpy_lib import rgb, ramp  # noqa: E402
 
 NAME = "bennu_harpy"
 Fl.NAME = NAME                                     # the flamingo's model and animations, under her name
+FK.LOOK = "bennu"                                  # her own mesh on the flamingo's rig (flamingo_kits.py)
 
 R = lambda *c: ramp([rgb(*x) for x in c])
 
@@ -33,11 +35,12 @@ BEAK = [(216, 150, 70), (236, 184, 100), (248, 212, 140), (254, 234, 184)]
 TIP = [(226, 120, 90), (240, 150, 116), (250, 186, 150)]
 AMBER = [(120, 80, 10), (180, 130, 20), (230, 184, 50), (250, 222, 130), (255, 246, 210)]
 WHITE_BIB = [(216, 224, 236), (232, 238, 246), (244, 248, 252), (255, 255, 255)]
+# the grey heron: a white head, grey wings and back, slate-black flight feathers and nape plumes, a yellow eye
 DEFAULT = heron(
-    [(30, 60, 110), (50, 90, 150), (76, 124, 186), (116, 164, 216), (170, 206, 240), (226, 240, 252)],
-    [(26, 50, 96), (42, 76, 134), (62, 106, 170), (92, 142, 204), (136, 182, 230), (194, 222, 246), (240, 248, 254)],
-    [(12, 24, 54), (20, 38, 80), (32, 58, 112), (50, 84, 146), (76, 116, 180), (116, 156, 212), (170, 200, 238)],
-    WHITE_BIB, [(30, 60, 110), (76, 124, 186), (186, 212, 240), (244, 248, 252)], eye=AMBER)
+    [(150, 152, 158), (184, 186, 192), (210, 212, 216), (230, 232, 234), (244, 244, 246), (252, 252, 252)],
+    [(70, 74, 82), (96, 100, 110), (124, 128, 138), (150, 154, 164), (178, 182, 190), (206, 208, 214), (232, 234, 238)],
+    [(14, 16, 22), (26, 28, 36), (40, 44, 54), (58, 62, 74), (80, 86, 98), (110, 116, 128), (150, 156, 168)],
+    WHITE_BIB, [(176, 160, 124), (212, 198, 166), (236, 226, 200), (250, 246, 234)], eye=AMBER)
 
 VARIANTS = {
     # grey: the grey heron of the Nile's banks
@@ -68,7 +71,7 @@ def paint(v=None):
     v = v or DEFAULT
     Fl.LEAF, Fl.BLACK = v["skirt"], v["flight"]
     Fl.RING = ramp([rgb(196, 150, 50), rgb(232, 190, 80), rgb(250, 226, 150)])           # gold bracers and pendant
-    return Fl.paint(v["pal"], v["bib"], v["beak"])
+    return FK.paint(Fl.paint(v["pal"], v["bib"], v["beak"]), v)
 
 
 def write_variants():
@@ -79,7 +82,7 @@ def write_variants():
 
 
 if __name__ == "__main__":
-    Fl.declare_parts()
-    H.run(NAME, paint, Fl.build_model, Fl.animations, speak="sing", head_center=(0, 23.5 + Fl.L), body_center=(0, 15.5 + Fl.L),
+    FK.declare()
+    H.run(NAME, paint, FK.build_model, Fl.animations, speak="sing", head_center=(0, 23.5 + Fl.L), body_center=(0, 15.5 + Fl.L),
           face_views=[("idle", 0, 0, 0), ("sing", 0.5, 0, 0), ("stand1", 2.0, 0, 0), ("idle", 0, -40, 8)])
     write_variants()

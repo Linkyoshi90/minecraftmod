@@ -13,10 +13,12 @@ import sys
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import harpy_lib as H  # noqa: E402
 import gen_flamingo_harpy as Fl  # noqa: E402
+import flamingo_kits as FK  # noqa: E402
 from harpy_lib import rgb, ramp  # noqa: E402
 
 NAME = "ibiset_harpy"
 Fl.NAME = NAME                                     # the flamingo's model and animations, under her name
+FK.LOOK = "ibiset"                                  # her own mesh on the flamingo's rig (flamingo_kits.py)
 
 R = lambda *c: ramp([rgb(*x) for x in c])
 
@@ -32,13 +34,16 @@ GOLD_TIP = [(40, 34, 30), (70, 60, 50), (110, 92, 70)]
 DARK_LEG = [(30, 32, 40), (50, 54, 64), (74, 78, 90), (100, 104, 118), (130, 134, 148)]
 AMBER = [(120, 80, 10), (180, 130, 20), (230, 184, 50), (250, 222, 130), (255, 246, 210)]
 BEAK = [(40, 44, 54), (70, 76, 90), (110, 116, 130), (150, 156, 170)]
+# the American white ibis: all white with black wingtips, a red bill and legs, pale blue eyes; the blue is her tabard
 DEFAULT = ibis(
-    [(16, 30, 90), (28, 54, 140), (46, 86, 186), (84, 130, 220), (140, 180, 240), (210, 228, 252)],
-    [(14, 28, 80), (24, 48, 130), (40, 78, 176), (70, 120, 214), (120, 166, 236), (190, 216, 248), (240, 246, 255)],
-    [(8, 12, 36), (12, 20, 56), (20, 34, 86), (30, 50, 120), (48, 76, 156), (84, 116, 192), (140, 170, 226)],
+    [(186, 186, 190), (214, 214, 218), (234, 234, 236), (246, 246, 248), (252, 252, 252), (255, 255, 255)],
+    [(190, 190, 196), (216, 216, 222), (234, 234, 238), (246, 246, 248), (252, 252, 252), (255, 255, 255), (255, 255, 255)],
+    [(10, 10, 12), (20, 20, 24), (34, 34, 40), (52, 52, 60), (80, 80, 90), (120, 120, 130), (170, 170, 180)],
     [(150, 110, 30), (200, 156, 50), (236, 200, 90), (250, 228, 150)],
     [(30, 60, 150), (70, 110, 200), (230, 190, 90), (250, 228, 150)],
-    BEAK, GOLD_TIP, DARK_LEG, eye=AMBER)
+    [(190, 70, 60), (220, 100, 86), (238, 132, 116), (250, 166, 150)], [(110, 30, 30), (150, 50, 46), (190, 80, 70)],
+    [(180, 60, 56), (210, 90, 80), (232, 120, 106), (246, 156, 140), (254, 196, 184)],
+    eye=[(80, 110, 140), (120, 150, 180), (160, 190, 214), (200, 220, 236), (236, 244, 250)])
 
 VARIANTS = {
     # sacred: the white and black of the sacred ibis of the Nile
@@ -73,7 +78,7 @@ def paint(v=None):
     v = v or DEFAULT
     Fl.LEAF, Fl.BLACK = v["skirt"], v["flight"]
     Fl.RING = ramp([rgb(196, 150, 50), rgb(232, 190, 80), rgb(250, 226, 150)])           # gold bracers and pendant
-    return Fl.paint(v["pal"], v["bib"], v["beak"])
+    return FK.paint(Fl.paint(v["pal"], v["bib"], v["beak"]), v)
 
 
 def write_variants():
@@ -84,7 +89,7 @@ def write_variants():
 
 
 if __name__ == "__main__":
-    Fl.declare_parts()
-    H.run(NAME, paint, Fl.build_model, Fl.animations, speak="sing", head_center=(0, 23.5 + Fl.L), body_center=(0, 15.5 + Fl.L),
+    FK.declare()
+    H.run(NAME, paint, FK.build_model, Fl.animations, speak="sing", head_center=(0, 23.5 + Fl.L), body_center=(0, 15.5 + Fl.L),
           face_views=[("idle", 0, 0, 0), ("sing", 0.5, 0, 0), ("stand1", 2.0, 0, 0), ("idle", 0, -40, 8)])
     write_variants()

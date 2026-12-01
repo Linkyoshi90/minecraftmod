@@ -14,10 +14,12 @@ import sys
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import harpy_lib as H  # noqa: E402
 import gen_owl_harpy as Ow  # noqa: E402
+import owl_kits as OK  # noqa: E402
 from harpy_lib import rgb, ramp  # noqa: E402
 
 NAME = "stigowl_harpy"
 Ow.NAME = NAME                                     # the owl's model and animations, under her name
+OK.LOOK = "stigowl"                                  # her own mesh on the owl's rig (owl_kits.py)
 
 R = lambda *c: ramp([rgb(*x) for x in c])
 LEG = R((20, 20, 26), (40, 40, 50), (66, 66, 80), (100, 100, 116), (140, 140, 156))
@@ -29,9 +31,10 @@ def owl(hair, fea, eye, moss):
     return dict(pal=Ow.variant_pal(R(*hair), R(*fea), eye, LEG), moss=R(*moss))
 
 
-DEFAULT = owl([(14, 16, 26), (26, 30, 46), (44, 50, 74), (76, 84, 112), (130, 138, 170), (200, 206, 228)],
-              [(12, 14, 24), (24, 28, 44), (40, 46, 70), (66, 74, 104), (104, 112, 146), (160, 168, 200), (222, 226, 242)],
-              BLUE_EYES, [(20, 24, 40), (34, 40, 64), (60, 70, 104), (96, 108, 146), (150, 160, 196)])
+# the stygian owl: sooty dark brown, pale streaks, yellow eyes; a slate hood and cape barred in silver
+DEFAULT = owl([(20, 16, 14), (36, 30, 26), (56, 46, 40), (82, 70, 60), (120, 106, 92), (176, 162, 146)],
+              [(16, 12, 10), (30, 24, 20), (48, 40, 34), (72, 60, 50), (104, 90, 76), (150, 136, 118), (206, 194, 176)],
+              AMBER, [(20, 24, 36), (34, 40, 58), (56, 64, 88), (86, 96, 124), (130, 140, 170)])
 
 VARIANTS = {
     "ash": owl([(30, 30, 32), (54, 54, 58), (84, 84, 90), (120, 120, 128), (164, 164, 172), (214, 214, 220)],
@@ -51,7 +54,7 @@ VARIANTS = {
 
 def paint(v=None):
     v = v or DEFAULT
-    return Ow.paint(v["pal"], MOSS=v["moss"])
+    return OK.paint(Ow.paint(v["pal"], MOSS=v["moss"]), v)
 
 
 def write_variants():
@@ -62,7 +65,7 @@ def write_variants():
 
 
 if __name__ == "__main__":
-    Ow.declare_parts()
-    H.run(NAME, paint, Ow.build_model, Ow.animations, speak="hoot", head_center=(0, 22.5 + Ow.L), body_center=(0, 15.5 + Ow.L),
+    OK.declare()
+    H.run(NAME, paint, OK.build_model, Ow.animations, speak="hoot", head_center=(0, 22.5 + Ow.L), body_center=(0, 15.5 + Ow.L),
           face_views=[("idle", 0, 0, 0), ("hoot", 0.5, 0, 0), ("sleep", 1.0, 0, 0), ("idle", 3.5, 0, 0)])
     write_variants()

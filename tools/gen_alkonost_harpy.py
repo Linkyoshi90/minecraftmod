@@ -14,9 +14,11 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import harpy_lib as H  # noqa: E402
 import variant_tools as VT  # noqa: E402
 import gen_crow_harpy as Cr  # noqa: E402
+import crow_kits as K  # noqa: E402
 
 NAME = "alkonost_harpy"
 Cr.NAME = NAME                                     # the crow's model and animations, under her name
+Cr.KIT = K.Kit(hair="fluffy", crest="kokoshnik", ruff="fluff", wings="round", tail="plumes", outfit="robe", prop="none")   # her own mesh on the crow's rig (crow_kits.py)
 
 SKIN = [(214, 176, 158), (236, 204, 188), (248, 226, 212), (254, 242, 232)]
 LEG = [(170, 120, 40), (210, 160, 60), (236, 196, 90), (250, 224, 140), (255, 244, 200)]

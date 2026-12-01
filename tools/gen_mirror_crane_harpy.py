@@ -15,10 +15,12 @@ import sys
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import harpy_lib as H  # noqa: E402
 import gen_flamingo_harpy as Fl  # noqa: E402
+import flamingo_kits as FK  # noqa: E402
 from harpy_lib import rgb, ramp  # noqa: E402
 
 NAME = "mirror_crane_harpy"
 Fl.NAME = NAME                                     # the flamingo's model and animations, under her name
+FK.LOOK = "crane"                                  # her own mesh on the flamingo's rig (flamingo_kits.py)
 
 R = lambda *c: ramp([rgb(*x) for x in c])
 
@@ -32,14 +34,15 @@ def crane(hair, fea, flight, bib, skirt, beak, tip, leg, eye=None):
 
 GOLD_TIP = [(150, 110, 30), (210, 166, 60), (244, 210, 120)]
 DARK_LEG = [(30, 32, 40), (50, 54, 64), (74, 78, 90), (100, 104, 118), (130, 134, 148)]
+# the red-crowned crane: white, a black neck (her hair) and black secondaries, the red crown (her topknot); an indigo hakama
 DEFAULT = crane(
-    [(20, 40, 110), (34, 66, 160), (60, 100, 200), (110, 150, 226), (176, 204, 244), (230, 240, 255)],
-    [(18, 36, 100), (30, 60, 150), (52, 92, 190), (90, 136, 220), (150, 188, 240), (210, 228, 252), (246, 250, 255)],
-    [(8, 14, 40), (14, 24, 64), (22, 38, 96), (34, 56, 130), (56, 84, 166), (96, 126, 200), (150, 176, 230)],
+    [(10, 10, 12), (20, 20, 24), (34, 34, 40), (52, 52, 60), (80, 80, 90), (120, 120, 130)],
+    [(196, 198, 204), (220, 222, 228), (236, 238, 242), (246, 248, 250), (252, 252, 254), (255, 255, 255), (255, 255, 255)],
+    [(10, 10, 12), (20, 20, 24), (34, 34, 40), (52, 52, 60), (80, 80, 90), (120, 120, 130), (170, 170, 180)],
     [(226, 232, 244), (240, 244, 252), (248, 250, 255), (255, 255, 255)],
-    [(40, 70, 160), (90, 130, 210), (190, 210, 244), (246, 250, 255)],
-    [(90, 110, 140), (130, 150, 180), (170, 188, 214), (206, 220, 240)], GOLD_TIP, DARK_LEG,
-    eye=[(120, 80, 10), (180, 130, 20), (230, 184, 50), (250, 222, 130), (255, 246, 210)])
+    [(20, 24, 50), (34, 40, 80), (56, 64, 116), (90, 100, 156)],
+    [(110, 116, 96), (140, 146, 124), (170, 176, 154), (200, 204, 186)], GOLD_TIP, DARK_LEG,
+    eye=[(40, 24, 14), (70, 44, 26), (100, 66, 40), (140, 100, 64), (180, 140, 100)])
 
 VARIANTS = {
     # white: the red-crowned crane's black and white, a red crown in her hair
@@ -82,7 +85,7 @@ def paint(v=None):
     v = v or DEFAULT
     Fl.LEAF, Fl.BLACK = v["skirt"], v["flight"]
     Fl.RING = ramp([rgb(196, 150, 50), rgb(232, 190, 80), rgb(250, 226, 150)])           # gold bracers and pendant
-    return Fl.paint(v["pal"], v["bib"], v["beak"])
+    return FK.paint(Fl.paint(v["pal"], v["bib"], v["beak"]), v)
 
 
 def write_variants():
@@ -93,7 +96,7 @@ def write_variants():
 
 
 if __name__ == "__main__":
-    Fl.declare_parts()
-    H.run(NAME, paint, Fl.build_model, Fl.animations, speak="sing", head_center=(0, 23.5 + Fl.L), body_center=(0, 15.5 + Fl.L),
+    FK.declare()
+    H.run(NAME, paint, FK.build_model, Fl.animations, speak="sing", head_center=(0, 23.5 + Fl.L), body_center=(0, 15.5 + Fl.L),
           face_views=[("idle", 0, 0, 0), ("sing", 0.5, 0, 0), ("stand1", 2.0, 0, 0), ("idle", 0, -40, 8)])
     write_variants()

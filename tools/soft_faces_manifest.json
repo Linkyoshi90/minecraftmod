@@ -7,7 +7,7 @@
   "albatross_harpy": "543163af7e91899270210cc65ca359ce",
   "albatross_harpy_hatchling": "9c2fddc714a6c5474d2c624fe56a6ef2",
   "alebrije_dragon": "0b8c8dbc703034843bd550431b6c55d8",
-  "alkonost_harpy": "e37e1c52af03a6ac1c30f5faccadb487",
+  "alkonost_harpy": "0ddc9a4a0fcbff866c47d3cb26b9206d",
   "alkonost_harpy_hatchling": "c820b570dbd821bbbedaf5c694fd8579",
   "alpaca_centaur": "f9fa891422ee32ba1e872bdc7b9e9b28",
   "alraune_flora": "7a29e9feee79d9c5f508ec6b785e6fa2",
@@ -32,7 +32,7 @@
   "archelon_lizardfolk": "ff5f4e844de253b3445b9ffaca06c0ec",
   "arctic_kitsune": "e6ae3fd22bf25c5ec53e38cea8abe97b",
   "argentinosaurus_lizardfolk": "51f0c65739b44703b6102da230c6b5a5",
-  "argentowlis_harpy": "98af470c3442d5d2743060a9ba943312",
+  "argentowlis_harpy": "111cf8235e50017b3f69dec4651c36c1",
   "argentowlis_harpy_hatchling": "47f81b77b1cae2b13e22e6aaf9eaf54c",
   "ark_seraphim_centaur": "1395ab19577908270da52262a09015f1",
   "armadillo_armoured": "2277a1101d997de4705908f68236b183",
@@ -57,7 +57,7 @@
   "behemoth_devil": "d4f49ceb0f58d0d3cdaca31407d71e07",
   "bellmare_centaur": "24a9d113a928741bb26f603122bf93c8",
   "beluga_mermaid": "34e7ade5134331aadc2988cf9794c15c",
-  "bennu_harpy": "e3e737e0a10fa1bda7342274a96e940d",
+  "bennu_harpy": "8a344d242784bda6d2488e5a088ecc41",
   "bennu_harpy_hatchling": "f244c7597dba1de66ef44fae9388fd11",
   "bison_minotaur": "cc70aa499b776cb7add6e4e876fa7f2f",
   "bison_minotaur_male": "4cc87c7342d974a4e89136f2315cd810",
@@ -123,7 +123,7 @@
   "coin_magpie_harpy": "b6984ea63a0abab8c1d84d13641cd1a8",
   "coin_magpie_harpy_hatchling": "24bad34703d48a4346e9a03deda64e65",
   "conch_turtle_lizardfolk": "746fbe3067d225c5f2075d13e009270c",
-  "condorune_harpy": "ddb485b87ecc49abc1946281cc617471",
+  "condorune_harpy": "f76b16ec5e5afabdf9348ecbe75354e9",
   "condorune_harpy_hatchling": "f3f7aff61d287d40c9c2d704fbc4a7af",
   "copper_slime": "88bb8137cfb681376e83116ba6edbe26",
   "cordyceps_undead": "f46bacb07cdc22cd40d877012220dd85",
@@ -131,7 +131,7 @@
   "crab_crustacean": "7c0b54218d386db880261d92e158a78d",
   "croc_lizardfolk": "4d35880bc6948e0d9917e77ba3752876",
   "crocora_lizardfolk": "eaeb911933c14479b65d8a04982e3a32",
-  "crow_harpy": "fc751fa2601ce4a59f273f2bb8cee220",
+  "crow_harpy": "962d99fff16993539905924dfaeb7758",
   "crow_harpy_hatchling": "8dabc9df5445c3d869753eaf977ea2ab",
   "cu_sith_canid": "10a99857f6b7848d5df042b8e639045a",
   "cursed_blade_undead": "36061bf1cf9a27633a53cd3914623a79",
@@ -159,7 +159,7 @@
   "dromedary_centaur": "de077ad6538094bc1930e8220728fbb8",
   "drowned_undead": "adfcd4ce1166665f1abc2ea906932da7",
   "dryad_flora": "6854d8affce2b1f474c6a08a0fd93893",
-  "duck_harpy": "347cf3e0a2f263e68c8672b67c1b1df2",
+  "duck_harpy": "eafb9653c3db0572bb8f3f4e79f1c9c7",
   "duck_harpy_hatchling": "97423b1b71a195766d4d65a061cbf0f0",
   "dugong_mermaid": "5e3c680c78c2babb832b2a4a1cdcfc5e",
   "dullahan_undead": "505d345f8148dd4495a0b7b1fd6c50ed",
@@ -171,9 +171,9 @@
   "echidna_lamia": "41829492ef8c4314e1e4d2bcdff14c12",
   "eel_mermaid": "3fa0f5ed4d6f49a7fd24d340897cee1d",
   "elephant_centaur": "555151ed091ef67c23dce10887fae554",
-  "emberu_harpy": "6ee8383b286512fd07b39567bb301252",
+  "emberu_harpy": "ab02c3ca84d0e69c07b3356f15e11665",
   "emberu_harpy_hatchling": "12e286e06267235ae909ea510d47be98",
-  "emu_harpy": "d4952a03f711ddd6d5a0d3ee24e839dc",
+  "emu_harpy": "c90815f7abdb06578c50c3b409261579",
   "emu_harpy_hatchling": "101cc4cd2861a92d2102eecd0ae485b9",
   "ender_dragon": "c71c8698861812a3cef8e3b5fd1ed37a",
   "ender_slime": "8a301c18326d6739752d58b6d3884d41",
@@ -203,7 +203,7 @@
   "galapagos_tortoise_lizardfolk": "18492f07db733ef87325de5492202725",
   "gandharva_elf": "5c2e872dd2360063f5f3137edb64d02e",
   "gargoyle_construct": "b7f13683653081f47d9dfb470b1117f0",
-  "garuda_harpy": "37082af86a84f3977d6d010869b0b1d6",
+  "garuda_harpy": "faa8483f782a1c2592378a99956c3fbb",
   "garuda_harpy_hatchling": "ad5a88c6928f7076bb7bc4721ed6866d",
   "gashadokuro_undead": "b221e85dc981e2a0e29fc12b170a3bb6",
   "gecko_lizardfolk": "631ba522d3c6992a05740ce2eb2557b2",
@@ -246,19 +246,19 @@
   "horse_centaur": "7a7c44906bff0880040e1fc0d00848fd",
   "house_mouse_rodent": "e4ea21ab8008721129efb46e3396f195",
   "huli_jing_kitsune": "5d71ac1cc86c68b80dbefc1e490564cd",
-  "hummingbird_harpy": "86ef242ecdc9da3e2dbbf734f01e3286",
+  "hummingbird_harpy": "3aece0dd55163788137646a93db79bc1",
   "hummingbird_harpy_hatchling": "a6dd694d7d8124ff9a33cc9f9eafe663",
   "hyena_canid": "398f8aa5b00ca34ca4d65c8e576d9daf",
-  "ibiset_harpy": "c948c152c45adb7adfba3f7b68706040",
+  "ibiset_harpy": "89c0f42a4e8b8886dbfd0d43427a4584",
   "ibiset_harpy_hatchling": "e57bf6074447dee289f032a5547edcd9",
-  "ibisking_harpy": "30c2922037030aa7652d9d210af89c4f",
+  "ibisking_harpy": "7c95f45c1ae0caba9da49322aa89f738",
   "ibisking_harpy_hatchling": "4229dcfbd3dab4cf551553d25cd3260d",
   "ifrit_devil": "3560085de4549257ea28b790a3c11ed4",
   "iguana_lizardfolk": "1d1f575792915079fcad1dc4459b8d3a",
   "ika_mollusk": "30a7ef07768dc07a504858f19b8ffcd2",
   "inaba_jackalope": "01a6b59b98e1ffaa14eaa2dde8a045fa",
   "iron_kobold_lizardfolk": "99e3cb8cee5f47fa2d30a27612ed18d5",
-  "ironbeak_harpy": "efa561dd7198656327b7be627763c0f1",
+  "ironbeak_harpy": "5f44b82311994bf925ecfa1a23702973",
   "ironbeak_harpy_hatchling": "2b089064cb565dc344796c8a1f740951",
   "ittan_momen_devil": "2c3a55e5167b7212912c8355f183ef57",
   "jack_jackalope": "c5bf1539a161c8234cfd327ea7734e02",
@@ -292,9 +292,9 @@
   "kun_dragon": "d2c65d398d53cefbe4af8f947e3749cd",
   "ladybug_bug": "bc88a02fed62047cf20d97b37faabddb",
   "lamassu_centaur": "e17c9487468ac0f2a1c30fdb922b63cd",
-  "landharpy_harpy": "b45820006b2c927bad546651d8f5c70f",
+  "landharpy_harpy": "3107c4feddfa4b6a4165e48d6bfba650",
   "landharpy_harpy_hatchling": "bdbaab727218029580cc142473bcc463",
-  "lechuza_harpy": "0d4dcacce4421ca25420028b4a18c363",
+  "lechuza_harpy": "705c472f81b67a3f35403dca9a226b6b",
   "lechuza_harpy_hatchling": "1e1ed899916982862cb5dbbb03805289",
   "lemur_rodent": "7aba6ef0266852996636f8bf80c2cf86",
   "leshy_flora": "ffd4bcb57aec360fe72841d95339bf6b",
@@ -312,7 +312,7 @@
   "lost_soul_undead": "f35094700075ae3e1008d1982c904572",
   "lotus_flora": "968a741809290f32a5134b95f77f855b",
   "lynx_nekomata": "deb56b540d1f7a9c72c84a5334cedf7f",
-  "macaw_harpy": "ad04235acdec4b79120fad2c680d1b93",
+  "macaw_harpy": "b9eb85b278a96bd2d69813a9b810dca5",
   "macaw_harpy_hatchling": "ac6d8e65d83ec7cddb196ad9a6b4c82a",
   "macawtl_dragon": "120ea62f9b5a38369d452c8a2157db4b",
   "mad_hatter_elf": "4ef0cd544620b813046c2765b6bcceb7",
@@ -335,7 +335,7 @@
   "min_min_mollusk": "ab86a3a26b5a279760e0a5d0eec03a59",
   "minoan_minotaur": "d07c3b71945b1a2338bf0352a6c8e88c",
   "minoan_minotaur_male": "5a7535b785f1082792f26210f9c8f491",
-  "mirror_crane_harpy": "97f765f1b74510ade2b4bc53a02af47f",
+  "mirror_crane_harpy": "f0a9e847a937e5d8a4fb16b8956c0985",
   "mirror_crane_harpy_hatchling": "5031cd4725ebac9fa9e99b6567921f79",
   "mixed_slime": "502deb6cd137c4026da0ea5be23c875a",
   "mole_rodent": "1ca1ecb43d272285dfb28628fba61d53",
@@ -353,7 +353,7 @@
   "moth_bug": "c44c291e104622f768f3d17ccaa656df",
   "moth_larva_bug": "3451db005b7aa35c86d9cc545654e923",
   "mothman_bug": "e31ed61e6338c91bebd5bc6d2db1a070",
-  "motmora_harpy": "a048b565fa0717609a100e1350617808",
+  "motmora_harpy": "d14f1f4b4e611aa976867678b3e61831",
   "motmora_harpy_hatchling": "0017c810b4e4258e2ea6e44d8e3a323a",
   "mucus_toad": "00a94d12945e826cbaa28a58500c9a69",
   "mucus_toad_froglet": "736c4e4ef3fb706637e7f7ee19574b21",
@@ -400,7 +400,7 @@
   "peaflare_harpy": "39608f08b9f20b22db515e07e9bc470c",
   "peaflare_harpy_hatchling": "1c5ed3b1dc0b39f51fca21569bb03921",
   "pegasus_centaur": "0ac81c6ca889c3815ac51cc0904b70af",
-  "pelican_harpy": "9c643828e55fd73c8d3448233a9751f3",
+  "pelican_harpy": "dc5f72d8646c89fcf1fc39a37579f114",
   "pelican_harpy_hatchling": "efa8ecadc361aea668996a2611e4e1f5",
   "penguin_harpy": "a0fab6904b229bc8191b0ea4fa320afb",
   "penguin_harpy_hatchling": "ab3f44f34b48efbca8e0af68e0115e68",
@@ -417,11 +417,11 @@
   "poison_dart_frog_froglet": "eb14675f2a2bd588efbb1e8aa43ff3d6",
   "polar_bear_canid": "564ed8abd744cd0c2a94860a25826126",
   "poltergeist_undead": "9070ac5ccf4f206868a382f5a1a13cd0",
-  "poultry_harpy": "56ef59c66fea08d4ca76df177d4c922d",
+  "poultry_harpy": "d56ac719c80b8945f0dd3467d817ccac",
   "poultry_harpy_hatchling": "32d8461d11dcc08574a549419f7148ab",
   "prairhorn_centaur": "8aa484d06851452e4bd80f5bdb141778",
   "pufferfish_mermaid": "3ec1fcd7c99f398d30f27cc2ba187a61",
-  "pumpkingull_harpy": "94d4a6a3571c79ee30c544ea484f6a21",
+  "pumpkingull_harpy": "838efe417e093a69d1a56479e1b52f1a",
   "pumpkingull_harpy_hatchling": "a8a2d7ed279ca91d9253b77c95784394",
   "python_lamia": "e97aa590d3b2c2261c00a78b66fa9ba7",
   "qilin_centaur": "820c5b53362ee0e3770e24e3852ad5e7",
@@ -441,7 +441,7 @@
   "reedbull_minotaur_male": "4ec61dd755c72154ae2898e9806449f1",
   "reeffin_mermaid": "603b3692b4f31c07eb0c1439ba20a7bf",
   "reindeer_centaur": "b4efecd5632b4642e78b84cc6209248c",
-  "reliquary_dove_harpy": "623d402231d4f5bc216cfd0971b8d07f",
+  "reliquary_dove_harpy": "efc964eb83fac6667c45901662ac4036",
   "reliquary_dove_harpy_hatchling": "7eb338e5b9b328fc862fa3d879f8ecc6",
   "repeadead_undead": "7e8ac012b68356e8679c0ffc2d942680",
   "rheintalensis_canid": "2d7d5911db091a2729680c6b540bc63c",
@@ -453,7 +453,7 @@
   "riflebird_harpy_hatchling": "6165e45e7d58975d8ae271b23d4d787a",
   "riverdillo_armoured": "d38cd65f755e36b117d224d8b5a7ba44",
   "rlff_bug": "75aef9a6cb5dfb4c9424c70de08e40b3",
-  "roc_harpy": "279247c927f1b3617d8d9343a9d030d2",
+  "roc_harpy": "630abdc3c3485039a324c781881c6e97",
   "roc_harpy_hatchling": "687eeae7d6c92b63a7ce1c25087d9fb0",
   "rockhyrax_rodent": "7497be29bdde0ae22b7444a6705adf09",
   "rokurokubi_devil": "fd5832f61d778991c3c008a86a31c0e4",
@@ -496,7 +496,7 @@
   "skjoldram_minotaur": "3f810fa1143425ecb1f990fdb6725feb",
   "skjoldram_minotaur_male": "3e6bfc4cb8ab54d900974c2ac0e540be",
   "skunk_rodent": "bbd1379ad94dba6388a680ccff027fa9",
-  "skycrow_harpy": "01a96a8cb143aafe846b629023417ad6",
+  "skycrow_harpy": "6128a4f968fe650331339059051c8ae8",
   "skycrow_harpy_hatchling": "f586ad01dfb92890bb59f691c2cf3921",
   "slothren_armoured": "04736cde4d645e7c0e5e6ef603f8b9f5",
   "smilodon_nekomata": "527989bc56cb1bc545da0547b7a343ca",
@@ -523,13 +523,13 @@
   "squirricerat_rodent": "569278a06ce3c5ee7ee799e8f4ef5392",
   "stagel_centaur": "81b495389efef42420819cbb90881ce9",
   "starfish_crustacean": "181a35649cec8c5a7089bbac2067e612",
-  "stigowl_harpy": "154e4486a6744d5541562efc77e0ed0a",
+  "stigowl_harpy": "f6478e59c0d46855af53873fe740628f",
   "stigowl_harpy_hatchling": "cd298dae4684326dff5af569a58ea270",
   "succubus_devil": "08fa0a3a55746ea9896320b4e427dfbb",
   "sun_wukong_rodent": "56d81e49da2d5a7e472bdf1dd89f06d3",
   "sunflower_flora": "bd80213354faffcae8e3be614a2e1906",
   "surinam_toad": "b151cf126fa2ca22c77e17593fd20f62",
-  "swan_harpy": "9999cf307f00063d9697fac06f70c961",
+  "swan_harpy": "31a85d92655b17aa1411bbb68743bd79",
   "swan_harpy_hatchling": "4e03c128cf00a1a841d83ed33b31be78",
   "sword_koi_mermaid": "ba63b7a753424e2f06e5e2346643c152",
   "sylph_elf": "98521f291e76e5b2181998985988e9b9",
@@ -596,15 +596,15 @@
   "xiangliu_lamia": "d51165bf2d99cb0cf0cdbc353977b0d8",
   "yak_minotaur": "1c03268d20d713dbd71364adec4a8499",
   "yak_minotaur_male": "c364e0268cf31fd07bc7d0cacf3eefe0",
-  "yatagarasu_harpy": "73123895cd216ae9bc6ac1d88c2b5654",
+  "yatagarasu_harpy": "f49ca72c1dee57abc4876da55e40119f",
   "yatagarasu_harpy_hatchling": "eff3a62adb5bf45f5cb9c29595862c60",
   "yeti_canid": "bbaeb35a5be0741a9db5b6a4e5caaaf7",
   "yuki_onna_undead": "751681f7e68bea5263f41920e53a5a0a",
   "yurei_undead": "eda3ddeb7689d91679cd570de6a413d1",
   "zebra_centaur": "8e2cae977ddf7e8a53d9102b9527dac8",
-  "zhuque_harpy": "c2a0a756e803a55a1c3ffb92c09a9767",
+  "zhuque_harpy": "c37648be1851343a6ba542a83040f026",
   "zhuque_harpy_hatchling": "744be358a693c0f203ef3ef52743af17",
-  "ziz_harpy": "3e225a0191a5a77808e13eea721cb305",
+  "ziz_harpy": "8e6c0b2c072ad7b7ddcffba8b620b818",
   "ziz_harpy_hatchling": "18de2dc478c6d1a9c7bb6b45c628f5f6",
   "zoglintaur_centaur": "b462c6ef0a7256ac489325777c573292",
   "zombie_undead": "2bc1dedb8176e1f2c3f9936f66cc4339"
@@ -1778,8 +1778,8 @@
    {
     "lids": [
      [
-      143,
-      119,
+      15,
+      115,
       26,
       14,
       3,
@@ -1791,8 +1791,8 @@
      "cap": {
       "down": {
        "uv": [
-        64,
-        219
+        243,
+        186
        ],
        "uv_size": [
         1,
@@ -1801,8 +1801,8 @@
       },
       "east": {
        "uv": [
-        33,
-        86
+        132,
+        49
        ],
        "uv_size": [
         32,
@@ -1811,8 +1811,8 @@
       },
       "north": {
        "uv": [
-        198,
-        53
+        66,
+        49
        ],
        "uv_size": [
         32,
@@ -1821,8 +1821,8 @@
       },
       "south": {
        "uv": [
-        0,
-        86
+        99,
+        49
        ],
        "uv_size": [
         32,
@@ -1831,8 +1831,8 @@
       },
       "up": {
        "uv": [
-        99,
-        86
+        198,
+        49
        ],
        "uv_size": [
         32,
@@ -1841,8 +1841,8 @@
       },
       "west": {
        "uv": [
-        66,
-        86
+        165,
+        49
        ],
        "uv_size": [
         32,
@@ -1853,8 +1853,8 @@
      "head": {
       "down": {
        "uv": [
-        165,
-        53
+        33,
+        49
        ],
        "uv_size": [
         32,
@@ -1863,8 +1863,8 @@
       },
       "east": {
        "uv": [
-        66,
-        53
+        172,
+        0
        ],
        "uv_size": [
         32,
@@ -1873,8 +1873,8 @@
       },
       "north": {
        "uv": [
-        0,
-        53
+        106,
+        0
        ],
        "uv_size": [
         32,
@@ -1883,8 +1883,8 @@
       },
       "south": {
        "uv": [
-        33,
-        53
+        139,
+        0
        ],
        "uv_size": [
         32,
@@ -1893,8 +1893,8 @@
       },
       "up": {
        "uv": [
-        132,
-        53
+        0,
+        49
        ],
        "uv_size": [
         32,
@@ -1903,8 +1903,8 @@
       },
       "west": {
        "uv": [
-        99,
-        53
+        205,
+        0
        ],
        "uv_size": [
         32,
@@ -1941,8 +1941,8 @@
      ]
     ],
     "rect": [
+     106,
      0,
-     53,
      32,
      32
     ],
@@ -6092,8 +6092,8 @@
    {
     "lids": [
      [
-      0,
-      146,
+      128,
+      119,
       26,
       14,
       3,
@@ -6105,8 +6105,8 @@
      "cap": {
       "down": {
        "uv": [
-        148,
-        222
+        183,
+        197
        ],
        "uv_size": [
         1,
@@ -6187,7 +6187,7 @@
       },
       "north": {
        "uv": [
-        224,
+        204,
         0
        ],
        "uv_size": [
@@ -6255,7 +6255,7 @@
      ]
     ],
     "rect": [
-     224,
+     204,
      0,
      32,
      32
@@ -10406,8 +10406,8 @@
    {
     "lids": [
      [
-      207,
-      121,
+      230,
+      119,
       26,
       14,
       3,
@@ -10419,8 +10419,8 @@
      "cap": {
       "down": {
        "uv": [
-        176,
-        218
+        18,
+        212
        ],
        "uv_size": [
         1,
@@ -10430,7 +10430,7 @@
       "east": {
        "uv": [
         33,
-        88
+        86
        ],
        "uv_size": [
         32,
@@ -10439,7 +10439,7 @@
       },
       "north": {
        "uv": [
-        217,
+        198,
         53
        ],
        "uv_size": [
@@ -10450,7 +10450,7 @@
       "south": {
        "uv": [
         0,
-        88
+        86
        ],
        "uv_size": [
         32,
@@ -10460,7 +10460,7 @@
       "up": {
        "uv": [
         99,
-        88
+        86
        ],
        "uv_size": [
         32,
@@ -10470,7 +10470,7 @@
       "west": {
        "uv": [
         66,
-        88
+        86
        ],
        "uv_size": [
         32,
@@ -10481,7 +10481,7 @@
      "head": {
       "down": {
        "uv": [
-        184,
+        165,
         53
        ],
        "uv_size": [
@@ -10491,7 +10491,7 @@
       },
       "east": {
        "uv": [
-        85,
+        66,
         53
        ],
        "uv_size": [
@@ -10501,7 +10501,7 @@
       },
       "north": {
        "uv": [
-        19,
+        0,
         53
        ],
        "uv_size": [
@@ -10511,7 +10511,7 @@
       },
       "south": {
        "uv": [
-        52,
+        33,
         53
        ],
        "uv_size": [
@@ -10521,7 +10521,7 @@
       },
       "up": {
        "uv": [
-        151,
+        132,
         53
        ],
        "uv_size": [
@@ -10531,7 +10531,7 @@
       },
       "west": {
        "uv": [
-        118,
+        99,
         53
        ],
        "uv_size": [
@@ -10569,7 +10569,7 @@
      ]
     ],
     "rect": [
-     19,
+     0,
      53,
      32,
      32
@@ -21604,8 +21604,8 @@
    {
     "lids": [
      [
-      143,
-      119,
+      170,
+      86,
       26,
       14,
       3,
@@ -21617,8 +21617,8 @@
      "cap": {
       "down": {
        "uv": [
-        64,
-        219
+        166,
+        177
        ],
        "uv_size": [
         1,
@@ -21627,8 +21627,8 @@
       },
       "east": {
        "uv": [
-        33,
-        86
+        99,
+        53
        ],
        "uv_size": [
         32,
@@ -21637,7 +21637,7 @@
       },
       "north": {
        "uv": [
-        198,
+        33,
         53
        ],
        "uv_size": [
@@ -21647,8 +21647,8 @@
       },
       "south": {
        "uv": [
-        0,
-        86
+        66,
+        53
        ],
        "uv_size": [
         32,
@@ -21657,8 +21657,8 @@
       },
       "up": {
        "uv": [
-        99,
-        86
+        165,
+        53
        ],
        "uv_size": [
         32,
@@ -21667,8 +21667,8 @@
       },
       "west": {
        "uv": [
-        66,
-        86
+        132,
+        53
        ],
        "uv_size": [
         32,
@@ -21679,7 +21679,7 @@
      "head": {
       "down": {
        "uv": [
-        165,
+        0,
         53
        ],
        "uv_size": [
@@ -21689,8 +21689,8 @@
       },
       "east": {
        "uv": [
-        66,
-        53
+        152,
+        0
        ],
        "uv_size": [
         32,
@@ -21699,8 +21699,8 @@
       },
       "north": {
        "uv": [
-        0,
-        53
+        86,
+        0
        ],
        "uv_size": [
         32,
@@ -21709,8 +21709,8 @@
       },
       "south": {
        "uv": [
-        33,
-        53
+        119,
+        0
        ],
        "uv_size": [
         32,
@@ -21719,8 +21719,8 @@
       },
       "up": {
        "uv": [
-        132,
-        53
+        218,
+        0
        ],
        "uv_size": [
         32,
@@ -21729,8 +21729,8 @@
       },
       "west": {
        "uv": [
-        99,
-        53
+        185,
+        0
        ],
        "uv_size": [
         32,
@@ -21767,8 +21767,8 @@
      ]
     ],
     "rect": [
+     86,
      0,
-     53,
      32,
      32
     ],
@@ -22943,7 +22943,7 @@
    {
     "lids": [
      [
-      143,
+      37,
       119,
       26,
       14,
@@ -22956,8 +22956,8 @@
      "cap": {
       "down": {
        "uv": [
-        64,
-        219
+        145,
+        203
        ],
        "uv_size": [
         1,
@@ -22965,16 +22965,6 @@
        ]
       },
       "east": {
-       "uv": [
-        33,
-        86
-       ],
-       "uv_size": [
-        32,
-        32
-       ]
-      },
-      "north": {
        "uv": [
         198,
         53
@@ -22984,10 +22974,20 @@
         32
        ]
       },
+      "north": {
+       "uv": [
+        132,
+        53
+       ],
+       "uv_size": [
+        32,
+        32
+       ]
+      },
       "south": {
        "uv": [
-        0,
-        86
+        165,
+        53
        ],
        "uv_size": [
         32,
@@ -22996,7 +22996,7 @@
       },
       "up": {
        "uv": [
-        99,
+        33,
         86
        ],
        "uv_size": [
@@ -23006,7 +23006,7 @@
       },
       "west": {
        "uv": [
-        66,
+        0,
         86
        ],
        "uv_size": [
@@ -23018,7 +23018,7 @@
      "head": {
       "down": {
        "uv": [
-        165,
+        99,
         53
        ],
        "uv_size": [
@@ -23028,7 +23028,7 @@
       },
       "east": {
        "uv": [
-        66,
+        0,
         53
        ],
        "uv_size": [
@@ -23038,8 +23038,8 @@
       },
       "north": {
        "uv": [
-        0,
-        53
+        184,
+        0
        ],
        "uv_size": [
         32,
@@ -23048,8 +23048,8 @@
       },
       "south": {
        "uv": [
-        33,
-        53
+        217,
+        0
        ],
        "uv_size": [
         32,
@@ -23058,7 +23058,7 @@
       },
       "up": {
        "uv": [
-        132,
+        66,
         53
        ],
        "uv_size": [
@@ -23068,7 +23068,7 @@
       },
       "west": {
        "uv": [
-        99,
+        33,
         53
        ],
        "uv_size": [
@@ -23106,8 +23106,8 @@
      ]
     ],
     "rect": [
+     184,
      0,
-     53,
      32,
      32
     ],
@@ -27658,8 +27658,8 @@
    {
     "lids": [
      [
-      167,
-      119,
+      88,
+      103,
       26,
       14,
       3,
@@ -27671,8 +27671,8 @@
      "cap": {
       "down": {
        "uv": [
-        242,
-        208
+        124,
+        195
        ],
        "uv_size": [
         1,
@@ -27681,8 +27681,8 @@
       },
       "east": {
        "uv": [
-        33,
-        86
+        132,
+        37
        ],
        "uv_size": [
         32,
@@ -27691,8 +27691,8 @@
       },
       "north": {
        "uv": [
-        198,
-        53
+        66,
+        37
        ],
        "uv_size": [
         32,
@@ -27701,8 +27701,8 @@
       },
       "south": {
        "uv": [
-        0,
-        86
+        99,
+        37
        ],
        "uv_size": [
         32,
@@ -27711,8 +27711,8 @@
       },
       "up": {
        "uv": [
-        99,
-        86
+        198,
+        37
        ],
        "uv_size": [
         32,
@@ -27721,8 +27721,8 @@
       },
       "west": {
        "uv": [
-        66,
-        86
+        165,
+        37
        ],
        "uv_size": [
         32,
@@ -27733,8 +27733,8 @@
      "head": {
       "down": {
        "uv": [
-        165,
-        53
+        33,
+        37
        ],
        "uv_size": [
         32,
@@ -27743,8 +27743,8 @@
       },
       "east": {
        "uv": [
-        66,
-        53
+        186,
+        0
        ],
        "uv_size": [
         32,
@@ -27753,8 +27753,8 @@
       },
       "north": {
        "uv": [
-        0,
-        53
+        120,
+        0
        ],
        "uv_size": [
         32,
@@ -27763,8 +27763,8 @@
       },
       "south": {
        "uv": [
-        33,
-        53
+        153,
+        0
        ],
        "uv_size": [
         32,
@@ -27773,8 +27773,8 @@
       },
       "up": {
        "uv": [
-        132,
-        53
+        0,
+        37
        ],
        "uv_size": [
         32,
@@ -27783,8 +27783,8 @@
       },
       "west": {
        "uv": [
-        99,
-        53
+        219,
+        0
        ],
        "uv_size": [
         32,
@@ -27821,8 +27821,8 @@
      ]
     ],
     "rect": [
+     120,
      0,
-     53,
      32,
      32
     ],
@@ -29697,8 +29697,8 @@
    {
     "lids": [
      [
-      108,
-      160,
+      229,
+      119,
       26,
       14,
       3,
@@ -29710,8 +29710,8 @@
      "cap": {
       "down": {
        "uv": [
-        47,
-        255
+        82,
+        227
        ],
        "uv_size": [
         1,
@@ -29721,7 +29721,7 @@
       "east": {
        "uv": [
         198,
-        69
+        53
        ],
        "uv_size": [
         32,
@@ -29731,7 +29731,7 @@
       "north": {
        "uv": [
         132,
-        69
+        53
        ],
        "uv_size": [
         32,
@@ -29741,7 +29741,7 @@
       "south": {
        "uv": [
         165,
-        69
+        53
        ],
        "uv_size": [
         32,
@@ -29751,7 +29751,7 @@
       "up": {
        "uv": [
         33,
-        102
+        86
        ],
        "uv_size": [
         32,
@@ -29761,7 +29761,7 @@
       "west": {
        "uv": [
         0,
-        102
+        86
        ],
        "uv_size": [
         32,
@@ -29773,7 +29773,7 @@
       "down": {
        "uv": [
         99,
-        69
+        53
        ],
        "uv_size": [
         32,
@@ -29783,7 +29783,7 @@
       "east": {
        "uv": [
         0,
-        69
+        53
        ],
        "uv_size": [
         32,
@@ -29792,7 +29792,7 @@
       },
       "north": {
        "uv": [
-        184,
+        160,
         0
        ],
        "uv_size": [
@@ -29802,7 +29802,7 @@
       },
       "south": {
        "uv": [
-        217,
+        193,
         0
        ],
        "uv_size": [
@@ -29813,7 +29813,7 @@
       "up": {
        "uv": [
         66,
-        69
+        53
        ],
        "uv_size": [
         32,
@@ -29823,7 +29823,7 @@
       "west": {
        "uv": [
         33,
-        69
+        53
        ],
        "uv_size": [
         32,
@@ -29860,7 +29860,7 @@
      ]
     ],
     "rect": [
-     184,
+     160,
      0,
      32,
      32
@@ -29986,8 +29986,8 @@
    {
     "lids": [
      [
-      108,
-      160,
+      166,
+      119,
       26,
       14,
       3,
@@ -29999,8 +29999,8 @@
      "cap": {
       "down": {
        "uv": [
-        47,
-        255
+        128,
+        213
        ],
        "uv_size": [
         1,
@@ -30009,8 +30009,8 @@
       },
       "east": {
        "uv": [
-        198,
-        69
+        165,
+        53
        ],
        "uv_size": [
         32,
@@ -30019,8 +30019,8 @@
       },
       "north": {
        "uv": [
-        132,
-        69
+        99,
+        53
        ],
        "uv_size": [
         32,
@@ -30029,8 +30029,8 @@
       },
       "south": {
        "uv": [
-        165,
-        69
+        132,
+        53
        ],
        "uv_size": [
         32,
@@ -30039,8 +30039,8 @@
       },
       "up": {
        "uv": [
-        33,
-        102
+        0,
+        86
        ],
        "uv_size": [
         32,
@@ -30049,8 +30049,8 @@
       },
       "west": {
        "uv": [
-        0,
-        102
+        198,
+        53
        ],
        "uv_size": [
         32,
@@ -30061,8 +30061,8 @@
      "head": {
       "down": {
        "uv": [
-        99,
-        69
+        66,
+        53
        ],
        "uv_size": [
         32,
@@ -30071,8 +30071,8 @@
       },
       "east": {
        "uv": [
-        0,
-        69
+        202,
+        0
        ],
        "uv_size": [
         32,
@@ -30081,7 +30081,7 @@
       },
       "north": {
        "uv": [
-        184,
+        136,
         0
        ],
        "uv_size": [
@@ -30091,7 +30091,7 @@
       },
       "south": {
        "uv": [
-        217,
+        169,
         0
        ],
        "uv_size": [
@@ -30101,8 +30101,8 @@
       },
       "up": {
        "uv": [
-        66,
-        69
+        33,
+        53
        ],
        "uv_size": [
         32,
@@ -30111,8 +30111,8 @@
       },
       "west": {
        "uv": [
-        33,
-        69
+        0,
+        53
        ],
        "uv_size": [
         32,
@@ -30149,7 +30149,7 @@
      ]
     ],
     "rect": [
-     184,
+     136,
      0,
      32,
      32
@@ -34929,7 +34929,7 @@
    {
     "lids": [
      [
-      143,
+      93,
       119,
       26,
       14,
@@ -34942,8 +34942,8 @@
      "cap": {
       "down": {
        "uv": [
-        64,
-        219
+        29,
+        216
        ],
        "uv_size": [
         1,
@@ -34951,16 +34951,6 @@
        ]
       },
       "east": {
-       "uv": [
-        33,
-        86
-       ],
-       "uv_size": [
-        32,
-        32
-       ]
-      },
-      "north": {
        "uv": [
         198,
         53
@@ -34970,10 +34960,20 @@
         32
        ]
       },
+      "north": {
+       "uv": [
+        132,
+        53
+       ],
+       "uv_size": [
+        32,
+        32
+       ]
+      },
       "south": {
        "uv": [
-        0,
-        86
+        165,
+        53
        ],
        "uv_size": [
         32,
@@ -34982,7 +34982,7 @@
       },
       "up": {
        "uv": [
-        99,
+        33,
         86
        ],
        "uv_size": [
@@ -34992,7 +34992,7 @@
       },
       "west": {
        "uv": [
-        66,
+        0,
         86
        ],
        "uv_size": [
@@ -35004,7 +35004,7 @@
      "head": {
       "down": {
        "uv": [
-        165,
+        99,
         53
        ],
        "uv_size": [
@@ -35014,7 +35014,7 @@
       },
       "east": {
        "uv": [
-        66,
+        0,
         53
        ],
        "uv_size": [
@@ -35024,8 +35024,8 @@
       },
       "north": {
        "uv": [
-        0,
-        53
+        182,
+        0
        ],
        "uv_size": [
         32,
@@ -35034,8 +35034,8 @@
       },
       "south": {
        "uv": [
-        33,
-        53
+        215,
+        0
        ],
        "uv_size": [
         32,
@@ -35044,7 +35044,7 @@
       },
       "up": {
        "uv": [
-        132,
+        66,
         53
        ],
        "uv_size": [
@@ -35054,7 +35054,7 @@
       },
       "west": {
        "uv": [
-        99,
+        33,
         53
        ],
        "uv_size": [
@@ -35092,8 +35092,8 @@
      ]
     ],
     "rect": [
+     182,
      0,
-     53,
      32,
      32
     ],
@@ -42282,8 +42282,8 @@
    {
     "lids": [
      [
-      183,
-      129,
+      221,
+      70,
       26,
       14,
       3,
@@ -42295,8 +42295,8 @@
      "cap": {
       "down": {
        "uv": [
-        16,
-        221
+        32,
+        169
        ],
        "uv_size": [
         1,
@@ -42305,8 +42305,8 @@
       },
       "east": {
        "uv": [
-        33,
-        96
+        132,
+        37
        ],
        "uv_size": [
         32,
@@ -42315,8 +42315,8 @@
       },
       "north": {
        "uv": [
-        217,
-        61
+        66,
+        37
        ],
        "uv_size": [
         32,
@@ -42325,8 +42325,8 @@
       },
       "south": {
        "uv": [
-        0,
-        96
+        99,
+        37
        ],
        "uv_size": [
         32,
@@ -42335,8 +42335,8 @@
       },
       "up": {
        "uv": [
-        99,
-        96
+        198,
+        37
        ],
        "uv_size": [
         32,
@@ -42345,8 +42345,8 @@
       },
       "west": {
        "uv": [
-        66,
-        96
+        165,
+        37
        ],
        "uv_size": [
         32,
@@ -42357,8 +42357,8 @@
      "head": {
       "down": {
        "uv": [
-        184,
-        61
+        33,
+        37
        ],
        "uv_size": [
         32,
@@ -42367,8 +42367,8 @@
       },
       "east": {
        "uv": [
-        85,
-        61
+        164,
+        0
        ],
        "uv_size": [
         32,
@@ -42377,8 +42377,8 @@
       },
       "north": {
        "uv": [
-        19,
-        61
+        98,
+        0
        ],
        "uv_size": [
         32,
@@ -42387,8 +42387,8 @@
       },
       "south": {
        "uv": [
-        52,
-        61
+        131,
+        0
        ],
        "uv_size": [
         32,
@@ -42397,8 +42397,8 @@
       },
       "up": {
        "uv": [
-        151,
-        61
+        0,
+        37
        ],
        "uv_size": [
         32,
@@ -42407,8 +42407,8 @@
       },
       "west": {
        "uv": [
-        118,
-        61
+        197,
+        0
        ],
        "uv_size": [
         32,
@@ -42445,8 +42445,8 @@
      ]
     ],
     "rect": [
-     19,
-     61,
+     98,
+     0,
      32,
      32
     ],
@@ -42746,8 +42746,8 @@
    {
     "lids": [
      [
-      207,
-      121,
+      181,
+      109,
       26,
       14,
       3,
@@ -42759,8 +42759,8 @@
      "cap": {
       "down": {
        "uv": [
-        176,
-        218
+        106,
+        204
        ],
        "uv_size": [
         1,
@@ -42769,8 +42769,8 @@
       },
       "east": {
        "uv": [
-        33,
-        88
+        198,
+        43
        ],
        "uv_size": [
         32,
@@ -42779,8 +42779,8 @@
       },
       "north": {
        "uv": [
-        217,
-        53
+        132,
+        43
        ],
        "uv_size": [
         32,
@@ -42789,8 +42789,8 @@
       },
       "south": {
        "uv": [
-        0,
-        88
+        165,
+        43
        ],
        "uv_size": [
         32,
@@ -42799,8 +42799,8 @@
       },
       "up": {
        "uv": [
-        99,
-        88
+        33,
+        76
        ],
        "uv_size": [
         32,
@@ -42809,8 +42809,8 @@
       },
       "west": {
        "uv": [
-        66,
-        88
+        0,
+        76
        ],
        "uv_size": [
         32,
@@ -42821,8 +42821,8 @@
      "head": {
       "down": {
        "uv": [
-        184,
-        53
+        99,
+        43
        ],
        "uv_size": [
         32,
@@ -42831,8 +42831,8 @@
       },
       "east": {
        "uv": [
-        85,
-        53
+        0,
+        43
        ],
        "uv_size": [
         32,
@@ -42841,8 +42841,8 @@
       },
       "north": {
        "uv": [
-        19,
-        53
+        174,
+        0
        ],
        "uv_size": [
         32,
@@ -42851,8 +42851,8 @@
       },
       "south": {
        "uv": [
-        52,
-        53
+        207,
+        0
        ],
        "uv_size": [
         32,
@@ -42861,8 +42861,8 @@
       },
       "up": {
        "uv": [
-        151,
-        53
+        66,
+        43
        ],
        "uv_size": [
         32,
@@ -42871,8 +42871,8 @@
       },
       "west": {
        "uv": [
-        118,
-        53
+        33,
+        43
        ],
        "uv_size": [
         32,
@@ -42909,8 +42909,8 @@
      ]
     ],
     "rect": [
-     19,
-     53,
+     174,
+     0,
      32,
      32
     ],
@@ -43035,8 +43035,8 @@
    {
     "lids": [
      [
-      207,
-      121,
+      128,
+      115,
       26,
       14,
       3,
@@ -43048,8 +43048,8 @@
      "cap": {
       "down": {
        "uv": [
-        176,
-        218
+        243,
+        203
        ],
        "uv_size": [
         1,
@@ -43058,8 +43058,8 @@
       },
       "east": {
        "uv": [
-        33,
-        88
+        66,
+        82
        ],
        "uv_size": [
         32,
@@ -43068,8 +43068,8 @@
       },
       "north": {
        "uv": [
-        217,
-        53
+        0,
+        82
        ],
        "uv_size": [
         32,
@@ -43078,8 +43078,8 @@
       },
       "south": {
        "uv": [
-        0,
-        88
+        33,
+        82
        ],
        "uv_size": [
         32,
@@ -43088,8 +43088,8 @@
       },
       "up": {
        "uv": [
-        99,
-        88
+        132,
+        82
        ],
        "uv_size": [
         32,
@@ -43098,8 +43098,8 @@
       },
       "west": {
        "uv": [
-        66,
-        88
+        99,
+        82
        ],
        "uv_size": [
         32,
@@ -43110,8 +43110,8 @@
      "head": {
       "down": {
        "uv": [
-        184,
-        53
+        220,
+        45
        ],
        "uv_size": [
         32,
@@ -43120,8 +43120,8 @@
       },
       "east": {
        "uv": [
-        85,
-        53
+        121,
+        45
        ],
        "uv_size": [
         32,
@@ -43130,8 +43130,8 @@
       },
       "north": {
        "uv": [
-        19,
-        53
+        55,
+        45
        ],
        "uv_size": [
         32,
@@ -43140,8 +43140,8 @@
       },
       "south": {
        "uv": [
-        52,
-        53
+        88,
+        45
        ],
        "uv_size": [
         32,
@@ -43150,8 +43150,8 @@
       },
       "up": {
        "uv": [
-        151,
-        53
+        187,
+        45
        ],
        "uv_size": [
         32,
@@ -43160,8 +43160,8 @@
       },
       "west": {
        "uv": [
-        118,
-        53
+        154,
+        45
        ],
        "uv_size": [
         32,
@@ -43198,8 +43198,8 @@
      ]
     ],
     "rect": [
-     19,
-     53,
+     55,
+     45,
      32,
      32
     ],
@@ -44199,7 +44199,7 @@
    {
     "lids": [
      [
-      143,
+      19,
       119,
       26,
       14,
@@ -44212,8 +44212,8 @@
      "cap": {
       "down": {
        "uv": [
-        64,
-        219
+        251,
+        196
        ],
        "uv_size": [
         1,
@@ -44222,8 +44222,8 @@
       },
       "east": {
        "uv": [
-        33,
-        86
+        132,
+        53
        ],
        "uv_size": [
         32,
@@ -44232,7 +44232,7 @@
       },
       "north": {
        "uv": [
-        198,
+        66,
         53
        ],
        "uv_size": [
@@ -44242,8 +44242,8 @@
       },
       "south": {
        "uv": [
-        0,
-        86
+        99,
+        53
        ],
        "uv_size": [
         32,
@@ -44252,8 +44252,8 @@
       },
       "up": {
        "uv": [
-        99,
-        86
+        198,
+        53
        ],
        "uv_size": [
         32,
@@ -44262,8 +44262,8 @@
       },
       "west": {
        "uv": [
-        66,
-        86
+        165,
+        53
        ],
        "uv_size": [
         32,
@@ -44274,7 +44274,7 @@
      "head": {
       "down": {
        "uv": [
-        165,
+        33,
         53
        ],
        "uv_size": [
@@ -44284,8 +44284,8 @@
       },
       "east": {
        "uv": [
-        66,
-        53
+        186,
+        0
        ],
        "uv_size": [
         32,
@@ -44293,6 +44293,26 @@
        ]
       },
       "north": {
+       "uv": [
+        120,
+        0
+       ],
+       "uv_size": [
+        32,
+        32
+       ]
+      },
+      "south": {
+       "uv": [
+        153,
+        0
+       ],
+       "uv_size": [
+        32,
+        32
+       ]
+      },
+      "up": {
        "uv": [
         0,
         53
@@ -44302,30 +44322,10 @@
         32
        ]
       },
-      "south": {
-       "uv": [
-        33,
-        53
-       ],
-       "uv_size": [
-        32,
-        32
-       ]
-      },
-      "up": {
-       "uv": [
-        132,
-        53
-       ],
-       "uv_size": [
-        32,
-        32
-       ]
-      },
       "west": {
        "uv": [
-        99,
-        53
+        219,
+        0
        ],
        "uv_size": [
         32,
@@ -44362,8 +44362,8 @@
      ]
     ],
     "rect": [
+     120,
      0,
-     53,
      32,
      32
     ],
@@ -50088,8 +50088,8 @@
    {
     "lids": [
      [
-      108,
-      160,
+      32,
+      134,
       26,
       14,
       3,
@@ -50101,8 +50101,8 @@
      "cap": {
       "down": {
        "uv": [
-        47,
-        255
+        244,
+        228
        ],
        "uv_size": [
         1,
@@ -50111,8 +50111,8 @@
       },
       "east": {
        "uv": [
-        198,
-        69
+        99,
+        53
        ],
        "uv_size": [
         32,
@@ -50121,8 +50121,8 @@
       },
       "north": {
        "uv": [
-        132,
-        69
+        33,
+        53
        ],
        "uv_size": [
         32,
@@ -50131,8 +50131,8 @@
       },
       "south": {
        "uv": [
-        165,
-        69
+        66,
+        53
        ],
        "uv_size": [
         32,
@@ -50141,8 +50141,8 @@
       },
       "up": {
        "uv": [
-        33,
-        102
+        165,
+        53
        ],
        "uv_size": [
         32,
@@ -50151,8 +50151,8 @@
       },
       "west": {
        "uv": [
-        0,
-        102
+        132,
+        53
        ],
        "uv_size": [
         32,
@@ -50163,8 +50163,8 @@
      "head": {
       "down": {
        "uv": [
-        99,
-        69
+        0,
+        53
        ],
        "uv_size": [
         32,
@@ -50173,8 +50173,8 @@
       },
       "east": {
        "uv": [
-        0,
-        69
+        154,
+        0
        ],
        "uv_size": [
         32,
@@ -50183,7 +50183,7 @@
       },
       "north": {
        "uv": [
-        184,
+        88,
         0
        ],
        "uv_size": [
@@ -50193,7 +50193,7 @@
       },
       "south": {
        "uv": [
-        217,
+        121,
         0
        ],
        "uv_size": [
@@ -50203,8 +50203,8 @@
       },
       "up": {
        "uv": [
-        66,
-        69
+        220,
+        0
        ],
        "uv_size": [
         32,
@@ -50213,8 +50213,8 @@
       },
       "west": {
        "uv": [
-        33,
-        69
+        187,
+        0
        ],
        "uv_size": [
         32,
@@ -50251,7 +50251,7 @@
      ]
     ],
     "rect": [
-     184,
+     88,
      0,
      32,
      32
@@ -50377,8 +50377,8 @@
    {
     "lids": [
      [
-      0,
-      146,
+      94,
+      156,
       26,
       14,
       3,
@@ -50390,8 +50390,8 @@
      "cap": {
       "down": {
        "uv": [
-        148,
-        222
+        124,
+        252
        ],
        "uv_size": [
         1,
@@ -50400,8 +50400,8 @@
       },
       "east": {
        "uv": [
-        0,
-        86
+        99,
+        90
        ],
        "uv_size": [
         32,
@@ -50410,8 +50410,8 @@
       },
       "north": {
        "uv": [
-        165,
-        53
+        33,
+        90
        ],
        "uv_size": [
         32,
@@ -50420,8 +50420,8 @@
       },
       "south": {
        "uv": [
-        198,
-        53
+        66,
+        90
        ],
        "uv_size": [
         32,
@@ -50430,8 +50430,8 @@
       },
       "up": {
        "uv": [
-        66,
-        86
+        165,
+        90
        ],
        "uv_size": [
         32,
@@ -50440,8 +50440,8 @@
       },
       "west": {
        "uv": [
-        33,
-        86
+        132,
+        90
        ],
        "uv_size": [
         32,
@@ -50452,8 +50452,8 @@
      "head": {
       "down": {
        "uv": [
-        132,
-        53
+        0,
+        90
        ],
        "uv_size": [
         32,
@@ -50462,7 +50462,7 @@
       },
       "east": {
        "uv": [
-        33,
+        150,
         53
        ],
        "uv_size": [
@@ -50472,8 +50472,8 @@
       },
       "north": {
        "uv": [
-        224,
-        0
+        84,
+        53
        ],
        "uv_size": [
         32,
@@ -50482,7 +50482,7 @@
       },
       "south": {
        "uv": [
-        0,
+        117,
         53
        ],
        "uv_size": [
@@ -50492,7 +50492,7 @@
       },
       "up": {
        "uv": [
-        99,
+        216,
         53
        ],
        "uv_size": [
@@ -50502,7 +50502,7 @@
       },
       "west": {
        "uv": [
-        66,
+        183,
         53
        ],
        "uv_size": [
@@ -50540,8 +50540,8 @@
      ]
     ],
     "rect": [
-     224,
-     0,
+     84,
+     53,
      32,
      32
     ],
@@ -53466,8 +53466,8 @@
    {
     "lids": [
      [
-      226,
-      119,
+      66,
+      135,
       26,
       14,
       3,
@@ -53479,8 +53479,8 @@
      "cap": {
       "down": {
        "uv": [
-        225,
-        222
+        168,
+        216
        ],
        "uv_size": [
         1,
@@ -53490,7 +53490,7 @@
       "east": {
        "uv": [
         33,
-        86
+        102
        ],
        "uv_size": [
         32,
@@ -53500,7 +53500,7 @@
       "north": {
        "uv": [
         198,
-        53
+        69
        ],
        "uv_size": [
         32,
@@ -53510,7 +53510,7 @@
       "south": {
        "uv": [
         0,
-        86
+        102
        ],
        "uv_size": [
         32,
@@ -53520,7 +53520,7 @@
       "up": {
        "uv": [
         99,
-        86
+        102
        ],
        "uv_size": [
         32,
@@ -53530,7 +53530,7 @@
       "west": {
        "uv": [
         66,
-        86
+        102
        ],
        "uv_size": [
         32,
@@ -53542,7 +53542,7 @@
       "down": {
        "uv": [
         165,
-        53
+        69
        ],
        "uv_size": [
         32,
@@ -53552,7 +53552,7 @@
       "east": {
        "uv": [
         66,
-        53
+        69
        ],
        "uv_size": [
         32,
@@ -53562,7 +53562,7 @@
       "north": {
        "uv": [
         0,
-        53
+        69
        ],
        "uv_size": [
         32,
@@ -53572,7 +53572,7 @@
       "south": {
        "uv": [
         33,
-        53
+        69
        ],
        "uv_size": [
         32,
@@ -53582,7 +53582,7 @@
       "up": {
        "uv": [
         132,
-        53
+        69
        ],
        "uv_size": [
         32,
@@ -53592,7 +53592,7 @@
       "west": {
        "uv": [
         99,
-        53
+        69
        ],
        "uv_size": [
         32,
@@ -53630,7 +53630,7 @@
     ],
     "rect": [
      0,
-     53,
+     69,
      32,
      32
     ],
@@ -57372,8 +57372,8 @@
    {
     "lids": [
      [
-      207,
-      121,
+      85,
+      119,
       26,
       14,
       3,
@@ -57385,8 +57385,8 @@
      "cap": {
       "down": {
        "uv": [
-        176,
-        218
+        223,
+        204
        ],
        "uv_size": [
         1,
@@ -57396,7 +57396,7 @@
       "east": {
        "uv": [
         33,
-        88
+        86
        ],
        "uv_size": [
         32,
@@ -57405,7 +57405,7 @@
       },
       "north": {
        "uv": [
-        217,
+        198,
         53
        ],
        "uv_size": [
@@ -57416,7 +57416,7 @@
       "south": {
        "uv": [
         0,
-        88
+        86
        ],
        "uv_size": [
         32,
@@ -57426,7 +57426,7 @@
       "up": {
        "uv": [
         99,
-        88
+        86
        ],
        "uv_size": [
         32,
@@ -57436,7 +57436,7 @@
       "west": {
        "uv": [
         66,
-        88
+        86
        ],
        "uv_size": [
         32,
@@ -57447,7 +57447,7 @@
      "head": {
       "down": {
        "uv": [
-        184,
+        165,
         53
        ],
        "uv_size": [
@@ -57457,7 +57457,7 @@
       },
       "east": {
        "uv": [
-        85,
+        66,
         53
        ],
        "uv_size": [
@@ -57467,7 +57467,7 @@
       },
       "north": {
        "uv": [
-        19,
+        0,
         53
        ],
        "uv_size": [
@@ -57477,7 +57477,7 @@
       },
       "south": {
        "uv": [
-        52,
+        33,
         53
        ],
        "uv_size": [
@@ -57487,7 +57487,7 @@
       },
       "up": {
        "uv": [
-        151,
+        132,
         53
        ],
        "uv_size": [
@@ -57497,7 +57497,7 @@
       },
       "west": {
        "uv": [
-        118,
+        99,
         53
        ],
        "uv_size": [
@@ -57535,7 +57535,7 @@
      ]
     ],
     "rect": [
-     19,
+     0,
      53,
      32,
      32
@@ -60461,8 +60461,8 @@
    {
     "lids": [
      [
-      183,
-      129,
+      224,
+      111,
       26,
       14,
       3,
@@ -60474,8 +60474,8 @@
      "cap": {
       "down": {
        "uv": [
-        16,
-        221
+        7,
+        206
        ],
        "uv_size": [
         1,
@@ -60484,8 +60484,8 @@
       },
       "east": {
        "uv": [
-        33,
-        96
+        0,
+        78
        ],
        "uv_size": [
         32,
@@ -60494,8 +60494,8 @@
       },
       "north": {
        "uv": [
-        217,
-        61
+        165,
+        45
        ],
        "uv_size": [
         32,
@@ -60504,8 +60504,8 @@
       },
       "south": {
        "uv": [
-        0,
-        96
+        198,
+        45
        ],
        "uv_size": [
         32,
@@ -60514,8 +60514,8 @@
       },
       "up": {
        "uv": [
-        99,
-        96
+        66,
+        78
        ],
        "uv_size": [
         32,
@@ -60524,8 +60524,8 @@
       },
       "west": {
        "uv": [
-        66,
-        96
+        33,
+        78
        ],
        "uv_size": [
         32,
@@ -60536,8 +60536,8 @@
      "head": {
       "down": {
        "uv": [
-        184,
-        61
+        132,
+        45
        ],
        "uv_size": [
         32,
@@ -60546,8 +60546,8 @@
       },
       "east": {
        "uv": [
-        85,
-        61
+        33,
+        45
        ],
        "uv_size": [
         32,
@@ -60556,8 +60556,8 @@
       },
       "north": {
        "uv": [
-        19,
-        61
+        216,
+        0
        ],
        "uv_size": [
         32,
@@ -60566,8 +60566,8 @@
       },
       "south": {
        "uv": [
-        52,
-        61
+        0,
+        45
        ],
        "uv_size": [
         32,
@@ -60576,8 +60576,8 @@
       },
       "up": {
        "uv": [
-        151,
-        61
+        99,
+        45
        ],
        "uv_size": [
         32,
@@ -60586,8 +60586,8 @@
       },
       "west": {
        "uv": [
-        118,
-        61
+        66,
+        45
        ],
        "uv_size": [
         32,
@@ -60624,8 +60624,8 @@
      ]
     ],
     "rect": [
-     19,
-     61,
+     216,
+     0,
      32,
      32
     ],
@@ -68326,7 +68326,7 @@
    {
     "lids": [
      [
-      167,
+      107,
       119,
       26,
       14,
@@ -68339,8 +68339,8 @@
      "cap": {
       "down": {
        "uv": [
-        242,
-        208
+        186,
+        204
        ],
        "uv_size": [
         1,
@@ -68348,26 +68348,6 @@
        ]
       },
       "east": {
-       "uv": [
-        33,
-        86
-       ],
-       "uv_size": [
-        32,
-        32
-       ]
-      },
-      "north": {
-       "uv": [
-        198,
-        53
-       ],
-       "uv_size": [
-        32,
-        32
-       ]
-      },
-      "south": {
        "uv": [
         0,
         86
@@ -68377,9 +68357,29 @@
         32
        ]
       },
+      "north": {
+       "uv": [
+        165,
+        53
+       ],
+       "uv_size": [
+        32,
+        32
+       ]
+      },
+      "south": {
+       "uv": [
+        198,
+        53
+       ],
+       "uv_size": [
+        32,
+        32
+       ]
+      },
       "up": {
        "uv": [
-        99,
+        66,
         86
        ],
        "uv_size": [
@@ -68389,7 +68389,7 @@
       },
       "west": {
        "uv": [
-        66,
+        33,
         86
        ],
        "uv_size": [
@@ -68401,7 +68401,7 @@
      "head": {
       "down": {
        "uv": [
-        165,
+        132,
         53
        ],
        "uv_size": [
@@ -68411,7 +68411,7 @@
       },
       "east": {
        "uv": [
-        66,
+        33,
         53
        ],
        "uv_size": [
@@ -68421,8 +68421,8 @@
       },
       "north": {
        "uv": [
-        0,
-        53
+        196,
+        0
        ],
        "uv_size": [
         32,
@@ -68431,7 +68431,7 @@
       },
       "south": {
        "uv": [
-        33,
+        0,
         53
        ],
        "uv_size": [
@@ -68441,7 +68441,7 @@
       },
       "up": {
        "uv": [
-        132,
+        99,
         53
        ],
        "uv_size": [
@@ -68451,7 +68451,7 @@
       },
       "west": {
        "uv": [
-        99,
+        66,
         53
        ],
        "uv_size": [
@@ -68489,8 +68489,8 @@
      ]
     ],
     "rect": [
+     196,
      0,
-     53,
      32,
      32
     ],
@@ -71060,8 +71060,8 @@
    {
     "lids": [
      [
-      143,
-      119,
+      166,
+      70,
       26,
       14,
       3,
@@ -71073,8 +71073,8 @@
      "cap": {
       "down": {
        "uv": [
-        64,
-        219
+        176,
+        164
        ],
        "uv_size": [
         1,
@@ -71083,8 +71083,8 @@
       },
       "east": {
        "uv": [
-        33,
-        86
+        66,
+        37
        ],
        "uv_size": [
         32,
@@ -71093,8 +71093,8 @@
       },
       "north": {
        "uv": [
-        198,
-        53
+        0,
+        37
        ],
        "uv_size": [
         32,
@@ -71103,8 +71103,8 @@
       },
       "south": {
        "uv": [
-        0,
-        86
+        33,
+        37
        ],
        "uv_size": [
         32,
@@ -71113,8 +71113,8 @@
       },
       "up": {
        "uv": [
-        99,
-        86
+        132,
+        37
        ],
        "uv_size": [
         32,
@@ -71123,8 +71123,8 @@
       },
       "west": {
        "uv": [
-        66,
-        86
+        99,
+        37
        ],
        "uv_size": [
         32,
@@ -71135,8 +71135,8 @@
      "head": {
       "down": {
        "uv": [
-        165,
-        53
+        205,
+        0
        ],
        "uv_size": [
         32,
@@ -71145,8 +71145,8 @@
       },
       "east": {
        "uv": [
-        66,
-        53
+        106,
+        0
        ],
        "uv_size": [
         32,
@@ -71155,8 +71155,8 @@
       },
       "north": {
        "uv": [
-        0,
-        53
+        40,
+        0
        ],
        "uv_size": [
         32,
@@ -71165,8 +71165,8 @@
       },
       "south": {
        "uv": [
-        33,
-        53
+        73,
+        0
        ],
        "uv_size": [
         32,
@@ -71175,8 +71175,8 @@
       },
       "up": {
        "uv": [
-        132,
-        53
+        172,
+        0
        ],
        "uv_size": [
         32,
@@ -71185,8 +71185,8 @@
       },
       "west": {
        "uv": [
-        99,
-        53
+        139,
+        0
        ],
        "uv_size": [
         32,
@@ -71223,8 +71223,8 @@
      ]
     ],
     "rect": [
+     40,
      0,
-     53,
      32,
      32
     ],
@@ -71699,7 +71699,7 @@
    {
     "lids": [
      [
-      226,
+      125,
       119,
       26,
       14,
@@ -71712,8 +71712,8 @@
      "cap": {
       "down": {
        "uv": [
-        8,
-        221
+        87,
+        218
        ],
        "uv_size": [
         1,
@@ -75133,8 +75133,8 @@
    {
     "lids": [
      [
-      143,
-      119,
+      174,
+      70,
       26,
       14,
       3,
@@ -75146,8 +75146,8 @@
      "cap": {
       "down": {
        "uv": [
-        64,
-        219
+        4,
+        167
        ],
        "uv_size": [
         1,
@@ -75156,8 +75156,8 @@
       },
       "east": {
        "uv": [
-        33,
-        86
+        99,
+        37
        ],
        "uv_size": [
         32,
@@ -75166,8 +75166,8 @@
       },
       "north": {
        "uv": [
-        198,
-        53
+        33,
+        37
        ],
        "uv_size": [
         32,
@@ -75176,8 +75176,8 @@
       },
       "south": {
        "uv": [
-        0,
-        86
+        66,
+        37
        ],
        "uv_size": [
         32,
@@ -75186,8 +75186,8 @@
       },
       "up": {
        "uv": [
-        99,
-        86
+        165,
+        37
        ],
        "uv_size": [
         32,
@@ -75196,8 +75196,8 @@
       },
       "west": {
        "uv": [
-        66,
-        86
+        132,
+        37
        ],
        "uv_size": [
         32,
@@ -75208,8 +75208,8 @@
      "head": {
       "down": {
        "uv": [
-        165,
-        53
+        0,
+        37
        ],
        "uv_size": [
         32,
@@ -75218,8 +75218,8 @@
       },
       "east": {
        "uv": [
-        66,
-        53
+        158,
+        0
        ],
        "uv_size": [
         32,
@@ -75228,8 +75228,8 @@
       },
       "north": {
        "uv": [
-        0,
-        53
+        92,
+        0
        ],
        "uv_size": [
         32,
@@ -75238,8 +75238,8 @@
       },
       "south": {
        "uv": [
-        33,
-        53
+        125,
+        0
        ],
        "uv_size": [
         32,
@@ -75248,8 +75248,8 @@
       },
       "up": {
        "uv": [
-        132,
-        53
+        224,
+        0
        ],
        "uv_size": [
         32,
@@ -75258,8 +75258,8 @@
       },
       "west": {
        "uv": [
-        99,
-        53
+        191,
+        0
        ],
        "uv_size": [
         32,
@@ -75296,8 +75296,8 @@
      ]
     ],
     "rect": [
+     92,
      0,
-     53,
      32,
      32
     ],
@@ -77106,7 +77106,7 @@
    {
     "lids": [
      [
-      143,
+      21,
       119,
       26,
       14,
@@ -77119,8 +77119,8 @@
      "cap": {
       "down": {
        "uv": [
-        64,
-        219
+        112,
+        194
        ],
        "uv_size": [
         1,
@@ -77128,16 +77128,6 @@
        ]
       },
       "east": {
-       "uv": [
-        33,
-        86
-       ],
-       "uv_size": [
-        32,
-        32
-       ]
-      },
-      "north": {
        "uv": [
         198,
         53
@@ -77147,10 +77137,20 @@
         32
        ]
       },
+      "north": {
+       "uv": [
+        132,
+        53
+       ],
+       "uv_size": [
+        32,
+        32
+       ]
+      },
       "south": {
        "uv": [
-        0,
-        86
+        165,
+        53
        ],
        "uv_size": [
         32,
@@ -77159,7 +77159,7 @@
       },
       "up": {
        "uv": [
-        99,
+        33,
         86
        ],
        "uv_size": [
@@ -77169,7 +77169,7 @@
       },
       "west": {
        "uv": [
-        66,
+        0,
         86
        ],
        "uv_size": [
@@ -77181,7 +77181,7 @@
      "head": {
       "down": {
        "uv": [
-        165,
+        99,
         53
        ],
        "uv_size": [
@@ -77191,7 +77191,7 @@
       },
       "east": {
        "uv": [
-        66,
+        0,
         53
        ],
        "uv_size": [
@@ -77201,8 +77201,8 @@
       },
       "north": {
        "uv": [
-        0,
-        53
+        182,
+        0
        ],
        "uv_size": [
         32,
@@ -77211,8 +77211,8 @@
       },
       "south": {
        "uv": [
-        33,
-        53
+        215,
+        0
        ],
        "uv_size": [
         32,
@@ -77221,7 +77221,7 @@
       },
       "up": {
        "uv": [
-        132,
+        66,
         53
        ],
        "uv_size": [
@@ -77231,7 +77231,7 @@
       },
       "west": {
        "uv": [
-        99,
+        33,
         53
        ],
        "uv_size": [
@@ -77269,8 +77269,8 @@
      ]
     ],
     "rect": [
+     182,
      0,
-     53,
      32,
      32
     ],
@@ -84443,7 +84443,7 @@
    {
     "lids": [
      [
-      143,
+      19,
       119,
       26,
       14,
@@ -84456,8 +84456,8 @@
      "cap": {
       "down": {
        "uv": [
-        64,
-        219
+        85,
+        201
        ],
        "uv_size": [
         1,
@@ -84466,8 +84466,8 @@
       },
       "east": {
        "uv": [
-        33,
-        86
+        165,
+        53
        ],
        "uv_size": [
         32,
@@ -84476,7 +84476,7 @@
       },
       "north": {
        "uv": [
-        198,
+        99,
         53
        ],
        "uv_size": [
@@ -84486,8 +84486,8 @@
       },
       "south": {
        "uv": [
-        0,
-        86
+        132,
+        53
        ],
        "uv_size": [
         32,
@@ -84496,7 +84496,7 @@
       },
       "up": {
        "uv": [
-        99,
+        0,
         86
        ],
        "uv_size": [
@@ -84506,8 +84506,8 @@
       },
       "west": {
        "uv": [
-        66,
-        86
+        198,
+        53
        ],
        "uv_size": [
         32,
@@ -84518,7 +84518,7 @@
      "head": {
       "down": {
        "uv": [
-        165,
+        66,
         53
        ],
        "uv_size": [
@@ -84528,8 +84528,8 @@
       },
       "east": {
        "uv": [
-        66,
-        53
+        218,
+        0
        ],
        "uv_size": [
         32,
@@ -84538,8 +84538,8 @@
       },
       "north": {
        "uv": [
-        0,
-        53
+        152,
+        0
        ],
        "uv_size": [
         32,
@@ -84547,6 +84547,16 @@
        ]
       },
       "south": {
+       "uv": [
+        185,
+        0
+       ],
+       "uv_size": [
+        32,
+        32
+       ]
+      },
+      "up": {
        "uv": [
         33,
         53
@@ -84556,19 +84566,9 @@
         32
        ]
       },
-      "up": {
-       "uv": [
-        132,
-        53
-       ],
-       "uv_size": [
-        32,
-        32
-       ]
-      },
       "west": {
        "uv": [
-        99,
+        0,
         53
        ],
        "uv_size": [
@@ -84606,8 +84606,8 @@
      ]
     ],
     "rect": [
+     152,
      0,
-     53,
      32,
      32
     ],
@@ -89041,8 +89041,8 @@
    {
     "lids": [
      [
-      0,
-      146,
+      145,
+      158,
       26,
       14,
       3,
@@ -89054,8 +89054,8 @@
      "cap": {
       "down": {
        "uv": [
-        148,
-        222
+        183,
+        244
        ],
        "uv_size": [
         1,
@@ -89065,7 +89065,7 @@
       "east": {
        "uv": [
         0,
-        86
+        125
        ],
        "uv_size": [
         32,
@@ -89075,7 +89075,7 @@
       "north": {
        "uv": [
         165,
-        53
+        92
        ],
        "uv_size": [
         32,
@@ -89085,7 +89085,7 @@
       "south": {
        "uv": [
         198,
-        53
+        92
        ],
        "uv_size": [
         32,
@@ -89095,7 +89095,7 @@
       "up": {
        "uv": [
         66,
-        86
+        125
        ],
        "uv_size": [
         32,
@@ -89105,7 +89105,7 @@
       "west": {
        "uv": [
         33,
-        86
+        125
        ],
        "uv_size": [
         32,
@@ -89117,7 +89117,7 @@
       "down": {
        "uv": [
         132,
-        53
+        92
        ],
        "uv_size": [
         32,
@@ -89127,7 +89127,7 @@
       "east": {
        "uv": [
         33,
-        53
+        92
        ],
        "uv_size": [
         32,
@@ -89136,8 +89136,8 @@
       },
       "north": {
        "uv": [
-        224,
-        0
+        201,
+        53
        ],
        "uv_size": [
         32,
@@ -89147,7 +89147,7 @@
       "south": {
        "uv": [
         0,
-        53
+        92
        ],
        "uv_size": [
         32,
@@ -89157,7 +89157,7 @@
       "up": {
        "uv": [
         99,
-        53
+        92
        ],
        "uv_size": [
         32,
@@ -89167,7 +89167,7 @@
       "west": {
        "uv": [
         66,
-        53
+        92
        ],
        "uv_size": [
         32,
@@ -89204,8 +89204,8 @@
      ]
     ],
     "rect": [
-     224,
-     0,
+     201,
+     53,
      32,
      32
     ],
@@ -90033,8 +90033,8 @@
    {
     "lids": [
      [
-      207,
-      121,
+      211,
+      117,
       26,
       14,
       3,
@@ -90046,8 +90046,8 @@
      "cap": {
       "down": {
        "uv": [
-        176,
-        218
+        51,
+        227
        ],
        "uv_size": [
         1,
@@ -90056,8 +90056,8 @@
       },
       "east": {
        "uv": [
-        33,
-        88
+        132,
+        84
        ],
        "uv_size": [
         32,
@@ -90066,8 +90066,8 @@
       },
       "north": {
        "uv": [
-        217,
-        53
+        66,
+        84
        ],
        "uv_size": [
         32,
@@ -90076,8 +90076,8 @@
       },
       "south": {
        "uv": [
-        0,
-        88
+        99,
+        84
        ],
        "uv_size": [
         32,
@@ -90086,8 +90086,8 @@
       },
       "up": {
        "uv": [
-        99,
-        88
+        198,
+        84
        ],
        "uv_size": [
         32,
@@ -90096,8 +90096,8 @@
       },
       "west": {
        "uv": [
-        66,
-        88
+        165,
+        84
        ],
        "uv_size": [
         32,
@@ -90108,8 +90108,8 @@
      "head": {
       "down": {
        "uv": [
-        184,
-        53
+        33,
+        84
        ],
        "uv_size": [
         32,
@@ -90118,8 +90118,8 @@
       },
       "east": {
        "uv": [
-        85,
-        53
+        169,
+        47
        ],
        "uv_size": [
         32,
@@ -90128,8 +90128,8 @@
       },
       "north": {
        "uv": [
-        19,
-        53
+        103,
+        47
        ],
        "uv_size": [
         32,
@@ -90138,8 +90138,8 @@
       },
       "south": {
        "uv": [
-        52,
-        53
+        136,
+        47
        ],
        "uv_size": [
         32,
@@ -90148,8 +90148,8 @@
       },
       "up": {
        "uv": [
-        151,
-        53
+        0,
+        84
        ],
        "uv_size": [
         32,
@@ -90158,8 +90158,8 @@
       },
       "west": {
        "uv": [
-        118,
-        53
+        202,
+        47
        ],
        "uv_size": [
         32,
@@ -90196,8 +90196,8 @@
      ]
     ],
     "rect": [
-     19,
-     53,
+     103,
+     47,
      32,
      32
     ],
@@ -101464,8 +101464,8 @@
    {
     "lids": [
      [
-      143,
-      119,
+      153,
+      121,
       26,
       14,
       3,
@@ -101477,8 +101477,8 @@
      "cap": {
       "down": {
        "uv": [
-        64,
-        219
+        68,
+        224
        ],
        "uv_size": [
         1,
@@ -101487,8 +101487,8 @@
       },
       "east": {
        "uv": [
-        33,
-        86
+        132,
+        88
        ],
        "uv_size": [
         32,
@@ -101497,8 +101497,8 @@
       },
       "north": {
        "uv": [
-        198,
-        53
+        66,
+        88
        ],
        "uv_size": [
         32,
@@ -101507,8 +101507,8 @@
       },
       "south": {
        "uv": [
-        0,
-        86
+        99,
+        88
        ],
        "uv_size": [
         32,
@@ -101517,8 +101517,8 @@
       },
       "up": {
        "uv": [
-        99,
-        86
+        198,
+        88
        ],
        "uv_size": [
         32,
@@ -101527,8 +101527,8 @@
       },
       "west": {
        "uv": [
-        66,
-        86
+        165,
+        88
        ],
        "uv_size": [
         32,
@@ -101539,8 +101539,8 @@
      "head": {
       "down": {
        "uv": [
-        165,
-        53
+        33,
+        88
        ],
        "uv_size": [
         32,
@@ -101549,7 +101549,7 @@
       },
       "east": {
        "uv": [
-        66,
+        180,
         53
        ],
        "uv_size": [
@@ -101559,7 +101559,7 @@
       },
       "north": {
        "uv": [
-        0,
+        114,
         53
        ],
        "uv_size": [
@@ -101569,7 +101569,7 @@
       },
       "south": {
        "uv": [
-        33,
+        147,
         53
        ],
        "uv_size": [
@@ -101579,8 +101579,8 @@
       },
       "up": {
        "uv": [
-        132,
-        53
+        0,
+        88
        ],
        "uv_size": [
         32,
@@ -101589,7 +101589,7 @@
       },
       "west": {
        "uv": [
-        99,
+        213,
         53
        ],
        "uv_size": [
@@ -101627,7 +101627,7 @@
      ]
     ],
     "rect": [
-     0,
+     114,
      53,
      32,
      32
@@ -102453,8 +102453,8 @@
    {
     "lids": [
      [
-      183,
-      129,
+      100,
+      123,
       26,
       14,
       3,
@@ -102466,8 +102466,8 @@
      "cap": {
       "down": {
        "uv": [
-        16,
-        221
+        87,
+        209
        ],
        "uv_size": [
         1,
@@ -102477,7 +102477,7 @@
       "east": {
        "uv": [
         33,
-        96
+        90
        ],
        "uv_size": [
         32,
@@ -102486,8 +102486,8 @@
       },
       "north": {
        "uv": [
-        217,
-        61
+        198,
+        57
        ],
        "uv_size": [
         32,
@@ -102497,7 +102497,7 @@
       "south": {
        "uv": [
         0,
-        96
+        90
        ],
        "uv_size": [
         32,
@@ -102507,7 +102507,7 @@
       "up": {
        "uv": [
         99,
-        96
+        90
        ],
        "uv_size": [
         32,
@@ -102517,7 +102517,7 @@
       "west": {
        "uv": [
         66,
-        96
+        90
        ],
        "uv_size": [
         32,
@@ -102528,8 +102528,8 @@
      "head": {
       "down": {
        "uv": [
-        184,
-        61
+        165,
+        57
        ],
        "uv_size": [
         32,
@@ -102538,8 +102538,8 @@
       },
       "east": {
        "uv": [
-        85,
-        61
+        66,
+        57
        ],
        "uv_size": [
         32,
@@ -102548,8 +102548,8 @@
       },
       "north": {
        "uv": [
-        19,
-        61
+        0,
+        57
        ],
        "uv_size": [
         32,
@@ -102558,8 +102558,8 @@
       },
       "south": {
        "uv": [
-        52,
-        61
+        33,
+        57
        ],
        "uv_size": [
         32,
@@ -102568,8 +102568,8 @@
       },
       "up": {
        "uv": [
-        151,
-        61
+        132,
+        57
        ],
        "uv_size": [
         32,
@@ -102578,8 +102578,8 @@
       },
       "west": {
        "uv": [
-        118,
-        61
+        99,
+        57
        ],
        "uv_size": [
         32,
@@ -102616,8 +102616,8 @@
      ]
     ],
     "rect": [
-     19,
-     61,
+     0,
+     57,
      32,
      32
     ],
@@ -102742,8 +102742,8 @@
    {
     "lids": [
      [
-      183,
-      129,
+      201,
+      135,
       26,
       14,
       3,
@@ -102755,8 +102755,8 @@
      "cap": {
       "down": {
        "uv": [
-        16,
-        221
+        90,
+        239
        ],
        "uv_size": [
         1,
@@ -102765,8 +102765,8 @@
       },
       "east": {
        "uv": [
-        33,
-        96
+        165,
+        102
        ],
        "uv_size": [
         32,
@@ -102775,8 +102775,8 @@
       },
       "north": {
        "uv": [
-        217,
-        61
+        99,
+        102
        ],
        "uv_size": [
         32,
@@ -102785,8 +102785,8 @@
       },
       "south": {
        "uv": [
-        0,
-        96
+        132,
+        102
        ],
        "uv_size": [
         32,
@@ -102795,8 +102795,8 @@
       },
       "up": {
        "uv": [
-        99,
-        96
+        0,
+        135
        ],
        "uv_size": [
         32,
@@ -102805,8 +102805,8 @@
       },
       "west": {
        "uv": [
-        66,
-        96
+        198,
+        102
        ],
        "uv_size": [
         32,
@@ -102817,8 +102817,8 @@
      "head": {
       "down": {
        "uv": [
-        184,
-        61
+        66,
+        102
        ],
        "uv_size": [
         32,
@@ -102827,8 +102827,8 @@
       },
       "east": {
        "uv": [
-        85,
-        61
+        223,
+        65
        ],
        "uv_size": [
         32,
@@ -102837,8 +102837,8 @@
       },
       "north": {
        "uv": [
-        19,
-        61
+        157,
+        65
        ],
        "uv_size": [
         32,
@@ -102847,8 +102847,8 @@
       },
       "south": {
        "uv": [
-        52,
-        61
+        190,
+        65
        ],
        "uv_size": [
         32,
@@ -102857,8 +102857,8 @@
       },
       "up": {
        "uv": [
-        151,
-        61
+        33,
+        102
        ],
        "uv_size": [
         32,
@@ -102867,8 +102867,8 @@
       },
       "west": {
        "uv": [
-        118,
-        61
+        0,
+        102
        ],
        "uv_size": [
         32,
@@ -102905,8 +102905,8 @@
      ]
     ],
     "rect": [
-     19,
-     61,
+     157,
+     65,
      32,
      32
     ],
@@ -103411,12 +103411,12 @@
   "src/main/resources/assets/harmontide/textures/entity/alebrije_dragon_orange.png": "99dcf6c2b72bc7889c69bdbe4f484fdf",
   "src/main/resources/assets/harmontide/textures/entity/alebrije_dragon_pink.png": "a022a220afd7b0a5d532cb91d77c40db",
   "src/main/resources/assets/harmontide/textures/entity/alebrije_dragon_purple.png": "6d7e5f2c132a1ac83b908a426b89509d",
-  "src/main/resources/assets/harmontide/textures/entity/alkonost_harpy.png": "fc4a9c419005f0203775e0f3f5310d62",
-  "src/main/resources/assets/harmontide/textures/entity/alkonost_harpy_dawn.png": "9262b596b08049d3c4d3d6cc4c48621c",
-  "src/main/resources/assets/harmontide/textures/entity/alkonost_harpy_gold.png": "c50b0b75711c880e3adc252c9b66c8dd",
+  "src/main/resources/assets/harmontide/textures/entity/alkonost_harpy.png": "b05a0cb9b453b954a9b1a3b3ccea565e",
+  "src/main/resources/assets/harmontide/textures/entity/alkonost_harpy_dawn.png": "1b8e58706f7db055761cc7f102b74f2b",
+  "src/main/resources/assets/harmontide/textures/entity/alkonost_harpy_gold.png": "457cbe9f4db339bcbdbc4f137c7c7c0c",
   "src/main/resources/assets/harmontide/textures/entity/alkonost_harpy_hatchling.png": "315f4536722ce2f856f536ea22ee368d",
-  "src/main/resources/assets/harmontide/textures/entity/alkonost_harpy_lilac.png": "3817fd123913481a1c39233837dc615d",
-  "src/main/resources/assets/harmontide/textures/entity/alkonost_harpy_rose.png": "d274160cf82fc58c63dd701fdab34a28",
+  "src/main/resources/assets/harmontide/textures/entity/alkonost_harpy_lilac.png": "6d0faca575b29bbd4ec60755763d385c",
+  "src/main/resources/assets/harmontide/textures/entity/alkonost_harpy_rose.png": "890b086fc1e6af9b6268a50ae0cc5434",
   "src/main/resources/assets/harmontide/textures/entity/alpaca_centaur.png": "9d2eadf82c294e5403b22f69b8a604f9",
   "src/main/resources/assets/harmontide/textures/entity/alpaca_centaur_black.png": "6b3ca6d694afdaaf94a65de4ff6cef60",
   "src/main/resources/assets/harmontide/textures/entity/alpaca_centaur_brown.png": "c55727c3c05e567047d2e768dab8ce79",
@@ -103536,12 +103536,12 @@
   "src/main/resources/assets/harmontide/textures/entity/argentinosaurus_lizardfolk_grey.png": "baead787dc8eceadeea1d5f89d938804",
   "src/main/resources/assets/harmontide/textures/entity/argentinosaurus_lizardfolk_pink.png": "5954e411fb43eb1af7b8a7988279773e",
   "src/main/resources/assets/harmontide/textures/entity/argentinosaurus_lizardfolk_sand.png": "3265a544b2aa53311b31f391f8f79630",
-  "src/main/resources/assets/harmontide/textures/entity/argentowlis_harpy.png": "bda4689475845c405aa0fbf0fd939f88",
+  "src/main/resources/assets/harmontide/textures/entity/argentowlis_harpy.png": "c3d4f9d3ae7c06f1ae81a7df228bd47a",
   "src/main/resources/assets/harmontide/textures/entity/argentowlis_harpy_hatchling.png": "413868c316a4680a1a745663de69dcab",
-  "src/main/resources/assets/harmontide/textures/entity/argentowlis_harpy_silver.png": "193cff546c960a95625e41c0a547810e",
-  "src/main/resources/assets/harmontide/textures/entity/argentowlis_harpy_snow.png": "a65e6189cc245a4d040d16803560c15b",
-  "src/main/resources/assets/harmontide/textures/entity/argentowlis_harpy_sooty.png": "e5285ff940ec96fcba3680ad1bc38bf0",
-  "src/main/resources/assets/harmontide/textures/entity/argentowlis_harpy_tawny.png": "a233c0111b966b53af6894d4d400657f",
+  "src/main/resources/assets/harmontide/textures/entity/argentowlis_harpy_silver.png": "e4143c9f58f6dc92c07f5509c05d98a5",
+  "src/main/resources/assets/harmontide/textures/entity/argentowlis_harpy_snow.png": "f570f35c189b4738d71a11404d7d43e4",
+  "src/main/resources/assets/harmontide/textures/entity/argentowlis_harpy_sooty.png": "dbd02ca73056204c8bbe97b351377539",
+  "src/main/resources/assets/harmontide/textures/entity/argentowlis_harpy_tawny.png": "852aef97e32e2e8f16148779a39e1523",
   "src/main/resources/assets/harmontide/textures/entity/ark_seraphim_centaur.png": "10f288fcd7705e0575fb311fe72b7c08",
   "src/main/resources/assets/harmontide/textures/entity/ark_seraphim_centaur_gold.png": "55efd49ed9a77ede2a0c2ba19392befb",
   "src/main/resources/assets/harmontide/textures/entity/ark_seraphim_centaur_rose.png": "f97f419202a7b8e3b74cca8ddfeb1277",
@@ -103653,12 +103653,12 @@
   "src/main/resources/assets/harmontide/textures/entity/beluga_mermaid_cream.png": "39b98609f6be113de105a41db6a4e955",
   "src/main/resources/assets/harmontide/textures/entity/beluga_mermaid_grey.png": "2f7fcc11143495860ce789ca7990735f",
   "src/main/resources/assets/harmontide/textures/entity/beluga_mermaid_ice.png": "31d34386725e878928df49cbb2b6b42b",
-  "src/main/resources/assets/harmontide/textures/entity/bennu_harpy.png": "99cdbf8ac480589c39690272c0d414c3",
-  "src/main/resources/assets/harmontide/textures/entity/bennu_harpy_ember.png": "6c930ddc356b275deb0804a6e327e9b6",
-  "src/main/resources/assets/harmontide/textures/entity/bennu_harpy_gold.png": "1d2a62004decde72054abda24cfa6584",
-  "src/main/resources/assets/harmontide/textures/entity/bennu_harpy_grey.png": "84c23cf556828e06b444671ad5a52fc0",
+  "src/main/resources/assets/harmontide/textures/entity/bennu_harpy.png": "a86d5ee265a696d44f1de38cc4b0b955",
+  "src/main/resources/assets/harmontide/textures/entity/bennu_harpy_ember.png": "aa887dea910388a07f842d0edcfcc94f",
+  "src/main/resources/assets/harmontide/textures/entity/bennu_harpy_gold.png": "0aaf46026307a4f4ef4a58e4a1ac71c4",
+  "src/main/resources/assets/harmontide/textures/entity/bennu_harpy_grey.png": "7f95667719d2069c38cac228febcaf77",
   "src/main/resources/assets/harmontide/textures/entity/bennu_harpy_hatchling.png": "6d0186b3218d3bf5034097d8f060e330",
-  "src/main/resources/assets/harmontide/textures/entity/bennu_harpy_white.png": "b5c275fc87d23999419d1d4bffc4ded7",
+  "src/main/resources/assets/harmontide/textures/entity/bennu_harpy_white.png": "dcbc123a876068898b81da75ef73de1e",
   "src/main/resources/assets/harmontide/textures/entity/bison_minotaur.png": "5262ce1a63f2d78e81eb3625ecf064b7",
   "src/main/resources/assets/harmontide/textures/entity/bison_minotaur_dark.png": "425cef5249d48ef29b077cb7996bf22c",
   "src/main/resources/assets/harmontide/textures/entity/bison_minotaur_golden.png": "4566c331022c54f3b0dcb6446cf31cb5",
@@ -103973,12 +103973,12 @@
   "src/main/resources/assets/harmontide/textures/entity/conch_turtle_lizardfolk_coral.png": "d39cbf89be07bc83107262b97eaa969e",
   "src/main/resources/assets/harmontide/textures/entity/conch_turtle_lizardfolk_kelp.png": "19a8baf8bf8f369a7d4994ab46b973d5",
   "src/main/resources/assets/harmontide/textures/entity/conch_turtle_lizardfolk_sand.png": "3e596fdfb8ae2e8e48e51f75fb2670c7",
-  "src/main/resources/assets/harmontide/textures/entity/condorune_harpy.png": "fad0ddb141c35eb8bdd2e25493990d3a",
-  "src/main/resources/assets/harmontide/textures/entity/condorune_harpy_bearded.png": "35b59a021fa4db4959a4587cc078cb91",
-  "src/main/resources/assets/harmontide/textures/entity/condorune_harpy_california.png": "b49d5e8ffbff623ceb6c5be800ae8fc1",
-  "src/main/resources/assets/harmontide/textures/entity/condorune_harpy_griffon.png": "575e56e91aa0607a6e3a0904a67129ad",
+  "src/main/resources/assets/harmontide/textures/entity/condorune_harpy.png": "f3c6c16f7c0757ff149c4948c767f22d",
+  "src/main/resources/assets/harmontide/textures/entity/condorune_harpy_bearded.png": "5b9826c9e0c3c6e1750f7e301fcf3a1b",
+  "src/main/resources/assets/harmontide/textures/entity/condorune_harpy_california.png": "5541cdb5402935fdae7339d237bea722",
+  "src/main/resources/assets/harmontide/textures/entity/condorune_harpy_griffon.png": "bc392f01cd04d7a8535d005cb9a52457",
   "src/main/resources/assets/harmontide/textures/entity/condorune_harpy_hatchling.png": "a85541fb42b722a7f20d2ceae09909ca",
-  "src/main/resources/assets/harmontide/textures/entity/condorune_harpy_king.png": "4aa3c91577cdb33fc474b0aa2141eb76",
+  "src/main/resources/assets/harmontide/textures/entity/condorune_harpy_king.png": "63068f08bad3bcf3061dba14543e122e",
   "src/main/resources/assets/harmontide/textures/entity/copper_slime.png": "1bcf397e97c238d3296c4633bca97f40",
   "src/main/resources/assets/harmontide/textures/entity/copper_slime_exposed.png": "b61d6eb8355d17619c0c5154a1282713",
   "src/main/resources/assets/harmontide/textures/entity/copper_slime_oxidized.png": "0c725e8cb2f835254500754bf7d8ccbd",
@@ -104012,13 +104012,13 @@
   "src/main/resources/assets/harmontide/textures/entity/crocora_lizardfolk_gold.png": "876252758b919508746a505fa8c44f6e",
   "src/main/resources/assets/harmontide/textures/entity/crocora_lizardfolk_green.png": "8f40fdfc213678fb444f75d2a4e2d8cf",
   "src/main/resources/assets/harmontide/textures/entity/crocora_lizardfolk_olive.png": "b14ba2836d3de752d6360ceee96153dd",
-  "src/main/resources/assets/harmontide/textures/entity/crow_harpy.png": "c6209b481885cde05bab26b4feb8e8b4",
-  "src/main/resources/assets/harmontide/textures/entity/crow_harpy_chough.png": "e455afbc12bec1e0d848b7baa4904043",
+  "src/main/resources/assets/harmontide/textures/entity/crow_harpy.png": "c1e794818bfe0912002259a8c3e8b0fa",
+  "src/main/resources/assets/harmontide/textures/entity/crow_harpy_chough.png": "cdbb7e35c38514ff2e8b7020f48af5f5",
   "src/main/resources/assets/harmontide/textures/entity/crow_harpy_hatchling.png": "de4243eba2fec6f78c2ea9ce641ba239",
-  "src/main/resources/assets/harmontide/textures/entity/crow_harpy_hooded.png": "8e6082e26d3c31752c5a3fdeeff4ad4a",
-  "src/main/resources/assets/harmontide/textures/entity/crow_harpy_jackdaw.png": "b5254a2469159d16d5c360c81c1e8755",
-  "src/main/resources/assets/harmontide/textures/entity/crow_harpy_magpie.png": "00b6d1e32b6174b1d39cdf570a0bc824",
-  "src/main/resources/assets/harmontide/textures/entity/crow_harpy_pied.png": "e4a1fb92920c9c6141a9dcea308aefb2",
+  "src/main/resources/assets/harmontide/textures/entity/crow_harpy_hooded.png": "3129c8e73c4ec66af2832770a6df9c36",
+  "src/main/resources/assets/harmontide/textures/entity/crow_harpy_jackdaw.png": "806a698f6e17f16a9bc8c06905957f61",
+  "src/main/resources/assets/harmontide/textures/entity/crow_harpy_magpie.png": "435215ac8f0be5a2d7ddf1ea7744030e",
+  "src/main/resources/assets/harmontide/textures/entity/crow_harpy_pied.png": "a8aa10b7a1dc060d9207570db021a7f4",
   "src/main/resources/assets/harmontide/textures/entity/cu_sith_canid.png": "c0b0900176bb18a365d60568df6520bf",
   "src/main/resources/assets/harmontide/textures/entity/cu_sith_canid_dark.png": "dd886f43b140cd63ea8c2a79b7f04302",
   "src/main/resources/assets/harmontide/textures/entity/cu_sith_canid_moss.png": "6015c9773890ecd30f253221bc698750",
@@ -104139,12 +104139,12 @@
   "src/main/resources/assets/harmontide/textures/entity/dryad_flora_birch.png": "7d5c7bf34cca809dc1d02b281525b3f4",
   "src/main/resources/assets/harmontide/textures/entity/dryad_flora_cherry.png": "1e6bb10f309565973429a731d89f462f",
   "src/main/resources/assets/harmontide/textures/entity/dryad_flora_oak.png": "dc0ec1c0c0d43aca2eb206df934352b0",
-  "src/main/resources/assets/harmontide/textures/entity/duck_harpy.png": "62c3c03c206f8a5472760375d87fb886",
-  "src/main/resources/assets/harmontide/textures/entity/duck_harpy_black.png": "ebe5e626458c061a3026217b8a0ab52d",
+  "src/main/resources/assets/harmontide/textures/entity/duck_harpy.png": "1a15f4e415acc35f8f0ac05261686104",
+  "src/main/resources/assets/harmontide/textures/entity/duck_harpy_black.png": "ec97fb5c276f0d177033bf28beb4ea82",
   "src/main/resources/assets/harmontide/textures/entity/duck_harpy_hatchling.png": "90606fc444c26e7013bc765f269ac873",
-  "src/main/resources/assets/harmontide/textures/entity/duck_harpy_mandarin.png": "0bfc0306a5320915b6aa7af2cfb1d1cf",
-  "src/main/resources/assets/harmontide/textures/entity/duck_harpy_teal.png": "3f235372036a9310553951db97f80f78",
-  "src/main/resources/assets/harmontide/textures/entity/duck_harpy_white.png": "94a5b4c8e3d2beafb58db121c6e6bcb4",
+  "src/main/resources/assets/harmontide/textures/entity/duck_harpy_mandarin.png": "e12cea2292ef4890d034690c65055439",
+  "src/main/resources/assets/harmontide/textures/entity/duck_harpy_teal.png": "ee5bf477469de219b633ee50688cf252",
+  "src/main/resources/assets/harmontide/textures/entity/duck_harpy_white.png": "84028063c7e9ebd8ceaa1a61f75af37e",
   "src/main/resources/assets/harmontide/textures/entity/dugong_mermaid.png": "89d8fa3c9dcf86c59bc72e66619c2784",
   "src/main/resources/assets/harmontide/textures/entity/dugong_mermaid_brown.png": "5c9af805f36a5ce692cf225c4ee8daae",
   "src/main/resources/assets/harmontide/textures/entity/dugong_mermaid_pale.png": "eafb801f8f20fdeefaaa9e736c78067e",
@@ -104197,19 +104197,19 @@
   "src/main/resources/assets/harmontide/textures/entity/elephant_centaur_dusty.png": "efb239ee4f56366257fb0ae0a7ca5b55",
   "src/main/resources/assets/harmontide/textures/entity/elephant_centaur_pink.png": "36606d80fda3966be77d8672705caa98",
   "src/main/resources/assets/harmontide/textures/entity/elephant_centaur_white.png": "493dbd6ce85ef2efc6f8f7533b8aae3b",
-  "src/main/resources/assets/harmontide/textures/entity/emberu_harpy.png": "26dfd56b3ebd2e22f55cdb41e5f14003",
-  "src/main/resources/assets/harmontide/textures/entity/emberu_harpy_ash.png": "aeddc11921ad0eb459b609188c4ef7f8",
-  "src/main/resources/assets/harmontide/textures/entity/emberu_harpy_dusk.png": "57e9e998676a56505cadc8527b7f4002",
-  "src/main/resources/assets/harmontide/textures/entity/emberu_harpy_ember.png": "bdc1b15f0a819839b67a73bea953b2f8",
+  "src/main/resources/assets/harmontide/textures/entity/emberu_harpy.png": "b4c2115890a39d7ceb7304080e13f23c",
+  "src/main/resources/assets/harmontide/textures/entity/emberu_harpy_ash.png": "56a950cfb565a31ff45ede85b10f35ed",
+  "src/main/resources/assets/harmontide/textures/entity/emberu_harpy_dusk.png": "2dec7ce6d19c342962d6b1e491bfde13",
+  "src/main/resources/assets/harmontide/textures/entity/emberu_harpy_ember.png": "654ac00ab512f76e6c3920dd58cfa713",
   "src/main/resources/assets/harmontide/textures/entity/emberu_harpy_hatchling.png": "603accf3cd8a5ab19a5f444971524fbc",
-  "src/main/resources/assets/harmontide/textures/entity/emberu_harpy_ochre.png": "cd9ab430ea374538527edae81002e269",
-  "src/main/resources/assets/harmontide/textures/entity/emu_harpy.png": "69d339fe1a2c7d52e10a840521b523a2",
-  "src/main/resources/assets/harmontide/textures/entity/emu_harpy_black.png": "980270dab3aa9b1b78c1c47e1319fba4",
-  "src/main/resources/assets/harmontide/textures/entity/emu_harpy_golden_runner.png": "b881220be996c5634340968aa23cf883",
-  "src/main/resources/assets/harmontide/textures/entity/emu_harpy_grey.png": "939b2acd69be9e68661fe8c300fc283d",
+  "src/main/resources/assets/harmontide/textures/entity/emberu_harpy_ochre.png": "314967d4adf51d60aede7daa532aae57",
+  "src/main/resources/assets/harmontide/textures/entity/emu_harpy.png": "102a1cea2b34d6bc13c80931c3ac1d18",
+  "src/main/resources/assets/harmontide/textures/entity/emu_harpy_black.png": "1e99e57fc3a67510695bad09f4a91403",
+  "src/main/resources/assets/harmontide/textures/entity/emu_harpy_golden_runner.png": "0a32b2ee37c79703497160fae903c4c1",
+  "src/main/resources/assets/harmontide/textures/entity/emu_harpy_grey.png": "f200adaa07956e992cfcdff215b6e379",
   "src/main/resources/assets/harmontide/textures/entity/emu_harpy_hatchling.png": "55f6867861957790672b829a4e2eba26",
-  "src/main/resources/assets/harmontide/textures/entity/emu_harpy_pale.png": "40c6d9dbf3d37f188d6e385e7d520bc3",
-  "src/main/resources/assets/harmontide/textures/entity/emu_harpy_red.png": "cc0ae9882224672770db7ff69b9fc141",
+  "src/main/resources/assets/harmontide/textures/entity/emu_harpy_pale.png": "93225c058f7c05af9f909753c67906f6",
+  "src/main/resources/assets/harmontide/textures/entity/emu_harpy_red.png": "36333cb99b70d0034a962530c69f5400",
   "src/main/resources/assets/harmontide/textures/entity/ender_dragon.png": "81752cad6edbc030c6f866fbc287d5db",
   "src/main/resources/assets/harmontide/textures/entity/ender_dragon_end_stone.png": "43b5172ef4e4cf3f9b7571f28c2b6f18",
   "src/main/resources/assets/harmontide/textures/entity/ender_dragon_pale.png": "645726474c8300058fc0c0fd2d162440",
@@ -104337,12 +104337,12 @@
   "src/main/resources/assets/harmontide/textures/entity/gargoyle_construct_marble.png": "938178786d2cc55b024124fe1aa33e6f",
   "src/main/resources/assets/harmontide/textures/entity/gargoyle_construct_moss.png": "13e31c68b761bd15cd3241e438c2cb1c",
   "src/main/resources/assets/harmontide/textures/entity/gargoyle_construct_sandstone.png": "51fdfbfcf857bf56229c59aa992a462f",
-  "src/main/resources/assets/harmontide/textures/entity/garuda_harpy.png": "ffb2e092f593f10c5dbab2e5c20afdfa",
-  "src/main/resources/assets/harmontide/textures/entity/garuda_harpy_crimson.png": "8d8187d0a6a1f81551523bf714a23cfc",
-  "src/main/resources/assets/harmontide/textures/entity/garuda_harpy_emerald.png": "4398a01ac0094ee2339f909b99617e55",
+  "src/main/resources/assets/harmontide/textures/entity/garuda_harpy.png": "9679af394ce6efc7aa3162b7ec07ae93",
+  "src/main/resources/assets/harmontide/textures/entity/garuda_harpy_crimson.png": "86b8fc54af2ce44cccf2bf6cf0b3a699",
+  "src/main/resources/assets/harmontide/textures/entity/garuda_harpy_emerald.png": "14c39e7ded6e92822e75f5ca3c9db6ac",
   "src/main/resources/assets/harmontide/textures/entity/garuda_harpy_hatchling.png": "9afb411099d8afbd1f13dcfe9d82e35f",
-  "src/main/resources/assets/harmontide/textures/entity/garuda_harpy_night.png": "f346e14f73c7ddea2115700140caa82a",
-  "src/main/resources/assets/harmontide/textures/entity/garuda_harpy_white.png": "57c41514e369dcc1b612375a69eec371",
+  "src/main/resources/assets/harmontide/textures/entity/garuda_harpy_night.png": "1c60d7da10b95b1fddf7ab0ef70322d3",
+  "src/main/resources/assets/harmontide/textures/entity/garuda_harpy_white.png": "61646843096c3d67af9b05df6cdeb158",
   "src/main/resources/assets/harmontide/textures/entity/gashadokuro_undead.png": "bfa795b1713b6e87ec24fe3803e2e83b",
   "src/main/resources/assets/harmontide/textures/entity/gashadokuro_undead_ash.png": "5226bf30a29c642c2a3e59cc80d9b610",
   "src/main/resources/assets/harmontide/textures/entity/gashadokuro_undead_black.png": "472d589d3f5ab9b701fb67ff9b77bc50",
@@ -104554,29 +104554,29 @@
   "src/main/resources/assets/harmontide/textures/entity/huli_jing_kitsune_gold.png": "76ffcbc826f7071bc354e8787478e285",
   "src/main/resources/assets/harmontide/textures/entity/huli_jing_kitsune_red.png": "550c3dc1cff21702da0f3063db6f8142",
   "src/main/resources/assets/harmontide/textures/entity/huli_jing_kitsune_white.png": "ba2ae57cd3be918aef0900e81b4408ed",
-  "src/main/resources/assets/harmontide/textures/entity/hummingbird_harpy.png": "2c9df75e1498e2184ea88f0bdaa741c7",
-  "src/main/resources/assets/harmontide/textures/entity/hummingbird_harpy_amber.png": "0fec31e65276915bc69adf66b28485d5",
-  "src/main/resources/assets/harmontide/textures/entity/hummingbird_harpy_emerald.png": "a827db74f2e5879811afe9e4266a46b5",
+  "src/main/resources/assets/harmontide/textures/entity/hummingbird_harpy.png": "f43f15d10db16d59fcfc30746a530ae5",
+  "src/main/resources/assets/harmontide/textures/entity/hummingbird_harpy_amber.png": "faeb3390e157486de6a41b77d3d0092f",
+  "src/main/resources/assets/harmontide/textures/entity/hummingbird_harpy_emerald.png": "37689b37d665f87ffbc0bf9710be4879",
   "src/main/resources/assets/harmontide/textures/entity/hummingbird_harpy_hatchling.png": "90606fc444c26e7013bc765f269ac873",
-  "src/main/resources/assets/harmontide/textures/entity/hummingbird_harpy_sapphire.png": "a1534f00a07e29d098611be7c15a76c5",
-  "src/main/resources/assets/harmontide/textures/entity/hummingbird_harpy_violet.png": "ffcedc5c904377960b364b8abaee3d01",
+  "src/main/resources/assets/harmontide/textures/entity/hummingbird_harpy_sapphire.png": "61d446b891c54ff3edb20726c627cabd",
+  "src/main/resources/assets/harmontide/textures/entity/hummingbird_harpy_violet.png": "dab0b840ff3a76f0c081a175a2237e45",
   "src/main/resources/assets/harmontide/textures/entity/hyena_canid.png": "9771797c30785de5d5385eddc9fe5183",
   "src/main/resources/assets/harmontide/textures/entity/hyena_canid_brown.png": "065545a1b73767976ed6fa08c281effe",
   "src/main/resources/assets/harmontide/textures/entity/hyena_canid_dark.png": "5695cb90d36149e8775c2fb8c5cf673c",
   "src/main/resources/assets/harmontide/textures/entity/hyena_canid_pale.png": "6a249d99a005305e4af4bae51ab06e96",
   "src/main/resources/assets/harmontide/textures/entity/hyena_canid_striped.png": "111955f28704781aa28d55fd29d0fb3d",
-  "src/main/resources/assets/harmontide/textures/entity/ibiset_harpy.png": "08158ad57db46f182fb8921b188aab04",
-  "src/main/resources/assets/harmontide/textures/entity/ibiset_harpy_glossy.png": "97e10c25a3179bd12f26af06051bfb30",
-  "src/main/resources/assets/harmontide/textures/entity/ibiset_harpy_gold.png": "766f669a150109102ad702dc32203ea7",
+  "src/main/resources/assets/harmontide/textures/entity/ibiset_harpy.png": "583c35239fb2d1c3f860d620252cd708",
+  "src/main/resources/assets/harmontide/textures/entity/ibiset_harpy_glossy.png": "63c7f6bfcd998bc908cd348141c4750b",
+  "src/main/resources/assets/harmontide/textures/entity/ibiset_harpy_gold.png": "85570ef0e7492ea03c5706979bf66810",
   "src/main/resources/assets/harmontide/textures/entity/ibiset_harpy_hatchling.png": "df18ceafcbb14980babf4687b61e4c86",
-  "src/main/resources/assets/harmontide/textures/entity/ibiset_harpy_sacred.png": "7295201cc26493c8df40bd1083c4e909",
-  "src/main/resources/assets/harmontide/textures/entity/ibiset_harpy_scarlet.png": "1721bbf8e157d0b7bb8f48768f533f17",
-  "src/main/resources/assets/harmontide/textures/entity/ibisking_harpy.png": "fb5b6a0f2c2944c653ddf7acf1b2874f",
-  "src/main/resources/assets/harmontide/textures/entity/ibisking_harpy_bronze.png": "2f496d59157afe9d7de165274f5841e2",
+  "src/main/resources/assets/harmontide/textures/entity/ibiset_harpy_sacred.png": "1cc43ac75116aa5c77c0204ac2150245",
+  "src/main/resources/assets/harmontide/textures/entity/ibiset_harpy_scarlet.png": "ec9bc06be14604a1707126fc8d5a95b0",
+  "src/main/resources/assets/harmontide/textures/entity/ibisking_harpy.png": "f88984f8a3be9ea28f78b6ac11074032",
+  "src/main/resources/assets/harmontide/textures/entity/ibisking_harpy_bronze.png": "d0f6ec881e8664bd83b4004e9c597034",
   "src/main/resources/assets/harmontide/textures/entity/ibisking_harpy_hatchling.png": "567d23b323acf1cae5c030c2cfd4d179",
-  "src/main/resources/assets/harmontide/textures/entity/ibisking_harpy_ink.png": "076508af9a9056804c3fc5adc303a922",
-  "src/main/resources/assets/harmontide/textures/entity/ibisking_harpy_ivory.png": "2d93425cd06af1835390a64258261c80",
-  "src/main/resources/assets/harmontide/textures/entity/ibisking_harpy_jade.png": "1e909832ceda33f9e4b6c2de8ad48d3b",
+  "src/main/resources/assets/harmontide/textures/entity/ibisking_harpy_ink.png": "097d80ee1b5d16e1a2d38fb68306efb6",
+  "src/main/resources/assets/harmontide/textures/entity/ibisking_harpy_ivory.png": "86244318562ecd4af1258fb0bed90edb",
+  "src/main/resources/assets/harmontide/textures/entity/ibisking_harpy_jade.png": "957587df125ebfdd7a18c111db026229",
   "src/main/resources/assets/harmontide/textures/entity/ifrit_devil.png": "d74234151f9acb2b3427275be39352d9",
   "src/main/resources/assets/harmontide/textures/entity/ifrit_devil_black.png": "b3e5b15e88aed7ace7d0b2b3b844d082",
   "src/main/resources/assets/harmontide/textures/entity/ifrit_devil_green.png": "dcffc7f3a1acbb78538a9d471605850c",
@@ -104604,12 +104604,12 @@
   "src/main/resources/assets/harmontide/textures/entity/iron_kobold_lizardfolk_copper.png": "a1b945fb58b9654056afc58ad69a2117",
   "src/main/resources/assets/harmontide/textures/entity/iron_kobold_lizardfolk_green.png": "d727ac91e766c6d1dafe0f892bac8f2c",
   "src/main/resources/assets/harmontide/textures/entity/iron_kobold_lizardfolk_red.png": "bc6c47648f4b34eef2e83c90c79fd92d",
-  "src/main/resources/assets/harmontide/textures/entity/ironbeak_harpy.png": "bdd7cda7455b13263bc1ae5ad64b77f8",
-  "src/main/resources/assets/harmontide/textures/entity/ironbeak_harpy_cardinal.png": "4d08fe1ebfdde3d94a5d84a52e38a68a",
-  "src/main/resources/assets/harmontide/textures/entity/ironbeak_harpy_gold.png": "e3de59d6ecbd1c33ba14cbd64d140378",
+  "src/main/resources/assets/harmontide/textures/entity/ironbeak_harpy.png": "ec23ba0c680a50dbb4ab2094c29d3d5c",
+  "src/main/resources/assets/harmontide/textures/entity/ironbeak_harpy_cardinal.png": "23a54b87bb69516cff794274f7ec9b68",
+  "src/main/resources/assets/harmontide/textures/entity/ironbeak_harpy_gold.png": "6d4d5c30af219c2b6d55ef8f3007b011",
   "src/main/resources/assets/harmontide/textures/entity/ironbeak_harpy_hatchling.png": "8b3a291b51d95e753e6288facf1e738e",
-  "src/main/resources/assets/harmontide/textures/entity/ironbeak_harpy_jade.png": "5c84de3c290c7b161a9276d3ed24e1b2",
-  "src/main/resources/assets/harmontide/textures/entity/ironbeak_harpy_slate.png": "a0f9fde5d3b35ff73ac02fb10ffe75f7",
+  "src/main/resources/assets/harmontide/textures/entity/ironbeak_harpy_jade.png": "46dad45a307d8ec038b8560eb9eceffe",
+  "src/main/resources/assets/harmontide/textures/entity/ironbeak_harpy_slate.png": "bdbae676ec71800a754b8e48be5d8cab",
   "src/main/resources/assets/harmontide/textures/entity/ittan_momen_devil.png": "28c9a99553cadc9499c0bad7eb58406c",
   "src/main/resources/assets/harmontide/textures/entity/ittan_momen_devil_black.png": "54847e58eb7435ddbff666913cdabfb0",
   "src/main/resources/assets/harmontide/textures/entity/ittan_momen_devil_gold.png": "ef03ce341b60f018b828de4b5a95dbef",
@@ -104778,18 +104778,18 @@
   "src/main/resources/assets/harmontide/textures/entity/lamassu_centaur_basalt.png": "5f5b4dd31f6fd3bb93c3c3e7ebedfacf",
   "src/main/resources/assets/harmontide/textures/entity/lamassu_centaur_gold.png": "1e5c94dfe05dc6916b91e4f92658e867",
   "src/main/resources/assets/harmontide/textures/entity/lamassu_centaur_lapis.png": "71866148b0f70b1813a4dd2f055921e6",
-  "src/main/resources/assets/harmontide/textures/entity/landharpy_harpy.png": "3db3ac48be225fb04d4eb348b81cf1a9",
-  "src/main/resources/assets/harmontide/textures/entity/landharpy_harpy_ash.png": "6c701872b044f1150a85b037a14939ad",
-  "src/main/resources/assets/harmontide/textures/entity/landharpy_harpy_black.png": "df09db449d9b4df09a20f3fa3ba4bb95",
-  "src/main/resources/assets/harmontide/textures/entity/landharpy_harpy_brown.png": "36b4fae3ac4c96bbb77b639dd3b6669e",
+  "src/main/resources/assets/harmontide/textures/entity/landharpy_harpy.png": "b225ed35552b31c210c840dea32a0452",
+  "src/main/resources/assets/harmontide/textures/entity/landharpy_harpy_ash.png": "450d15243b6f3efcb5ea2534b840bb5f",
+  "src/main/resources/assets/harmontide/textures/entity/landharpy_harpy_black.png": "7db2ec531a8742e29b8d83871c02bb89",
+  "src/main/resources/assets/harmontide/textures/entity/landharpy_harpy_brown.png": "3ef6f7516d57c681005b439e91210b9e",
   "src/main/resources/assets/harmontide/textures/entity/landharpy_harpy_hatchling.png": "0956324a9dbfcd0ec42816b73a673e5e",
-  "src/main/resources/assets/harmontide/textures/entity/landharpy_harpy_red.png": "661f80a89d946ffaa1fbd24cff6b11f3",
-  "src/main/resources/assets/harmontide/textures/entity/lechuza_harpy.png": "991f9c935e5af4a37988183567dbda37",
-  "src/main/resources/assets/harmontide/textures/entity/lechuza_harpy_ash.png": "823be96b39b25f24510667d83fce0fc2",
-  "src/main/resources/assets/harmontide/textures/entity/lechuza_harpy_black.png": "55066f0c4416154523fec6f431c87766",
+  "src/main/resources/assets/harmontide/textures/entity/landharpy_harpy_red.png": "8124104cd5f176e1cd542b28e1315c5d",
+  "src/main/resources/assets/harmontide/textures/entity/lechuza_harpy.png": "ee2cb80484e7774c1a8a3bdc58f7a42f",
+  "src/main/resources/assets/harmontide/textures/entity/lechuza_harpy_ash.png": "a4dcd0e53834e445a1f144a633906027",
+  "src/main/resources/assets/harmontide/textures/entity/lechuza_harpy_black.png": "4622e19021db7d7fe1b6c63a7e5ee1cc",
   "src/main/resources/assets/harmontide/textures/entity/lechuza_harpy_hatchling.png": "c65fd1cc0403bd6131175d75f63ba09e",
-  "src/main/resources/assets/harmontide/textures/entity/lechuza_harpy_red.png": "7a99a206bf70e97f47e623b8d94fec2c",
-  "src/main/resources/assets/harmontide/textures/entity/lechuza_harpy_white.png": "036167ead8f6c4b2e44195df1ed8db6c",
+  "src/main/resources/assets/harmontide/textures/entity/lechuza_harpy_red.png": "c22640888386769e11db5d289a584a1b",
+  "src/main/resources/assets/harmontide/textures/entity/lechuza_harpy_white.png": "defc70f591cec393faf8315593a8e840",
   "src/main/resources/assets/harmontide/textures/entity/lemur_rodent.png": "cc4f27fa4e6dc7d42cdb5c1babf3b4eb",
   "src/main/resources/assets/harmontide/textures/entity/lemur_rodent_black.png": "28e62a9871e4c2171f355d843373adaa",
   "src/main/resources/assets/harmontide/textures/entity/lemur_rodent_gold.png": "03269a83a4d8dc4af9d4e4f4ce101a3f",
@@ -104875,12 +104875,12 @@
   "src/main/resources/assets/harmontide/textures/entity/lynx_nekomata_canada.png": "e46a96bccbe1952d1ccddc2ac8187dcf",
   "src/main/resources/assets/harmontide/textures/entity/lynx_nekomata_iberian.png": "fa95d8c74de07165950736f23aac1c77",
   "src/main/resources/assets/harmontide/textures/entity/lynx_nekomata_silver.png": "6a14d21347b5d744e8e06d64df6dc098",
-  "src/main/resources/assets/harmontide/textures/entity/macaw_harpy.png": "67ee792e22d0571cfea3cf44b93a1a55",
-  "src/main/resources/assets/harmontide/textures/entity/macaw_harpy_green.png": "fbe8c14f19d7a98a248974e6c133079b",
+  "src/main/resources/assets/harmontide/textures/entity/macaw_harpy.png": "683f9e8d2f2bcb3b4f45d1fdcf68e0ef",
+  "src/main/resources/assets/harmontide/textures/entity/macaw_harpy_green.png": "7c34660524adfb4c471af8dbd80cf068",
   "src/main/resources/assets/harmontide/textures/entity/macaw_harpy_hatchling.png": "bd262536bce536fb80668216530aecff",
-  "src/main/resources/assets/harmontide/textures/entity/macaw_harpy_hyacinth.png": "29580ef2e0d68ee8536c383c0d0da342",
-  "src/main/resources/assets/harmontide/textures/entity/macaw_harpy_military.png": "760ace39d248180b0132c872af368e92",
-  "src/main/resources/assets/harmontide/textures/entity/macaw_harpy_scarlet.png": "55fef79854ccf9d873b8ec5a6ef8bf9f",
+  "src/main/resources/assets/harmontide/textures/entity/macaw_harpy_hyacinth.png": "6a661d5c1e374edd18f913636b46ec3f",
+  "src/main/resources/assets/harmontide/textures/entity/macaw_harpy_military.png": "1ce6de0d95fa35b92c67d859bae23029",
+  "src/main/resources/assets/harmontide/textures/entity/macaw_harpy_scarlet.png": "e842971df49cc2a3632b1b71bb58879b",
   "src/main/resources/assets/harmontide/textures/entity/macawtl_dragon.png": "2b8c0f51441eb3bc6b8abf5386073905",
   "src/main/resources/assets/harmontide/textures/entity/macawtl_dragon_gold.png": "f2f3ffb3e6c40ac6381d8a2c8c498110",
   "src/main/resources/assets/harmontide/textures/entity/macawtl_dragon_green.png": "bdb55e2325b2667fd078970b3b1efee8",
@@ -104987,12 +104987,12 @@
   "src/main/resources/assets/harmontide/textures/entity/minoan_minotaur_male_ivory.png": "ae1d63033f9d26fc04a890e9b0fb5cfa",
   "src/main/resources/assets/harmontide/textures/entity/minoan_minotaur_male_obsidian.png": "3c78cb30ee2fc308171699cc995a61d8",
   "src/main/resources/assets/harmontide/textures/entity/minoan_minotaur_obsidian.png": "6b36f584f64ea98a9069f16ea4616506",
-  "src/main/resources/assets/harmontide/textures/entity/mirror_crane_harpy.png": "bb5c3c223f062282db0d6f72c5419251",
-  "src/main/resources/assets/harmontide/textures/entity/mirror_crane_harpy_gold.png": "cf47a3f97e469e1d49be8625ce32dc38",
-  "src/main/resources/assets/harmontide/textures/entity/mirror_crane_harpy_grey.png": "0eb0c4b96c224a0b06821461d9fcb3b4",
+  "src/main/resources/assets/harmontide/textures/entity/mirror_crane_harpy.png": "210fb58b863341a90efcde1dc0a2b530",
+  "src/main/resources/assets/harmontide/textures/entity/mirror_crane_harpy_gold.png": "79f4988a667608e6d5ec8566e1f695a2",
+  "src/main/resources/assets/harmontide/textures/entity/mirror_crane_harpy_grey.png": "22fad32b298451e1b7a331c9b374017f",
   "src/main/resources/assets/harmontide/textures/entity/mirror_crane_harpy_hatchling.png": "cfecbc1c61f46c3253b5a5f42a60f680",
-  "src/main/resources/assets/harmontide/textures/entity/mirror_crane_harpy_violet.png": "c90e35f67a101a0a1c2610f0301213e9",
-  "src/main/resources/assets/harmontide/textures/entity/mirror_crane_harpy_white.png": "068ece2a82f394cf5cda218289ac8b63",
+  "src/main/resources/assets/harmontide/textures/entity/mirror_crane_harpy_violet.png": "d83a30691f50bd1f074456a948131fb8",
+  "src/main/resources/assets/harmontide/textures/entity/mirror_crane_harpy_white.png": "5af0e75f5b77e50220d07e0215bf1d03",
   "src/main/resources/assets/harmontide/textures/entity/mixed_slime.png": "0920e2bfb5addcc5ec50ca74c8c1e749",
   "src/main/resources/assets/harmontide/textures/entity/mixed_slime_frost_amethyst.png": "33773173e4a7663054b813c9f244905a",
   "src/main/resources/assets/harmontide/textures/entity/mixed_slime_honey_amethyst.png": "2339aec593c40908a6b1ad437282aca8",
@@ -105082,12 +105082,12 @@
   "src/main/resources/assets/harmontide/textures/entity/mothman_bug_brown.png": "10802f7b9584ea4175cfd65c51ceba03",
   "src/main/resources/assets/harmontide/textures/entity/mothman_bug_grey.png": "b8e2d0741a1cfd30f0faccea375ba215",
   "src/main/resources/assets/harmontide/textures/entity/mothman_bug_pink.png": "1d5e36987810c53829822801e27f8f8f",
-  "src/main/resources/assets/harmontide/textures/entity/motmora_harpy.png": "7c2fdc7e49eb3d5cad2b849ef3187f55",
-  "src/main/resources/assets/harmontide/textures/entity/motmora_harpy_gold.png": "fce4157b2f4beefa5136cc478d561b2c",
-  "src/main/resources/assets/harmontide/textures/entity/motmora_harpy_green.png": "da897350fd4b2c7e87657aa89f7ebe18",
+  "src/main/resources/assets/harmontide/textures/entity/motmora_harpy.png": "03bf69a8611850cdf7e7ee2d6c0e7061",
+  "src/main/resources/assets/harmontide/textures/entity/motmora_harpy_gold.png": "d62bbf4fbdb15162248b043a3bf1e3c3",
+  "src/main/resources/assets/harmontide/textures/entity/motmora_harpy_green.png": "795423bf415448dec7e75a9b0ec123d0",
   "src/main/resources/assets/harmontide/textures/entity/motmora_harpy_hatchling.png": "90606fc444c26e7013bc765f269ac873",
-  "src/main/resources/assets/harmontide/textures/entity/motmora_harpy_rufous.png": "b68bdaff610c316ebbd268834d3e8bf8",
-  "src/main/resources/assets/harmontide/textures/entity/motmora_harpy_turquoise.png": "fd754f01efe85d48fe303a61a4b6d6fe",
+  "src/main/resources/assets/harmontide/textures/entity/motmora_harpy_rufous.png": "e131fec0c466636a40b3fb3fe50131be",
+  "src/main/resources/assets/harmontide/textures/entity/motmora_harpy_turquoise.png": "03765682e2d0545f1ebb62bb58af6558",
   "src/main/resources/assets/harmontide/textures/entity/mucus_toad.png": "ebe7bc7401e44b8b91a487a1ccbd253e",
   "src/main/resources/assets/harmontide/textures/entity/mucus_toad_blue.png": "72b9249ba6f6a4177ef8bb325b7a1c79",
   "src/main/resources/assets/harmontide/textures/entity/mucus_toad_froglet.png": "e609f79660e77fc556e9d67c01030e63",
@@ -105302,12 +105302,12 @@
   "src/main/resources/assets/harmontide/textures/entity/pegasus_centaur_dawn.png": "d974fb418792acc18a0c1fae63d1ea2b",
   "src/main/resources/assets/harmontide/textures/entity/pegasus_centaur_grey.png": "fe80d51e7929f8fd4acd5f267b686bf5",
   "src/main/resources/assets/harmontide/textures/entity/pegasus_centaur_palomino.png": "7e8a6ba98616f1b697927f5c2a6d2424",
-  "src/main/resources/assets/harmontide/textures/entity/pelican_harpy.png": "7aa1c11def8136c37e3a9bce22d283cd",
-  "src/main/resources/assets/harmontide/textures/entity/pelican_harpy_brown.png": "627806ce653a199a2339481c15fde121",
-  "src/main/resources/assets/harmontide/textures/entity/pelican_harpy_golden.png": "6a96b963b8e5b02d2289c13fea3a3807",
-  "src/main/resources/assets/harmontide/textures/entity/pelican_harpy_grey.png": "7d0d63436ebd9ca920d58d57b52b6d9a",
+  "src/main/resources/assets/harmontide/textures/entity/pelican_harpy.png": "dc61acd8310d245b45e8211d8693600c",
+  "src/main/resources/assets/harmontide/textures/entity/pelican_harpy_brown.png": "4f480ad5a75975a2605fdd31ead7ab0c",
+  "src/main/resources/assets/harmontide/textures/entity/pelican_harpy_golden.png": "5c6be02c92d1a6079d3cbce83f668850",
+  "src/main/resources/assets/harmontide/textures/entity/pelican_harpy_grey.png": "21b8ab818fb8d43ffd7c7f1f88bf5cff",
   "src/main/resources/assets/harmontide/textures/entity/pelican_harpy_hatchling.png": "90606fc444c26e7013bc765f269ac873",
-  "src/main/resources/assets/harmontide/textures/entity/pelican_harpy_pink.png": "05740a479d9f478309671e60294495b8",
+  "src/main/resources/assets/harmontide/textures/entity/pelican_harpy_pink.png": "aba073b41570c879eefbecd535f663e2",
   "src/main/resources/assets/harmontide/textures/entity/penguin_harpy.png": "1a7f16505272962dc6e5c31c8ce4bc3b",
   "src/main/resources/assets/harmontide/textures/entity/penguin_harpy_adelie.png": "7d36356f9d82904439a75855d07d12d0",
   "src/main/resources/assets/harmontide/textures/entity/penguin_harpy_chinstrap.png": "7d36356f9d82904439a75855d07d12d0",
@@ -105371,12 +105371,12 @@
   "src/main/resources/assets/harmontide/textures/entity/poltergeist_undead_green.png": "2bcc0d6b070f6662a3df45d7e587e4c8",
   "src/main/resources/assets/harmontide/textures/entity/poltergeist_undead_grey.png": "8f9d804d2aad942adef0ce3d044042a2",
   "src/main/resources/assets/harmontide/textures/entity/poltergeist_undead_red.png": "2324820bee9d8c2136eeea9c1d65e06f",
-  "src/main/resources/assets/harmontide/textures/entity/poultry_harpy.png": "efb2fe8eec992b17132915e43d4cba8f",
-  "src/main/resources/assets/harmontide/textures/entity/poultry_harpy_black.png": "ffb6dea20270b633931962896bd7c2e8",
-  "src/main/resources/assets/harmontide/textures/entity/poultry_harpy_blue.png": "1b8117770f74bb182e421279a0b868ee",
-  "src/main/resources/assets/harmontide/textures/entity/poultry_harpy_brown.png": "4d334c354987737c801bd852f38fb122",
+  "src/main/resources/assets/harmontide/textures/entity/poultry_harpy.png": "c865cc15bf77b9cc6bd6ae51ac8a5f7b",
+  "src/main/resources/assets/harmontide/textures/entity/poultry_harpy_black.png": "b971a6be4679b2248665c119e610d179",
+  "src/main/resources/assets/harmontide/textures/entity/poultry_harpy_blue.png": "f130030a5c8de9a6bffdfbe510d32018",
+  "src/main/resources/assets/harmontide/textures/entity/poultry_harpy_brown.png": "5bb7b12d6c479e7c10be7ddf7693b3bc",
   "src/main/resources/assets/harmontide/textures/entity/poultry_harpy_hatchling.png": "4fe574f2514224fe1fcbc5beebbbc13d",
-  "src/main/resources/assets/harmontide/textures/entity/poultry_harpy_speckled.png": "5acbf94890499eab385f2824a6438715",
+  "src/main/resources/assets/harmontide/textures/entity/poultry_harpy_speckled.png": "467c9b3c1ff84b020eec8dabfc3cc0bb",
   "src/main/resources/assets/harmontide/textures/entity/prairhorn_centaur.png": "f04a8c816169e71df52001d226b97981",
   "src/main/resources/assets/harmontide/textures/entity/prairhorn_centaur_blue.png": "7bcc5c9b4ad2086cf58b73a64f3cca70",
   "src/main/resources/assets/harmontide/textures/entity/prairhorn_centaur_dark.png": "86f4de830bf90fc398e2aa665651343d",
@@ -105387,13 +105387,13 @@
   "src/main/resources/assets/harmontide/textures/entity/pufferfish_mermaid_brown.png": "051442b14c19f8fd04151f58b98108f6",
   "src/main/resources/assets/harmontide/textures/entity/pufferfish_mermaid_green.png": "0bc689d98d5bf38365b53737d2057a51",
   "src/main/resources/assets/harmontide/textures/entity/pufferfish_mermaid_orange.png": "38c1d9d113e40fd2591508b126c5748a",
-  "src/main/resources/assets/harmontide/textures/entity/pumpkingull_harpy.png": "8185ead8f1ab5ace989c9b00fe13c90c",
-  "src/main/resources/assets/harmontide/textures/entity/pumpkingull_harpy_black.png": "4b5796a2ec23eeba8d862cc2929fe11e",
-  "src/main/resources/assets/harmontide/textures/entity/pumpkingull_harpy_cinder.png": "643a6cd457427cb88f52eb5ced951a8b",
-  "src/main/resources/assets/harmontide/textures/entity/pumpkingull_harpy_ghost.png": "4c0ea087b30e5fc90afa49c8a3171f4c",
-  "src/main/resources/assets/harmontide/textures/entity/pumpkingull_harpy_harvest.png": "103abf477bb09b13f3cdf7cb8cdcd9fc",
+  "src/main/resources/assets/harmontide/textures/entity/pumpkingull_harpy.png": "cb9d2ddcd485fd84948ae94bd47580e4",
+  "src/main/resources/assets/harmontide/textures/entity/pumpkingull_harpy_black.png": "ab90e2df0655f843e8d4306b83a35ff0",
+  "src/main/resources/assets/harmontide/textures/entity/pumpkingull_harpy_cinder.png": "66d69c3b3fbf9d7dd72422adc3437294",
+  "src/main/resources/assets/harmontide/textures/entity/pumpkingull_harpy_ghost.png": "fc364058d30b7ad8bcb71cb7065d67d3",
+  "src/main/resources/assets/harmontide/textures/entity/pumpkingull_harpy_harvest.png": "3413da0d457d8d714e222370e8b6bff7",
   "src/main/resources/assets/harmontide/textures/entity/pumpkingull_harpy_hatchling.png": "40907b29f6401b97d703af04c7fab0b9",
-  "src/main/resources/assets/harmontide/textures/entity/pumpkingull_harpy_orange.png": "56ec672fef9ce18bb8acb83b9ceb5182",
+  "src/main/resources/assets/harmontide/textures/entity/pumpkingull_harpy_orange.png": "d37b740657220288662ef9882de1fe22",
   "src/main/resources/assets/harmontide/textures/entity/python_lamia.png": "382a490fadad9b1ab939c4c581578845",
   "src/main/resources/assets/harmontide/textures/entity/python_lamia_albino.png": "df4addfe160071912b71a3dc75f7f587",
   "src/main/resources/assets/harmontide/textures/entity/python_lamia_banana.png": "0aa3d8eff199d3de52e684e1f8023d55",
@@ -105489,12 +105489,12 @@
   "src/main/resources/assets/harmontide/textures/entity/reindeer_centaur_svalbard.png": "102098b7bf3d21f036da88a4ddad4139",
   "src/main/resources/assets/harmontide/textures/entity/reindeer_centaur_white.png": "67490da932e2982a2fc69d3025f370a7",
   "src/main/resources/assets/harmontide/textures/entity/reindeer_centaur_woodland.png": "81bf37c926d0f94b0d7175e6103c33c4",
-  "src/main/resources/assets/harmontide/textures/entity/reliquary_dove_harpy.png": "3e8d028f3383386c158d391e0b45053f",
-  "src/main/resources/assets/harmontide/textures/entity/reliquary_dove_harpy_ash.png": "bd0f9ea5c32bc3b0ffef6dae509978d9",
-  "src/main/resources/assets/harmontide/textures/entity/reliquary_dove_harpy_gold.png": "6bb718194af3e3f54b92707daad63c7f",
+  "src/main/resources/assets/harmontide/textures/entity/reliquary_dove_harpy.png": "03048a1ef6ceb3942692879015c8c713",
+  "src/main/resources/assets/harmontide/textures/entity/reliquary_dove_harpy_ash.png": "83b9f2e81aa68d01b95c453b2e2a1910",
+  "src/main/resources/assets/harmontide/textures/entity/reliquary_dove_harpy_gold.png": "a9581f6cbe9fc62f87aea3637795644f",
   "src/main/resources/assets/harmontide/textures/entity/reliquary_dove_harpy_hatchling.png": "fa579132a7b1d48b02c84a8d45f138aa",
-  "src/main/resources/assets/harmontide/textures/entity/reliquary_dove_harpy_rose.png": "43c9902558f19b5580ed2d09c342a4c9",
-  "src/main/resources/assets/harmontide/textures/entity/reliquary_dove_harpy_white.png": "54c45a8bc93bcd8a754befe1af2185a6",
+  "src/main/resources/assets/harmontide/textures/entity/reliquary_dove_harpy_rose.png": "bc3e501d2fbcc7d123fcd2d5dfc1c468",
+  "src/main/resources/assets/harmontide/textures/entity/reliquary_dove_harpy_white.png": "2b67ce7305f2791113e49a794335671f",
   "src/main/resources/assets/harmontide/textures/entity/repeadead_undead.png": "5380fbc113a87280020b2a373a0e0cdb",
   "src/main/resources/assets/harmontide/textures/entity/repeadead_undead_bog.png": "596fa7f6c02eb37032e17a276abcd633",
   "src/main/resources/assets/harmontide/textures/entity/repeadead_undead_bone.png": "a2360b0d99ae1524ca1a74e1c7a7250b",
@@ -105544,12 +105544,12 @@
   "src/main/resources/assets/harmontide/textures/entity/rlff_bug_brook.png": "ae6855098dacb5d50a2de43bf80708c6",
   "src/main/resources/assets/harmontide/textures/entity/rlff_bug_moss.png": "5e41c426b8c1cfe7d899ecc628725c29",
   "src/main/resources/assets/harmontide/textures/entity/rlff_bug_pale.png": "969eeea3986f11eaa6d74aab8e4448c0",
-  "src/main/resources/assets/harmontide/textures/entity/roc_harpy.png": "fd9726427a340fbfe9c31cfdc5ee01cd",
-  "src/main/resources/assets/harmontide/textures/entity/roc_harpy_ember.png": "7ba18761de36571a9e54ad1567892b6e",
+  "src/main/resources/assets/harmontide/textures/entity/roc_harpy.png": "84ff23f42f9334ea401b7b3931806cfa",
+  "src/main/resources/assets/harmontide/textures/entity/roc_harpy_ember.png": "6bebb72afedad434219ad4b0b6eba0ea",
   "src/main/resources/assets/harmontide/textures/entity/roc_harpy_hatchling.png": "db4e07fe7460bbde591497da16aecd66",
-  "src/main/resources/assets/harmontide/textures/entity/roc_harpy_night.png": "c79a264c93ba913dcbd9f8d06166bfbf",
-  "src/main/resources/assets/harmontide/textures/entity/roc_harpy_snow.png": "4a95312531d5a4d5165d6d426473ec0a",
-  "src/main/resources/assets/harmontide/textures/entity/roc_harpy_tawny.png": "4d6244f7282912d3b865d49f3b3059f0",
+  "src/main/resources/assets/harmontide/textures/entity/roc_harpy_night.png": "c19847ea26f2433a67629a7272077f96",
+  "src/main/resources/assets/harmontide/textures/entity/roc_harpy_snow.png": "42ef44f4f1706c355e42757eca72f1b8",
+  "src/main/resources/assets/harmontide/textures/entity/roc_harpy_tawny.png": "63a7c652c56a67a76aa767395e8f2648",
   "src/main/resources/assets/harmontide/textures/entity/rockhyrax_rodent.png": "cda0b5ded3d7ac4ef65fea8d71430596",
   "src/main/resources/assets/harmontide/textures/entity/rockhyrax_rodent_brown.png": "c48499fb005876d69d83044da0fc41a7",
   "src/main/resources/assets/harmontide/textures/entity/rockhyrax_rodent_dark.png": "0ddd40189ba752a16e0f2692299ba0b3",
@@ -105752,12 +105752,12 @@
   "src/main/resources/assets/harmontide/textures/entity/skunk_rodent_cream.png": "f4abaaf7acc7777cc73f6d3526b952fe",
   "src/main/resources/assets/harmontide/textures/entity/skunk_rodent_spotted.png": "e09206a9651b957ac796c1ea8ddb54bd",
   "src/main/resources/assets/harmontide/textures/entity/skunk_rodent_white.png": "6ce7a61606e937def0b089d0cc922252",
-  "src/main/resources/assets/harmontide/textures/entity/skycrow_harpy.png": "096d239aab200f74f63bb8bf7814be32",
-  "src/main/resources/assets/harmontide/textures/entity/skycrow_harpy_ash.png": "9f6a22ac64b453bb93ee0ffb6ceb3198",
-  "src/main/resources/assets/harmontide/textures/entity/skycrow_harpy_crimson.png": "05bc5d37a31e979b12a9cd7d46320dc0",
+  "src/main/resources/assets/harmontide/textures/entity/skycrow_harpy.png": "9330715e30c731f7ddf4954c79a95b77",
+  "src/main/resources/assets/harmontide/textures/entity/skycrow_harpy_ash.png": "7f89d152b1e14e1965d63916f4600125",
+  "src/main/resources/assets/harmontide/textures/entity/skycrow_harpy_crimson.png": "27d7e075b62300480a5a7f7e2f920cae",
   "src/main/resources/assets/harmontide/textures/entity/skycrow_harpy_hatchling.png": "a4f8e375fc767054fa8ad01d1f81dbd9",
-  "src/main/resources/assets/harmontide/textures/entity/skycrow_harpy_steel.png": "e43a130a9aa657763828f2ec89efd606",
-  "src/main/resources/assets/harmontide/textures/entity/skycrow_harpy_violet.png": "da76f79915fbba1ee85a82b04a38d0e8",
+  "src/main/resources/assets/harmontide/textures/entity/skycrow_harpy_steel.png": "7157ea0663ca5ab367ff9986978ca89d",
+  "src/main/resources/assets/harmontide/textures/entity/skycrow_harpy_violet.png": "d00afd8c7a73d76375833badea94326a",
   "src/main/resources/assets/harmontide/textures/entity/slothren_armoured.png": "6c2c04d9e760993ce7ab78278ace8de6",
   "src/main/resources/assets/harmontide/textures/entity/slothren_armoured_blossom.png": "e8a3cc48826daf5e49af902ca7165ab9",
   "src/main/resources/assets/harmontide/textures/entity/slothren_armoured_dark.png": "f8ab9d560df3723efcd8b90dd2dd93b7",
@@ -105880,12 +105880,12 @@
   "src/main/resources/assets/harmontide/textures/entity/starfish_crustacean_pink.png": "655dd4e4977024841cf04bf902550e85",
   "src/main/resources/assets/harmontide/textures/entity/starfish_crustacean_purple.png": "bcc3107bdca996588cdc2114390f8698",
   "src/main/resources/assets/harmontide/textures/entity/starfish_crustacean_sand.png": "1f6937584db97105425ebe5106653a15",
-  "src/main/resources/assets/harmontide/textures/entity/stigowl_harpy.png": "46b4f51e6e264f9938dcd72bb09f7e0d",
-  "src/main/resources/assets/harmontide/textures/entity/stigowl_harpy_ash.png": "0aafdb53860ab61789c033fb83a71a0e",
-  "src/main/resources/assets/harmontide/textures/entity/stigowl_harpy_barn.png": "513e634570f76e234867e2c2849bfa9d",
+  "src/main/resources/assets/harmontide/textures/entity/stigowl_harpy.png": "1fbd145bb8426e20bd6a5291b528417c",
+  "src/main/resources/assets/harmontide/textures/entity/stigowl_harpy_ash.png": "4fe72af138026a01b99739e21bc4fef7",
+  "src/main/resources/assets/harmontide/textures/entity/stigowl_harpy_barn.png": "3e952be801166596e6c557e7175a0b65",
   "src/main/resources/assets/harmontide/textures/entity/stigowl_harpy_hatchling.png": "60aa8711a511927752f23c5d5c2bea2b",
-  "src/main/resources/assets/harmontide/textures/entity/stigowl_harpy_snow.png": "7a6f00c2b5f8dd0cb07e344f254f9134",
-  "src/main/resources/assets/harmontide/textures/entity/stigowl_harpy_violet.png": "1b0f8bc31a3a62fff2066fa09b991119",
+  "src/main/resources/assets/harmontide/textures/entity/stigowl_harpy_snow.png": "33adf7b062eb64ce0a1901ff4db74def",
+  "src/main/resources/assets/harmontide/textures/entity/stigowl_harpy_violet.png": "dec90636f1b9aa708baaa8abb987b31b",
   "src/main/resources/assets/harmontide/textures/entity/succubus_devil.png": "5e9050dde3a8ed917f5d7b44975186f8",
   "src/main/resources/assets/harmontide/textures/entity/succubus_devil_azure.png": "1380c27a460ab76fe5b2d0723f29594f",
   "src/main/resources/assets/harmontide/textures/entity/succubus_devil_night.png": "06994df63d0b22095fc9153cc1b6ca52",
@@ -105907,12 +105907,12 @@
   "src/main/resources/assets/harmontide/textures/entity/surinam_toad_olive.png": "e50bcce4295bd75a0c6143f7612faa63",
   "src/main/resources/assets/harmontide/textures/entity/surinam_toad_pale.png": "894aedd341120c7f02e986a422d4fa4e",
   "src/main/resources/assets/harmontide/textures/entity/surinam_toad_rust.png": "029e8f9a6111fe519664d1e4834df572",
-  "src/main/resources/assets/harmontide/textures/entity/swan_harpy.png": "3b66d4b9d98cb94058a0aed21dd06108",
-  "src/main/resources/assets/harmontide/textures/entity/swan_harpy_black.png": "7f390b3bf71e36fa9f33caea103776d4",
-  "src/main/resources/assets/harmontide/textures/entity/swan_harpy_blue.png": "7cb312d3118e852bebe38b21bdcdcc51",
-  "src/main/resources/assets/harmontide/textures/entity/swan_harpy_gold.png": "088f180aaefadadeaa5e9b5b42c33ce3",
+  "src/main/resources/assets/harmontide/textures/entity/swan_harpy.png": "65e2dc507e9d58279442b1ea9981a093",
+  "src/main/resources/assets/harmontide/textures/entity/swan_harpy_black.png": "e3bdf6998bbc3d22102e04e1f7cbbb6f",
+  "src/main/resources/assets/harmontide/textures/entity/swan_harpy_blue.png": "1862b13d2a700c91b498d748ae8bed7a",
+  "src/main/resources/assets/harmontide/textures/entity/swan_harpy_gold.png": "52c6a2235e80e8cb94e7cd24354957ce",
   "src/main/resources/assets/harmontide/textures/entity/swan_harpy_hatchling.png": "90606fc444c26e7013bc765f269ac873",
-  "src/main/resources/assets/harmontide/textures/entity/swan_harpy_rose.png": "3a207ea7332155382778d178ed599627",
+  "src/main/resources/assets/harmontide/textures/entity/swan_harpy_rose.png": "d70f2bb38acd78426738449687448998",
   "src/main/resources/assets/harmontide/textures/entity/sword_koi_mermaid.png": "893465ecbf4719f8311e091eed2f4d50",
   "src/main/resources/assets/harmontide/textures/entity/sword_koi_mermaid_black.png": "a70ed7bf31b1c7104e9b069553e464a1",
   "src/main/resources/assets/harmontide/textures/entity/sword_koi_mermaid_gold.png": "da6c1e44e6c2a9f3764810365ec9e9b5",
@@ -106240,12 +106240,12 @@
   "src/main/resources/assets/harmontide/textures/entity/yak_minotaur_male_white.png": "5837196790dd2a39fe2f5963932ad748",
   "src/main/resources/assets/harmontide/textures/entity/yak_minotaur_pied.png": "5fc13cced70b496cb6b1a603a974d8a7",
   "src/main/resources/assets/harmontide/textures/entity/yak_minotaur_white.png": "4b1d098f441a199cc90ed60270074c22",
-  "src/main/resources/assets/harmontide/textures/entity/yatagarasu_harpy.png": "f785597272d3ad5bb66351f7e2dc1683",
+  "src/main/resources/assets/harmontide/textures/entity/yatagarasu_harpy.png": "dbbd62ac3f67fc028be17e33caef3a42",
   "src/main/resources/assets/harmontide/textures/entity/yatagarasu_harpy_hatchling.png": "7f41ed3b828eb5bbef9b25eb616ce07c",
-  "src/main/resources/assets/harmontide/textures/entity/yatagarasu_harpy_night.png": "99520f7109c8e8a0ea98f434da84aa61",
-  "src/main/resources/assets/harmontide/textures/entity/yatagarasu_harpy_shrine.png": "f40b172180a4890587a967c2f0865296",
-  "src/main/resources/assets/harmontide/textures/entity/yatagarasu_harpy_sun.png": "0c43826abdc3de419f27e3f5a8001f5f",
-  "src/main/resources/assets/harmontide/textures/entity/yatagarasu_harpy_white.png": "365d1f016b5eccd632a27f3769b8735d",
+  "src/main/resources/assets/harmontide/textures/entity/yatagarasu_harpy_night.png": "59ebed315efccc82eb2ff2d9a85d26b3",
+  "src/main/resources/assets/harmontide/textures/entity/yatagarasu_harpy_shrine.png": "e3fee771aaf777e6573221bbca57f39a",
+  "src/main/resources/assets/harmontide/textures/entity/yatagarasu_harpy_sun.png": "7b730a0986540a1d874622cb4b7232ae",
+  "src/main/resources/assets/harmontide/textures/entity/yatagarasu_harpy_white.png": "308c5b95f81ff760b6f80e4f69480b0b",
   "src/main/resources/assets/harmontide/textures/entity/yeti_canid.png": "2ba2ee867e940e474fd4eb649f54ef20",
   "src/main/resources/assets/harmontide/textures/entity/yeti_canid_blue.png": "922e9de7fa5d8b9d84d80a9933d5bcb6",
   "src/main/resources/assets/harmontide/textures/entity/yeti_canid_brown.png": "6c4dc9507c21311ee771c3364d13b571",
@@ -106268,18 +106268,18 @@
   "src/main/resources/assets/harmontide/textures/entity/zebra_centaur_grevy.png": "76b6d585f44c9edb569f64f46b57cb9e",
   "src/main/resources/assets/harmontide/textures/entity/zebra_centaur_mountain.png": "177689ec632e3ff8a5b207d39c441619",
   "src/main/resources/assets/harmontide/textures/entity/zebra_centaur_quagga.png": "6c66bbee90861b4c014d91b6500b698f",
-  "src/main/resources/assets/harmontide/textures/entity/zhuque_harpy.png": "80b736f53ff1377678f60ed1809e37a5",
-  "src/main/resources/assets/harmontide/textures/entity/zhuque_harpy_dusk.png": "f39e33aa311d3be0abbdd3c3075e1251",
-  "src/main/resources/assets/harmontide/textures/entity/zhuque_harpy_golden.png": "9fb394524e353b536dc72ce6db6e6984",
+  "src/main/resources/assets/harmontide/textures/entity/zhuque_harpy.png": "fdcd8cb831491a5351ad0ac6150210a4",
+  "src/main/resources/assets/harmontide/textures/entity/zhuque_harpy_dusk.png": "5032fe5abbf5c5c77dcab73dfd2c4c33",
+  "src/main/resources/assets/harmontide/textures/entity/zhuque_harpy_golden.png": "01a53c0790c6768827a18825882037de",
   "src/main/resources/assets/harmontide/textures/entity/zhuque_harpy_hatchling.png": "13505617134f405edb0ca490058ee48f",
-  "src/main/resources/assets/harmontide/textures/entity/zhuque_harpy_jade.png": "6a968db90b6f76f1857ff82ba34b9eef",
-  "src/main/resources/assets/harmontide/textures/entity/zhuque_harpy_rose.png": "6989095810d7c87dc9c3997ed8cc72b4",
-  "src/main/resources/assets/harmontide/textures/entity/ziz_harpy.png": "cc2b3ebe7395779ec1e6df579511386c",
-  "src/main/resources/assets/harmontide/textures/entity/ziz_harpy_dawn.png": "52558a1d7d53c83f2a761c6a858cf792",
-  "src/main/resources/assets/harmontide/textures/entity/ziz_harpy_gold.png": "37456b44ad39ad66a69fe9dce2474457",
+  "src/main/resources/assets/harmontide/textures/entity/zhuque_harpy_jade.png": "29a4b2e4017c03b8f154dc246c383f91",
+  "src/main/resources/assets/harmontide/textures/entity/zhuque_harpy_rose.png": "5d62820143eaceb8bed3cbdeebe75fd2",
+  "src/main/resources/assets/harmontide/textures/entity/ziz_harpy.png": "f6d788b444029b56df16f7653ce000d5",
+  "src/main/resources/assets/harmontide/textures/entity/ziz_harpy_dawn.png": "891266256eccb54e2f22dabeb0551dc2",
+  "src/main/resources/assets/harmontide/textures/entity/ziz_harpy_gold.png": "a2011d413817961ef535e3d0e1359b63",
   "src/main/resources/assets/harmontide/textures/entity/ziz_harpy_hatchling.png": "48bbd7c5a0b5f8ba8367af8592a797d9",
-  "src/main/resources/assets/harmontide/textures/entity/ziz_harpy_storm.png": "b3f216be27de9264c012504220ae88b4",
-  "src/main/resources/assets/harmontide/textures/entity/ziz_harpy_white.png": "c950b21fbf7f93509f631ff46205b4b1",
+  "src/main/resources/assets/harmontide/textures/entity/ziz_harpy_storm.png": "a26f577eeca340c150a51a629d9a902b",
+  "src/main/resources/assets/harmontide/textures/entity/ziz_harpy_white.png": "708dbd854d8213d29a93f5aa814eb757",
   "src/main/resources/assets/harmontide/textures/entity/zoglintaur_centaur.png": "68206fbe7eb70b162137f4841e88d2e3",
   "src/main/resources/assets/harmontide/textures/entity/zoglintaur_centaur_ashen.png": "ea79ffa482988f60802aee27b6b414bc",
   "src/main/resources/assets/harmontide/textures/entity/zoglintaur_centaur_bone.png": "84c16960d7d61dcf2ddeae0d56ce9bde",

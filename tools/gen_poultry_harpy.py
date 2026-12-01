@@ -14,9 +14,11 @@ import harpy_lib as H  # noqa: E402
 from bird_shades import shade as S  # noqa: E402
 import variant_tools as VT  # noqa: E402
 import gen_crow_harpy as Cr  # noqa: E402
+import crow_kits as K  # noqa: E402
 
 NAME = "poultry_harpy"
 Cr.NAME = NAME                                     # the crow's model and animations, under her name
+Cr.KIT = K.Kit(hair="bob", crest="comb", ruff="none", wings="round", tail="upright", outfit="apron", prop="none")   # her own mesh on the crow's rig (crow_kits.py)
 
 SKIN = [(200, 150, 124), (226, 184, 160), (242, 210, 190), (252, 232, 218)]
 

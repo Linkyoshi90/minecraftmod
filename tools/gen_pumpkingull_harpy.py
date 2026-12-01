@@ -15,11 +15,13 @@ import sys
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import harpy_lib as H  # noqa: E402
 import gen_seagull_harpy as S  # noqa: E402
+import seagull_kits as SK  # noqa: E402
 import variant_tools as VT  # noqa: E402
 from harpy_lib import pick, noise, rgb, ramp  # noqa: E402
 
 NAME = "pumpkingull_harpy"
 S.NAME = NAME                                    # the gull's model and animations, under her name
+SK.LOOK = "pumpkingull"                               # her own mesh on the gull's rig (seagull_kits.py)
 L = S.L
 
 ORANGE_FEA = [rgb(26, 16, 10), rgb(60, 34, 16), rgb(130, 66, 20), rgb(196, 104, 30), rgb(232, 146, 50), rgb(246, 196, 120), rgb(252, 236, 210)]
@@ -59,7 +61,7 @@ VARIANTS = {
                              AMBER_EYES, BLACK_LEGS), INK_TIPS, ramp([rgb(150, 66, 10), rgb(206, 100, 20), rgb(236, 138, 34)])),
 }
 
-_declare, _build, _paint = S.declare_parts, S.build_model, S.paint
+_declare, _build, _paint = SK.declare, SK.build_model, S.paint
 
 
 def declare_parts():
@@ -88,7 +90,7 @@ def paint(v=None):
     pt("pstem", "all", lambda f, x, y, w, h: pick(STEM_BROWN, 0.5 + 0.2 * (f == "up"), x, y))
     pt("pleaf", "all", lambda f, x, y, w, h: pick(LEAF, 0.55 + 0.2 * (x == y) - 0.1 * (x + y > 3), x, y))
     pt("tendril", "all", lambda f, x, y, w, h: pick(LEAF, 0.5, x, y))
-    return pt.T
+    return SK.paint(pt.T, pal, wings, LEAF)
 
 
 STEM_BROWN = ramp([rgb(70, 46, 20), rgb(110, 76, 36), rgb(150, 110, 56)])

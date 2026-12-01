@@ -15,10 +15,12 @@ import sys
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import harpy_lib as H  # noqa: E402
 import gen_crow_harpy as CR  # noqa: E402
+import crow_kits as K  # noqa: E402
 import variant_tools as VT  # noqa: E402
 
 NAME = "condorune_harpy"
 CR.NAME = NAME                                   # the crow's model and animations, under her name
+CR.KIT = K.Kit(hair="crop", crest="none", ruff="fluff", wings="great", pale_secondaries=True, tail="square", outfit="poncho", prop="none")   # her own mesh on the crow's rig (crow_kits.py)
 L = CR.L
 
 BLACK_HAIR = [(10, 10, 12), (24, 24, 28), (40, 40, 46), (62, 62, 70), (92, 92, 102), (130, 130, 142)]
@@ -38,7 +40,9 @@ BLUE_LEGS = [(14, 24, 60), (26, 44, 100), (44, 70, 150), (70, 104, 196), (110, 1
 LAPIS_CLOTH = [(14, 24, 70), (24, 44, 120), (40, 70, 170), (80, 110, 200), (200, 170, 100)]
 GOLD = [(140, 100, 30), (200, 160, 60), (246, 214, 120)]
 
-DEFAULT = CR.cvariant(BLUE_HAIR, BLUE_FEA, SKY_EYES, BLUE_LEGS, LAPIS_CLOTH, GOLD, ruff=CREAM_RUFF, skin=SKIN)
+# the Andean condor: black with white-edged wings, the white down collar, a hen's red eyes; a red poncho with turquoise bands
+DEFAULT = CR.cvariant(BLACK_HAIR, BLACK_FEA, RED_EYES, GREY_LEGS, [(90, 20, 24), (140, 34, 36), (184, 54, 50), (214, 90, 70), (236, 140, 110)],
+                      TURQUOISE, ruff=WHITE_RUFF, shift=3, skin=SKIN)
 VARIANTS = {
     # California condor: black with an orange-pink face, grey ruff
     "california": CR.cvariant(BLACK_HAIR, BLACK_FEA, [(110, 40, 14), (170, 70, 20), (220, 110, 40), (240, 150, 80), (250, 200, 150)], GREY_LEGS,

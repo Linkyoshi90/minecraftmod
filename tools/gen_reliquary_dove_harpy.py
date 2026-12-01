@@ -14,9 +14,11 @@ import harpy_lib as H  # noqa: E402
 from bird_shades import shade as S  # noqa: E402
 import variant_tools as VT  # noqa: E402
 import gen_crow_harpy as Cr  # noqa: E402
+import crow_kits as K  # noqa: E402
 
 NAME = "reliquary_dove_harpy"
 Cr.NAME = NAME                                     # the crow's model and animations, under her name
+Cr.KIT = K.Kit(hair="bob", crest="halo", ruff="band", wings="round", tail="fan", outfit="robe", prop="scroll")   # her own mesh on the crow's rig (crow_kits.py)
 
 SKIN = [(200, 150, 124), (226, 184, 160), (242, 210, 190), (252, 232, 218)]
 
@@ -25,7 +27,8 @@ def bird(hair, fea, ruff, cloth, eye, leg="#b86a6a", bead="#e8c050"):
     return Cr.cvariant(hair=S(hair, 6), fea=S(fea, 7), eye=S(eye), leg=S(leg), cloth=S(cloth), bead=S(bead, 3), ruff=S(ruff, 7), shift=1, gain=0.8, skin=SKIN)
 
 
-DEFAULT = bird("#6a8ac0", "#7a9ac8", "#dce8f4", "#2a4a9a", "#2a3a6a")
+# the rock dove: blue-grey, a paler grey neck (its green and purple sheen is the neck band), an orange eye
+DEFAULT = bird("#8a92a2", "#969eae", "#b4bcc8", "#2a4a9a", "#d8702a")
 
 VARIANTS = {
     # white: a temple dove

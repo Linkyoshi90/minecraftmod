@@ -13,10 +13,12 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import harpy_lib as H  # noqa: E402
 from bird_shades import shade as S  # noqa: E402
 import gen_owl_harpy as Ow  # noqa: E402
+import owl_kits as OK  # noqa: E402
 from harpy_lib import rgb, ramp  # noqa: E402
 
 NAME = "argentowlis_harpy"
 Ow.NAME = NAME                                     # the owl's model and animations, under her name
+OK.LOOK = "argentowlis"                                  # her own mesh on the owl's rig (owl_kits.py)
 
 R = lambda *c: ramp([rgb(*x) for x in c])
 LEG = R(*S("#3a3a4a"))
@@ -28,7 +30,8 @@ def owl(hair, fea, eye, moss):
     return dict(pal=Ow.variant_pal(R(*S(hair, 6)), R(*S(fea, 6)), eye, LEG), moss=R(*S(moss)))
 
 
-DEFAULT = owl("#2a3e7a", "#2e4888", ROSE, "#dce4f4")
+# Blakiston's fish owl, the biggest owl there is: brown streaked with buff, huge shaggy tufts, yellow-orange eyes
+DEFAULT = owl("#7a5a3a", "#8a6a44", AMBER, "#dcc8a4")
 
 VARIANTS = {
     # silver: nearly all white metal
@@ -44,7 +47,7 @@ VARIANTS = {
 
 def paint(v=None):
     v = v or DEFAULT
-    return Ow.paint(v["pal"], MOSS=v["moss"])
+    return OK.paint(Ow.paint(v["pal"], MOSS=v["moss"]), v)
 
 
 def write_variants():
@@ -55,7 +58,7 @@ def write_variants():
 
 
 if __name__ == "__main__":
-    Ow.declare_parts()
-    H.run(NAME, paint, Ow.build_model, Ow.animations, speak="hoot", head_center=(0, 22.5 + Ow.L), body_center=(0, 15.5 + Ow.L),
+    OK.declare()
+    H.run(NAME, paint, OK.build_model, Ow.animations, speak="hoot", head_center=(0, 22.5 + Ow.L), body_center=(0, 15.5 + Ow.L),
           face_views=[("idle", 0, 0, 0), ("hoot", 0.5, 0, 0), ("sleep", 1.0, 0, 0), ("idle", 3.5, 0, 0)])
     write_variants()

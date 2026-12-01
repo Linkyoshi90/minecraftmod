@@ -14,9 +14,11 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import harpy_lib as H  # noqa: E402
 import variant_tools as VT  # noqa: E402
 import gen_crow_harpy as Cr  # noqa: E402
+import crow_kits as K  # noqa: E402
 
 NAME = "roc_harpy"
 Cr.NAME = NAME                                     # the crow's model and animations, under her name
+Cr.KIT = K.Kit(hair="mane", crest="eagle", ruff="hackle", wings="great", tail="square", outfit="tribal", legs="feathered", prop="none")   # her own mesh on the crow's rig (crow_kits.py)
 
 SKIN = [(196, 150, 132), (222, 182, 164), (240, 208, 190), (250, 228, 212)]
 TALON = [(40, 70, 70), (70, 120, 116), (110, 170, 160), (160, 214, 200), (210, 240, 232)]
@@ -25,14 +27,16 @@ BLUE = [(30, 60, 150), (50, 100, 200), (80, 140, 230), (120, 180, 246), (190, 22
 GOLD = [(150, 110, 30), (210, 166, 60), (244, 210, 120)]
 
 
-def bird(hair, fea, ruff, cloth, eye=BLUE):
-    return Cr.cvariant(hair=hair, fea=fea, eye=eye, leg=TALON, cloth=cloth, bead=GOLD, ruff=ruff, shift=1, gain=0.8, skin=SKIN)
+def bird(hair, fea, ruff, cloth, eye=BLUE, leg=TALON):
+    return Cr.cvariant(hair=hair, fea=fea, eye=eye, leg=leg, cloth=cloth, bead=GOLD, ruff=ruff, shift=1, gain=0.8, skin=SKIN)
 
 
-DEFAULT = bird([(26, 44, 90), (44, 74, 136), (70, 110, 176), (108, 150, 206), (156, 192, 232), (214, 232, 248)],
-               [(20, 34, 76), (36, 60, 118), (58, 94, 160), (90, 132, 196), (130, 170, 220), (180, 208, 238), (232, 242, 252)],
-               [(70, 100, 140), (110, 140, 178), (150, 178, 208), (186, 208, 230), (214, 228, 242), (234, 242, 250), (250, 252, 255)],
-               [(30, 40, 70), (50, 66, 106), (74, 96, 146), (110, 134, 184), (156, 178, 218)])
+# the golden eagle, the biggest real bird of her kind: dark brown, a golden nape and hackles, amber eyes, yellow feet
+DEFAULT = bird([(60, 36, 16), (96, 60, 26), (140, 92, 40), (184, 130, 56), (214, 168, 84), (236, 206, 130)],
+               [(30, 20, 14), (50, 34, 22), (74, 50, 32), (102, 72, 46), (134, 100, 66), (176, 140, 100), (214, 190, 150)],
+               [(90, 58, 22), (130, 88, 34), (170, 120, 48), (200, 152, 66), (222, 182, 96), (238, 208, 138), (250, 232, 180)],
+               [(60, 30, 20), (96, 50, 30), (136, 76, 44), (176, 110, 66), (210, 150, 100)], eye=AMBER,
+               leg=[(150, 110, 20), (200, 150, 30), (236, 192, 50), (250, 220, 100), (255, 240, 170)])
 
 VARIANTS = {
     # tawny: the eagle's brown and gold

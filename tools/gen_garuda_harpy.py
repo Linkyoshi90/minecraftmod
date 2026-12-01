@@ -14,9 +14,11 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import harpy_lib as H  # noqa: E402
 import variant_tools as VT  # noqa: E402
 import gen_crow_harpy as Cr  # noqa: E402
+import crow_kits as K  # noqa: E402
 
 NAME = "garuda_harpy"
 Cr.NAME = NAME                                     # the crow's model and animations, under her name
+Cr.KIT = K.Kit(hair="long", crest="crown", ruff="gold", wings="great", tail="fan", outfit="royal", prop="none")   # her own mesh on the crow's rig (crow_kits.py)
 
 SUN_SKIN = [(176, 92, 30), (214, 124, 44), (238, 156, 66), (250, 190, 104)]
 TALON = [(150, 100, 20), (200, 140, 30), (236, 184, 50), (250, 216, 100), (255, 240, 170)]
@@ -29,8 +31,9 @@ def bird(hair, fea, skin=SUN_SKIN, cloth=GOLD_CLOTH, bead=GOLD):
     return Cr.cvariant(hair=hair, fea=fea, eye=AMBER, leg=TALON, cloth=cloth, bead=bead, shift=1, gain=0.8, skin=skin)
 
 
-DEFAULT = bird([(26, 60, 110), (40, 90, 150), (60, 124, 190), (96, 160, 220), (150, 200, 240), (214, 236, 252)],
-               [(20, 46, 90), (34, 72, 130), (52, 104, 170), (80, 140, 206), (120, 176, 232), (176, 214, 246), (232, 244, 254)])
+# the brahminy kite, Garuda's bird: a white head and breast, chestnut wings and back
+DEFAULT = bird([(176, 168, 152), (206, 200, 186), (226, 222, 210), (240, 238, 228), (248, 246, 240), (255, 254, 250)],
+               [(70, 26, 10), (110, 40, 16), (150, 60, 24), (182, 84, 36), (206, 116, 60), (226, 160, 110), (244, 214, 186)])
 
 VARIANTS = {
     # crimson: red wings, as the Thai royal emblem paints her

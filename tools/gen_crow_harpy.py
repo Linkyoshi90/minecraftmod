@@ -19,10 +19,12 @@ from types import SimpleNamespace
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import harpy_lib as H
 import variant_tools as VT
+import crow_kits as K
 from harpy_lib import cube, hang, mirror_cube, pick, noise, rgb, ramp, CLEAR, BROAD
 
 NAME = "crow_harpy"
 L = 1.0                                          # everything above the shins sits this much higher than the sparrow
+KIT = K.CROW                                     # the body kit (crow_kits.py); a harpy on this rig sets her own before declare_parts()
 
 # ----------------------------------------------------------------------------- palette
 PAL = H.Pal()
@@ -117,14 +119,14 @@ def declare_parts():
     H.standard_parts()
     for args in [
         ("bang_a", 2, 2, .5), ("bang_c", 2, 2.5, .5), ("bang_b", 2, 3.5, .5), ("tuft", 1.5, 3, 1.5),
-        ("shin", 1.5, 8, 1.5), ("tail_f", 1.5, 10, .5), ("tail_g", 1.5, 10, .5),
-        ("ruff", 1.5, 2.5, .5), ("ruff_side", .5, 2.5, 1.5), ("pouch", 2, 2, 1.5), ("trinket", .5, 1.5, .5),
-        ("key", .5, 2, .25), ("buckle", 1, 1, .5), ("clip", 1, 1, .5),
+        ("shin", 1.5, 8, 1.5), ("tail_f", 1.5, 10, .5), ("tail_g", 1.5, 10, .5), ("buckle", 1, 1, .5),
         # expression parts: hidden just inside the face, slid out ~0.4 to sit almost flush with it. They are
         # thin (0.125) so no slab shows from the side; the grin is a wide stylized crescent of teeth (no lips).
         ("grin", 5, 2, .125), ("brows", 6.5, 2, .125), ("eyelids", 6.5, 3.5, .125), ("mouth", 1.75, 1.5, .125),
     ]:
         H.part(*args)
+    K.declare(KIT)
+    K.prune(KIT)
 
 
 # ----------------------------------------------------------------------------- texture
@@ -292,6 +294,7 @@ def paint(v=None):
     pt("pouch", "all", pouch)
     pt("trinket", "all", lambda f, x, y, w, h: GOLD[2] if y % 3 == 0 else GOLD[1])
     pt("key", "all", lambda f, x, y, w, h: SILVER[2] if (f in BROAD and y < 3) else SILVER[1])
+    K.paint(pt, v, KIT)
     return pt.T
 
 
@@ -310,57 +313,81 @@ def build_model():
     m = H.Model(NAME)
     bone = m.bone
     bone("root", None, [0, 0, 0])
+    k = KIT
+    cx = -1.25
+    extra = K.outfit(k, C, HG, cx)
 
     # ---- torso: slender waist, slight bust under a tattered wrap, belt with pouch, necklace bead
     body = [
         C("hips", [-2.5, 12, -1.75]), C("midriff", [-1.75, 13.25, -1.25]), C("chest", [-2.5, 16, -1.625]),
-        C("collar", [-1.75, 19, -1.375]), C("sash", [-2.75, 12.6, -2.0]), C("back_cover", [-1.75, 15.5, 1.625]),
-        C("pendant", [-0.5, 17.15, -2.7]), C("cord", [-1.5, 18.55, -2.45]), C("buckle", [-0.5, 12.75, -2.4]),
+        C("collar", [-1.75, 19, -1.375]), C("back_cover", [-1.75, 15.5, 1.625]),
+        C("pendant", [-0.5, 17.15, -2.7]), C("cord", [-1.5, 18.55, -2.45]),
     ]
+    if k.outfit != "kimono":                                     # the kimono's obi takes the belt's place
+        body[4:4] = [C("sash", [-2.75, 12.6, -2.0])]
+        body.append(C("buckle", [-0.5, 12.75, -2.4]))
     bust = C("bust", [-2.25, 16.9, -2.375])
     body += [bust, mirror_cube(bust)]
-    for i, x in enumerate((-2.5, -1.5, -0.5, 0.5, 1.5)):
-        body.append(HG("trim", x, 16.1, -2.05, 6 if i % 2 else -6))
-    # feather ruff around the shoulders: front, back and the two sides, all flaring outward
-    for i, x in enumerate((-2.2, -0.75, 0.7, 2.0)):
-        body.append(HG("ruff", x, 20.3, -2.2 - 0.1 * (i % 2), (-1) ** i * 4, -28))
-        body.append(HG("ruff", x, 20.3, 1.8 + 0.1 * (i % 2), (-1) ** i * 4, 28))
-    for z in (-0.9, 0.5):
-        r = C("ruff_side", [-3.0, 17.8, z], pivot=[-2.75, 20.3, z + 0.75], rotation=[0, 0, -26])
-        body += [r, mirror_cube(r)]
-    # pouch of stolen goods on the left hip, with a gold ring and a key swinging from it
-    body += [C("pouch", [2.65, 11.2, -1.0]),
-             HG("trinket", 3.0, 11.3, -1.35, 4, 0), HG("key", 3.9, 11.4, -0.7, -6, 0)]
+    if k.outfit in ("wrap", "courier", "tribal", "royal"):
+        for i, x in enumerate((-2.5, -1.5, -0.5, 0.5, 1.5)):
+            body.append(HG("trim", x, 16.1, -2.05, 6 if i % 2 else -6))
+    if k.ruff == "crow":
+        # feather ruff around the shoulders: front, back and the two sides, all flaring outward
+        for i, x in enumerate((-2.2, -0.75, 0.7, 2.0)):
+            body.append(HG("ruff", x, 20.3, -2.2 - 0.1 * (i % 2), (-1) ** i * 4, -28))
+            body.append(HG("ruff", x, 20.3, 1.8 + 0.1 * (i % 2), (-1) ** i * 4, 28))
+        for z in (-0.9, 0.5):
+            r = C("ruff_side", [-3.0, 17.8, z], pivot=[-2.75, 20.3, z + 0.75], rotation=[0, 0, -26])
+            body += [r, mirror_cube(r)]
+    else:
+        body += K.ruff(k, C, HG)
+    if k.prop == "pouch":
+        # pouch of stolen goods on the left hip, with a gold ring and a key swinging from it
+        body += [C("pouch", [2.65, 11.2, -1.0]),
+                 HG("trinket", 3.0, 11.3, -1.35, 4, 0), HG("key", 3.9, 11.4, -0.7, -6, 0)]
+    elif k.prop == "scroll":
+        body += [C("scroll", [2.7, 10.2, -0.5], pivot=[3.2, 13.7, 0], rotation=[0, 0, 8]), C("seal", [3.0, 11.6, -0.75])]
+    body += extra["body"]
     bone("body", "root", [0, 12 + L, 0], body)
 
-    # ---- tattered cloth loincloth: strips of different lengths
+    # ---- tattered cloth loincloth: strips of different lengths (other outfits bring their own skirt)
     sk = []
-    front = [("leaf_l", -3.0, 5), ("leaf_m", -1.5, -3), ("leaf_l", -0.2, 2), ("leaf_s", 1.0, -2), ("leaf_m", 2.0, 6)]
-    for i, (p, x, rz) in enumerate(front):
-        sk.append(HG(p, x, 13.7, -2.7 - 0.15 * (i % 2), rz, -9))
-    for i, (p, x, rz) in enumerate((("leaf_m", -3.0, 3), ("leaf_s", -1.0, -2), ("leaf_l", 0.8, 3), ("leaf_m", 2.0, -3))):
-        sk.append(HG(p, x, 13.7, 2.2 + 0.15 * (i % 2), rz, 9))
-    for z in (-2.2, 0.0):
-        sk.append(C("leaf_side", [-3.4, 8.2, z], pivot=[-3.15, 13.7, z + 1.25], rotation=[0, 0, -9]))
-        sk.append(mirror_cube(sk[-1]))
-    sk.append(HG("tassel", -2.7, 13.4, -3.1, -3, -4))
+    if k.outfit == "wrap":
+        front = [("leaf_l", -3.0, 5), ("leaf_m", -1.5, -3), ("leaf_l", -0.2, 2), ("leaf_s", 1.0, -2), ("leaf_m", 2.0, 6)]
+        for i, (p, x, rz) in enumerate(front):
+            sk.append(HG(p, x, 13.7, -2.7 - 0.15 * (i % 2), rz, -9))
+        for i, (p, x, rz) in enumerate((("leaf_m", -3.0, 3), ("leaf_s", -1.0, -2), ("leaf_l", 0.8, 3), ("leaf_m", 2.0, -3))):
+            sk.append(HG(p, x, 13.7, 2.2 + 0.15 * (i % 2), rz, 9))
+        for z in (-2.2, 0.0):
+            sk.append(C("leaf_side", [-3.4, 8.2, z], pivot=[-3.15, 13.7, z + 1.25], rotation=[0, 0, -9]))
+            sk.append(mirror_cube(sk[-1]))
+        sk.append(HG("tassel", -2.7, 13.4, -3.1, -3, -4))
+    sk += extra["skirt"]
     bone("skirt", "body", [0, 13.7 + L, 0], sk)
 
     # ---- head: sleek cap, short swept bangs, sharp crown tufts, ears, stolen hair clip
-    head = [C("head", [-4, 20, -4]), C("hair_cap", [-4, 20, -4], inflate=0.75)]
+    head = [C("head", [-4, 20, -4]), C("hair_cap", [-4, 20, -4], inflate=1.0 if k.hair == "fluffy" else 0.75)]
     ear_r = C("ear", [-5.0, 21.7, -1.2])
     head += [ear_r, mirror_cube(ear_r)]
-    for i, (p, x, rz) in enumerate((("bang_b", -4.6, -7), ("bang_a", -3.0, 5), ("bang_c", -1.6, -4), ("bang_a", -0.1, 6),
-                                    ("bang_c", 1.4, -5), ("bang_b", 3.0, 8))):
-        head.append(HG(p, x, 28.4, -5.35 + 0.1 * (i % 2), rz))
-    head.append(HG("frame", -4.9, 28, -5.0, -4))
-    head.append(mirror_cube(head[-1]))
-    for x, z in ((-1.8, 1.2), (0.0, 1.9), (1.8, 1.2)):             # a small crest at the back of the crown, swept backward
-        head.append(C("tuft", [x - 0.75, 28.2, z - 0.75], pivot=[x, 28.2, z], rotation=[-24, 0, -x * 5]))
-    head.append(HG("strand_l1", 5.6, 25.4, 0.9, 10, 2))          # one long swept lock on her left
-    head.append(C("clip", [4.55, 24.6, -3.0], pivot=[5.05, 25.1, -2.75], rotation=[0, 0, -15]))
-    for dx, dy, ang in ((0, 0, -22), (1.0, 0.7, 8)):
-        head.append(HG("hfeather", 4.6 + dx, 28.0 + dy, -2.8, ang))
+    if k.hair == "crow":
+        for i, (p, x, rz) in enumerate((("bang_b", -4.6, -7), ("bang_a", -3.0, 5), ("bang_c", -1.6, -4), ("bang_a", -0.1, 6),
+                                        ("bang_c", 1.4, -5), ("bang_b", 3.0, 8))):
+            head.append(HG(p, x, 28.4, -5.35 + 0.1 * (i % 2), rz))
+        head.append(HG("frame", -4.9, 28, -5.0, -4))
+        head.append(mirror_cube(head[-1]))
+    else:
+        k_head, k_side, k_back = K.hair(k, C, HG)
+        head += k_head
+    if k.crest == "tufts":
+        for x, z in ((-1.8, 1.2), (0.0, 1.9), (1.8, 1.2)):         # a small crest at the back of the crown, swept backward
+            head.append(C("tuft", [x - 0.75, 28.2, z - 0.75], pivot=[x, 28.2, z], rotation=[-24, 0, -x * 5]))
+    if k.hair == "crow":
+        head.append(HG("strand_l1", 5.6, 25.4, 0.9, 10, 2))      # one long swept lock on her left
+    if k.prop == "pouch":
+        head.append(C("clip", [4.55, 24.6, -3.0], pivot=[5.05, 25.1, -2.75], rotation=[0, 0, -15]))
+    if k.hair == "crow":
+        for dx, dy, ang in ((0, 0, -22), (1.0, 0.7, 8)):
+            head.append(HG("hfeather", 4.6 + dx, 28.0 + dy, -2.8, ang))
     bone("head", "body", [0, 20 + L, 0], head)
 
     # expression parts: 0.3 inside the face at rest (face plane z = -4); sliding out by POP leaves them 0.1 proud of it
@@ -369,56 +396,74 @@ def build_model():
     bone("grin", "head", [0, 21 + L, -3.65], [C("grin", [-2.5, 20.0, -3.7])])
     bone("brows", "head", [0, 25.5 + L, -3.65], [C("brows", [-3.25, 24.75, -3.7])])
 
-    side = [("strand_s1", -6.1, 26.0, -3.4, -6, 0), ("strand_s2", -6.3, 25.0, -2.0, -9, 0),
-            ("strand_s1", -6.2, 26.2, 0.8, -7, 3), ("strand_s2", -6.0, 26.2, 2.4, -10, 4)]
-    bone("hair_side_r", "head", [-4.7, 27 + L, 0], [HG(*s) for s in side], mirror=True)
-    back = []
-    names = ["strand_s1", "strand_s2", "strand_s1", "strand_s2", "strand_s1"]
-    for i in range(11):
-        x = -4.8 + 0.96 * i
-        back.append(HG(names[i % 5], x, 26.8, 4.9 + 0.3 * (i % 3), x * 2.2, 6 + 2 * (i % 3)))
+    if k.hair == "crow":
+        side = [("strand_s1", -6.1, 26.0, -3.4, -6, 0), ("strand_s2", -6.3, 25.0, -2.0, -9, 0),
+                ("strand_s1", -6.2, 26.2, 0.8, -7, 3), ("strand_s2", -6.0, 26.2, 2.4, -10, 4)]
+        bone("hair_side_r", "head", [-4.7, 27 + L, 0], [HG(*s) for s in side], mirror=True)
+        back = []
+        names = ["strand_s1", "strand_s2", "strand_s1", "strand_s2", "strand_s1"]
+        for i in range(11):
+            x = -4.8 + 0.96 * i
+            back.append(HG(names[i % 5], x, 26.8, 4.9 + 0.3 * (i % 3), x * 2.2, 6 + 2 * (i % 3)))
+    else:
+        bone("hair_side_r", "head", [-4.7, 27 + L, 0], k_side, mirror=True)
+        back = k_back
     bone("hair_back", "head", [0, 27 + L, 4.5], back)
     bone("ahoge", "head", [0, 28.5 + L, -1], [
         C("ahoge", [-0.5, 28.5, -1.5]),
         C("ahoge", [-0.35, 29.8, -1.5], pivot=[0, 29.8, -1], rotation=[0, 0, -20]),
         C("ahoge_tip", [0.1, 31.0, -1.5], pivot=[0.5, 31.1, -1], rotation=[0, 0, -50]),
-    ])
+    ] if k.crest in ("tufts", "none", "sun") else [])
+    if k.crest not in ("tufts", "none"):
+        bone("hair_crest", "head", [0, 28 + L, 0], K.crest(k, C))
 
     # ---- arms
-    bone("arm_r", "body", [-3.25, 19.5 + L, 0], [C("arm_up", [-4.0, 16, -0.75])], mirror=True)
-    bone("forearm_r", "arm_r", [-3.25, 16 + L, 0], [
-        C("forearm", [-4.0, 13, -0.75]), C("bracer", [-4.5, 13.6, -1.25]),
-        HG("cuff_f", -4.15, 13.8, -1.45, 4, -6), HG("cuff_f", -3.25, 13.8, -1.45, -4, -6), HG("cuff_f", -3.65, 13.8, 1.0, 0, 6),
-    ], mirror=True)
+    bone("arm_r", "body", [-3.25, 19.5 + L, 0], [C("arm_up", [-4.0, 16, -0.75])] + extra["arm_r"], mirror=True)
+    fore = [C("forearm", [-4.0, 13, -0.75])]
+    if k.outfit in ("wrap", "courier", "tribal", "royal", "armor"):
+        fore.append(C("bracer", [-4.5, 13.6, -1.25]))
+    if k.outfit != "kimono":
+        fore += [HG("cuff_f", -4.15, 13.8, -1.45, 4, -6), HG("cuff_f", -3.25, 13.8, -1.45, -4, -6), HG("cuff_f", -3.65, 13.8, 1.0, 0, 6)]
+    bone("forearm_r", "arm_r", [-3.25, 16 + L, 0], fore + extra["forearm_r"], mirror=True)
     bone("hand_r", "forearm_r", [-3.25, 13 + L, 0], [
         C("palm", [-4.0, 11.5, -0.5]), C("fingers", [-4.0, 10.5, -0.5]), C("thumb", [-2.5, 11.5, -0.25]),
     ], mirror=True)
 
-    # ---- wings: broad and dark, with widely fanned "fingered" primaries
+    # ---- wings: broad and dark, with widely fanned "fingered" primaries (or the kit's own shape)
     w = [C("wing_base", [-7, 10, 2.3])]
     rows = [(19.5, (-7.0, -5.0), ("cov_a", "cov_a")), (16.8, (-8.5, -6.5, -4.5), ("cov_a", "cov_b", "cov_a")),
             (14.1, (-9.5, -7.5, -5.5), ("cov_b", "cov_b", "cov_b")), (11.4, (-8.5, -6.5, -4.5), ("cov_c", "cov_c", "cov_c"))]
     for r, (ytop, xs, ps) in enumerate(rows):
         for x, p in zip(xs, ps):
             w.append(C(p, [x, ytop - 3, 3.3 + 0.2 * r]))
-    for i, (x, ang) in enumerate(zip((-9.5, -8.25, -7, -5.75, -4.5), (-11, -8, -5, -2.5, 0))):
-        w.append(HG("sec_a" if i % 2 == 0 else "sec_b", x, 12.5, 2.3 + 0.25 * (i % 2), ang))
+    if k.wings == "fingered":
+        for i, (x, ang) in enumerate(zip((-9.5, -8.25, -7, -5.75, -4.5), (-11, -8, -5, -2.5, 0))):
+            w.append(HG("sec_a" if i % 2 == 0 else "sec_b", x, 12.5, 2.3 + 0.25 * (i % 2), ang))
+        pr = []
+        for i, (x, ang) in enumerate(zip((-10.5, -9, -7.5, -6, -4.5), (-26, -20, -14, -8, -3))):
+            pr.append(HG("prim_a" if i % 2 == 0 else "prim_b", x, 12.5, 2.8 + 0.25 * (i % 2), ang))
+    else:
+        sec, pr = K.wings(k, C, HG)
+        w += sec
     bone("wing_r", "body", [-2.5, 19 + L, 2.3], w, mirror=True)
-    pr = []
-    for i, (x, ang) in enumerate(zip((-10.5, -9, -7.5, -6, -4.5), (-26, -20, -14, -8, -3))):
-        pr.append(HG("prim_a" if i % 2 == 0 else "prim_b", x, 12.5, 2.8 + 0.25 * (i % 2), ang))
     bone("wing_tip_r", "wing_r", [-8, 12.5 + L, 3.0], pr, mirror=True)
 
-    # ---- tail: long wedge
+    # ---- tail: long wedge (or the kit's own)
     tail = [C("tail_fluff", [-1.75, 12.2, 2.2])]
-    for i, (x, ang) in enumerate(zip((-3.5, -2.1, -0.75, 0.6, 2.0), (-14, -7, 0, 7, 14))):
-        tail.append(HG("tail_f" if i % 2 == 0 else "tail_g", x, 12.7, 3.4 + 0.25 * (i % 2), ang, 6))
+    feathers = K.tail(k, HG)
+    if feathers is None:
+        for i, (x, ang) in enumerate(zip((-3.5, -2.1, -0.75, 0.6, 2.0), (-14, -7, 0, 7, 14))):
+            tail.append(HG("tail_f" if i % 2 == 0 else "tail_g", x, 12.7, 3.4 + 0.25 * (i % 2), ang, 6))
+    else:
+        tail += feathers
     bone("tail", "body", [0, 13.2 + L, 3], tail)
 
     # ---- legs: longer, black scaled shins, black talons
-    cx = -1.25
     bone("leg_r", "root", [cx, 12 + L, 0], [C("thigh", [cx - 1, 9.5, -1]), C("fluff", [cx - 1.25, 8.5, -1.25])], mirror=True)
-    bone("shin_r", "leg_r", [cx, 9 + L, 0], [cube("shin", [cx - .75, 2, -.75]), cube("ankle", [cx - 1, 1, -1])], mirror=True)
+    shin = [cube("shin", [cx - .75, 2, -.75]), cube("ankle", [cx - 1, 1, -1])] + extra["shin_r"]
+    if k.legs == "feathered":
+        shin.append(cube("trousers", [cx - 1.25, 4.6, -1.25]))
+    bone("shin_r", "leg_r", [cx, 9 + L, 0], shin, mirror=True)
     foot = [cube("heel", [cx - 1, 0, -1])]
     for dx in (-2.0, -0.5, 1.0):
         x = cx + dx

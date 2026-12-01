@@ -14,9 +14,11 @@ import sys
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import harpy_lib as H  # noqa: E402
 import gen_ostrich_harpy as Os  # noqa: E402
+import ostrich_kits as OK  # noqa: E402
 
 NAME = "emberu_harpy"
 Os.NAME = NAME                                     # the ostrich's model and animations, under her name
+OK.LOOK = "emberu"                               # her own mesh on the ostrich's rig (ostrich_kits.py)
 
 SKIN = [(196, 150, 130), (222, 180, 160), (238, 206, 186), (248, 226, 208)]
 BEADS = [(30, 120, 140), (50, 180, 190), (130, 230, 230)]
@@ -79,7 +81,8 @@ VARIANTS = {
 
 
 def paint(v=None):
-    return Os.paint(v or DEFAULT)
+    v = v or DEFAULT
+    return OK.paint(Os.paint(v), v)
 
 
 def write_variants():
@@ -90,8 +93,8 @@ def write_variants():
 
 
 if __name__ == "__main__":
-    Os.declare_parts()
-    H.run(NAME, paint, Os.build_model, Os.animations, speak="display",
+    OK.declare()
+    H.run(NAME, paint, OK.build_model, Os.animations, speak="display",
           head_center=(0, 22.5 + Os.HEAD), body_center=(0, 15.5 + Os.L), scale=10.2,
           main_views=[("idle", 0, 0, 0), ("idle", 0, -35, 12), ("idle", 0, 90, 0), ("idle", 0, 180, 0),
                       ("run", 0.0, -30, 10), ("display", 0.1, -20, 8), ("kick", 0.55, -50, 6), ("brood", 0.9, -30, 10)],
