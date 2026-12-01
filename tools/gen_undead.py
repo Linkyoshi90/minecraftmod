@@ -54,7 +54,7 @@ SPECIES = {
     # fortieth wave (weather spirits): the ame-onna, the rain woman: long hair always wet, a kimono the grey of a downpour, pale as a cloud
     "ame_onna_undead": dict(
         build="slim", outfit=dict(top=["kimono"], bottom="hakama", colors=dict(kimono="#7a8a9a", kimono_trim="#c8d8e8", obi="#3a5a7a", cloth2="#6a7a8a")),
-        hair="hime", bangs="wispy", ears=None, legs="bare", foot="shoe",
+        hair="wavy", bangs="parted", ears=None, legs="bare", foot="shoe",
         pal=dict(SKIN="#e4ecf0", HAIR="#1e2630", FUR="#e4ecf0", LIGHT="#f4f8fa", MARK="#8aa0b8", EYE="#5a8ab8", CLOTH="#7a8a9a", TRIM="#c8d8e8",
                  extra=dict(boot="#5a6a7a")),
         variants={"indigo": dict(HAIR="#1a1e3a", extra=dict(kimono="#3a4a7a", obi="#c8d8f0", kimono_trim="#8aa0d8", cloth2="#2a3a6a", boot="#2a3a5a")),
@@ -64,7 +64,7 @@ SPECIES = {
     # thirty-ninth wave: the candle spirit: wax-pale, a lit wick for a crown and a flame where her legs would be, keeping vigil
     "candle_spirit_undead": dict(
         build="slim", outfit=dict(top=["halter"], extras=["armlets"]), lower="none",
-        hair="flowing", bangs="wispy", ears=None, wisp=True, glow=["flame_a", "flame_b", "flame_c", "flame_tip"],
+        hair="bun", bangs="parted", ears=None, wisp=True, glow=["flame_a", "flame_b", "flame_c", "flame_tip"],
         pal=dict(SKIN="#f4ecdc", HAIR="#f0e4c8", FUR="#f4ecdc", LIGHT="#fffaf0", MARK="#a8946a", EYE="#e8a030", CLOTH="#8a3a2a", TRIM="#e8b040",
                  extra=dict(flame="#f8b83a")),
         variants={"red": dict(SKIN="#e8b8a8", HAIR="#c84a3a", CLOTH="#3a2a2a"), "blue": dict(extra=dict(flame="#5ab8f8"), EYE="#5ab8f8", TRIM="#5ab8f8", CLOTH="#2a3a6a"),
@@ -78,8 +78,8 @@ SPECIES = {
         variants={"dusk": dict(CLOTH="#4a2a5a"), "pale": dict(CLOTH="#a8b0c8", HAIR="#e8e0c8"), "night": dict(CLOTH="#0e1428", HAIR="#7a6a4a"), "rose": dict(CLOTH="#7a3a4a", HAIR="#d8a890")}),
     # thirty-seventh wave: the poltergeist: a floating, see-through tantrum in an old nightdress
     "poltergeist_undead": dict(
-        build="slim", outfit=dict(top=["sweater"], bottom="wrap_skirt", colors=dict(cloth2="#a8a8c8")),
-        lower="none", hair="shaggy", bangs="messy", ears=None, wisp=True,
+        build="petite", outfit=dict(top=["sweater"], bottom="wrap_skirt", colors=dict(cloth2="#a8a8c8")),
+        lower="none", hair="twintails", bangs="blunt", ears=None, wisp=True,
         pal=dict(SKIN="#d8dcf0", HAIR="#6a6a9a", FUR="#e0e4f4", LIGHT="#ffffff", MARK="#a8acd0", EYE="#5a5ac8", CLOTH="#c8ccec", TRIM="#7a7aa8",
                  extra=dict(flame="#d0d4f0")),
         variants={"green": dict(HAIR="#5a9a7a", CLOTH="#c0e8d0", EYE="#3a9a6a", extra=dict(flame="#c0e8d0")), "red": dict(HAIR="#9a5a6a", CLOTH="#ecc8d0", EYE="#c83a5a", extra=dict(flame="#ecc8d0")),
@@ -203,14 +203,14 @@ SPECIES = {
                   "night": dict(SKIN=skin("grey"), EYE="#7af0ff", extra=dict(boot="#a8a8b0", wrap="#a8a8b0", bandage="#a8a8b0", cloth2="#a8a8b0"))}),
     # thirtieth wave: the drowned, a zombie of the cold sea, blue-green, weed in her hair; the Famished, a starved cave thing, grey and gaunt, long claws and a wide mouth, who eases when fed (`sated` hides the claws)
     "drowned_undead": dict(
-        build="athletic", outfit=dict(top=["sports"], bottom="shorts", extras=["arm_wraps"], colors=dict(bandage="#6a8a7a")),
-        hair="shaggy", bangs="messy", ears=None, legs="bare", foot="shoe", stitches=True,
+        build="slim", outfit=dict(top=["sports"], bottom="shorts", extras=["arm_wraps"], colors=dict(bandage="#6a8a7a")),
+        hair="wavy", bangs="parted", ears=None, legs="bare", foot="shoe", stitches=True,
         pal=dict(SKIN="#7ab0b0", HAIR="#2a5a5a", FUR="#7ab0b0", LIGHT="#c8e0dc", MARK="#1e3e4a", EYE="#5af0f0", CLOTH="#4a7a6a", TRIM="#6a8a7a", extra=dict(boot="#1e3a3a")),
         variants={"frozen": dict(SKIN="#a8c8e0", HAIR="#d8ecf8", CLOTH="#5a7a9a", EYE="#c8f4ff"), "deep": dict(SKIN="#3a6a8a", HAIR="#14283e", CLOTH="#1e3a5a", EYE="#5ae0f8"),
                   "kelp": dict(SKIN="#8ab090", HAIR="#3a6a3a", CLOTH="#3a5a2a"), "pale": dict(SKIN="#c8d4d0", HAIR="#6a7a78", CLOTH="#5a6a68")}),
     "famished_undead": dict(
         build="slim", outfit=dict(top=["bandeau"], bottom="shorts", colors=dict(cloth2="#3a3430")),
-        hair="shaggy", bangs="messy", ears=None, legs="bare", foot="shoe", famished=True, grin=True,
+        hair="bob", bangs="blunt", ears=None, legs="bare", foot="shoe", famished=True, grin=True,
         pal=dict(SKIN="#a8a49c", HAIR="#2a2622", FUR="#a8a49c", LIGHT="#c8c4bc", MARK="#5a544c", EYE="#e8e0a0", CLOTH="#3a3430", TRIM="#5a544c", extra=dict(boot="#2a2622", fclaw="#2a2622")),
         variants={"sated": dict(SKIN="#e8c8ac", HAIR="#4a3a2a", EYE="#6a4a2a", CLOTH="#6a5a3a", extra=dict(boot="#2a2622", fclaw="#2a2622", sated=True)),
                   "pale": dict(SKIN="#d8d4d0", HAIR="#8a8680", extra=dict(boot="#2a2622", fclaw="#4a4640")),
@@ -219,7 +219,7 @@ SPECIES = {
     # twenty-ninth wave: the cordyceps infected, a zombie with fungus fruiting from her head and shoulder (`cured` draws neither); five feedings of rotten flesh cure her
     "cordyceps_undead": dict(
         build="athletic", outfit=dict(top=["sports"], bottom="shorts", extras=["arm_wraps"], colors=dict(bandage="#c8b8a0")),
-        hair="shaggy", bangs="messy", ears=None, legs="bare", foot="shoe", stitches=True, cordyceps=True,
+        hair="mane", bangs="jagged", ears=None, legs="bare", foot="shoe", stitches=True, cordyceps=True,
         pal=dict(SKIN="#b0b890", HAIR="#6a4a2a", FUR="#b0b890", LIGHT="#e0e0c0", MARK="#c8702a", EYE="#e88a2a", CLOTH="#6a5a3a", TRIM="#c8b8a0",
                  extra=dict(boot="#3a3028", fungus="#e88a2a", fungus_tip="#f8d890")),
         variants={"cured": dict(SKIN="#e8c8ac", HAIR="#6a4a2a", EYE="#5a7a3a", CLOTH="#3a6a8a", extra=dict(boot="#3a3028", fungus="#e88a2a", fungus_tip="#f8d890", cured=True)),
@@ -248,8 +248,8 @@ SPECIES = {
                   "ash": dict(SKIN="#6a6a70", HAIR="#3a3a40", CLOTH="#3a3a40", TRIM="#d0d0d8", EYE="#d0d0d8", extra=dict(flame="#b0b0b8")),
                   "void": dict(SKIN="#2a1e3e", HAIR="#140e22", CLOTH="#140e22", TRIM="#b07af8", EYE="#b07af8", extra=dict(flame="#8a5ae0"))}),
     "will_o_wisp_undead": dict(
-        build="slim", outfit=dict(top=["halter"], extras=["armlets"]), lower="none",
-        hair="flowing", bangs="wispy", ears=None, wisp=True, glow=["flame_a", "flame_b", "flame_c", "flame_tip", "hair_cap", "strand_l1"],
+        build="petite", outfit=dict(top=["halter"], extras=["armlets"]), lower="none",
+        hair="sidetail", bangs="swept", ears=None, wisp=True, glow=["flame_a", "flame_b", "flame_c", "flame_tip", "hair_cap", "strand_l1"],
         pal=dict(SKIN="#c8e8f8", HAIR="#6ac8f8", FUR="#4aa8f0", LIGHT="#e8f8ff", MARK="#2a6ad8", EYE="#e8f8ff", CLOTH="#2a4a8a", TRIM="#a8e8ff",
                  extra=dict(flame="#5ab8f8")),
         variants={"green": dict(SKIN="#c8f0d0", HAIR="#6af0a0", CLOTH="#1e5a3a", TRIM="#a8f8c8", extra=dict(flame="#5af090")),
@@ -272,7 +272,7 @@ SPECIES = {
                                       extra=dict(kimono="#f8fbff", kimono_trim="#6a8ac8", obi="#a8286a", cloth2="#eef4fc", boot="#d8e4f4"))}),
     "phantom_undead": dict(
         build="slim", outfit=dict(top=["sports"], bottom="shorts", extras=["arm_wraps"], colors=dict(bandage="#4a5468")),
-        hair="shaggy", bangs="messy", ears=None, legs="bare", foot="shoe", wings="bat", wing_scale=1.15, flies=True,
+        hair="flowing", bangs="wispy", ears=None, legs="bare", foot="shoe", wings="bat", wing_scale=1.15, flies=True,
         pal=dict(SKIN="#8a9ab8", HAIR="#3a4a6a", FUR="#4a5a7a", LIGHT="#b8c8e0", MARK="#2a3448", EYE="#9af05a", CLOTH="#2a3448", TRIM="#9af05a",
                  extra=dict(wing="#4a5a8a", wing_bone="#2a3448", boot="#2a3448")),
         variants={"grey": dict(SKIN="#a0a4ac", HAIR="#4a4c52", extra=dict(wing="#6a6c74", wing_bone="#3a3c42", boot="#3a3c42")),
@@ -312,7 +312,7 @@ SPECIES = {
                   "patchwork": dict(SKIN="#b8c0a0", CLOTH="#7a5a4a", HAIR="#d8d0c0")}),
     "banshee_undead": dict(
         build="slim", outfit=dict(top=["sweater", "corset", "capelet"], bottom="hakama", colors=dict(cloth2="#5a6a5e")),
-        hair="flowing", bangs="wispy", ears=None, legs="bare", foot="shoe", comb=True,
+        hair="wavy", bangs="messy", ears=None, legs="bare", foot="shoe", comb=True,
         pal=dict(SKIN="#e8ecee", HAIR="#d8dce4", FUR="#e8ecee", LIGHT="#ffffff", MARK="#8a9098", EYE="#c83a3a", CLOTH="#6a6e78", TRIM="#c8ccd4",
                  extra=dict(boot="#3a3c42", comb="#d8dce4")),
         variants={"green": dict(HAIR="#a8542a", CLOTH="#3a6a4a", extra=dict(boot="#2a3a2a", comb="#d8dce4", cloth2="#2e4a36")),
@@ -345,7 +345,7 @@ SPECIES = {
                   "marigold": dict(CLOTH="#f0a030", TRIM="#7a2a5a", HAIR="#1a1014", extra=dict(boot="#7a2a5a", cloth2="#f8c050", leather="#c86a20"))}),
     "lich_undead": dict(
         build="slim", outfit=dict(top=["corset", "mantle"], bottom="hakama", extras=["pearls", "bracers"], colors=dict(cloth2="#1a1628", leather="#3a2a5a")),
-        hair="flowing", bangs="wispy", ears=None, legs="bare", foot="shoe", lich=True,
+        hair="hime", bangs="blunt", ears=None, legs="bare", foot="shoe", lich=True,
         pal=dict(SKIN="#c8d0d8", HAIR="#e8eef4", FUR="#c8d0d8", LIGHT="#ffffff", MARK="#4a5a6a", EYE="#5af0f8", CLOTH="#2a2440", TRIM="#8af0f8",
                  extra=dict(boot="#1a1628", crown="#c8a040", gem="#5af0f8")),
         variants={"bone": dict(SKIN="#e8dcc8", HAIR="#f4ecdc", EYE="#f8d050", CLOTH="#3a3020", TRIM="#f8d050", extra=dict(boot="#2a2418", crown="#a88a50", gem="#f8d050")),

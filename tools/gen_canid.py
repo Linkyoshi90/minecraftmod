@@ -19,9 +19,9 @@ from girl_lib import H, cube, pick, noise, skin, CLEAR  # noqa: E402
 
 SPECIES = {
     # fortieth wave (weather spirits): the raiju, the thunder beast who rides the lightning down: bright fur barred like a bolt, a great brush of a tail
-    "raiju_canid": dict(
-        build="athletic", outfit=dict(top=["sports"], bottom="shorts", extras=["arm_wraps"], colors=dict(bandage="#2a2a34")),
-        hair="shaggy", bangs="jagged", ears="fox", legs="fur", foot="paw", tail=[(2.5, 2.5, 4), (3, 3, 4), (2, 2, 3)], tail_rest=[(-35, 0, 0), (15, 0, 0), (15, 0, 0)], tail_look="fur",
+    "raiju_canid": dict(                             # (2026-12-01: her own look, not the wolf's: a wild mane, chest bindings and hakama)
+        build="slim", outfit=dict(top=["sarashi"], bottom="hakama", extras=["arm_wraps"], colors=dict(bandage="#2a2a34")),
+        hair="mane", bangs="jagged", ears="fox", legs="fur", foot="paw", tail=[(2.5, 2.5, 4), (3, 3, 4), (2, 2, 3)], tail_rest=[(-35, 0, 0), (15, 0, 0), (15, 0, 0)], tail_look="fur",
         pal=dict(SKIN=skin("fair"), HAIR="#f0c83a", FUR="#f0c83a", LIGHT="#fff4b0", MARK="#1e1a24", EYE="#3ab8f8", CLOTH="#1e1a24", TRIM="#3ab8f8",
                  pattern="bars", pupil=(1.6, 2.6)),
         variants={"storm": dict(FUR="#4a7ad8", HAIR="#4a7ad8", LIGHT="#c8dcfc", MARK="#f8e860", EYE="#f8e860", TRIM="#f8e860"),
@@ -31,15 +31,15 @@ SPECIES = {
     # thirty-ninth wave: the wolverine: low, broad and dark, a pale band from shoulder to hip, and she does not back down
     "wolverine_canid": dict(
         build="strong", outfit=dict(top=["sports", "vest"], bottom="loincloth", extras=["arm_wraps"], colors=dict(leather="#3a2a1e", bandage="#c8b898")),
-        hair="shaggy", bangs="messy", ears="round", legs="fur", foot="paw", tail=[(2, 2, 2.5)], tail_rest=[(-20, 0, 0)], tail_look="fur",
+        hair="pixie", bangs="jagged", ears="round", legs="fur", foot="paw", tail=[(2, 2, 2.5)], tail_rest=[(-20, 0, 0)], tail_look="fur",
         pal=dict(SKIN=skin("tan"), HAIR="#2a1e16", FUR="#3a2a1e", LIGHT="#b8905a", MARK="#1e140c", EYE="#3a2412", CLOTH="#5a4a3a", TRIM="#b8905a",
                  pattern="solid"),
         variants={"pale": dict(FUR="#6a5038", HAIR="#4a3626", LIGHT="#d8b880"), "black": dict(FUR="#1e1a18", HAIR="#141210"), "red": dict(FUR="#5a3020", HAIR="#3a1e12"),
                   "snow": dict(FUR="#5a5048", HAIR="#d8d0c8", LIGHT="#f0ece4")}),
     # thirty-fifth wave: the spotted hyena: broad shoulders, a sloping back, a laugh that carries for miles
     "hyena_canid": dict(
-        build="strong", outfit=dict(top=["sports"], bottom="shorts", extras=["belt"], colors=dict(leather="#4a3a2a")),
-        hair="shaggy", bangs="messy", ears="round", legs="fur", foot="paw", tail=[(1.5, 1.5, 3), (1.75, 1.75, 3)], tail_rest=[(-40, 0, 0), (10, 0, 0)], tail_look="fur",
+        build="athletic", outfit=dict(top=["sports"], bottom="shorts", extras=["belt"], colors=dict(leather="#4a3a2a")),
+        hair="ponytail", bangs="jagged", ears="round", legs="fur", foot="paw", tail=[(1.5, 1.5, 3), (1.75, 1.75, 3)], tail_rest=[(-40, 0, 0), (10, 0, 0)], tail_look="fur",
         pal=dict(SKIN=skin("tan"), HAIR="#3a2e20", FUR="#b89a6a", LIGHT="#e0cca0", MARK="#3a2a1a", EYE="#c8902a", CLOTH="#6a3a2a", TRIM="#3a2a1a",
                  pattern="spots", pupil=(1.6, 2.6)),
         variants={"striped": dict(FUR="#a8a090", MARK="#2a2620", pattern="bars"),
@@ -73,8 +73,8 @@ SPECIES = {
                   "pale": dict(FUR="#a89878", HAIR="#3a342a", LIGHT="#d8ccb0", MARK="#5a4e3a", SKIN=skin("#d8d0c0"))}),
     # twenty-fourth wave: Cerberus, dark-furred, with two more little heads on her shoulders, as the Xiangliu has
     "cerberus_canid": dict(
-        build="athletic", outfit=dict(top=["bandeau"], bottom="shorts", extras=["belt"], colors=dict(leather="#7a1e1a", cloth2="#1e1a1e")),
-        hair="shaggy", bangs="jagged", ears="fox", legs="fur", foot="paw", tail=[(2, 2, 4), (2.25, 2.25, 4), (1.75, 1.75, 3)],
+        build="strong", outfit=dict(top=["bandeau", "harness"], bottom="loincloth", extras=["bell_collar", "belt"], colors=dict(leather="#7a1e1a", cloth2="#1e1a1e")),
+        hair="ponytail", bangs="blunt", ears="fox", legs="fur", foot="paw", tail=[(2, 2, 4), (2.25, 2.25, 4), (1.75, 1.75, 3)],
         tail_rest=[(-25, 0, 0), (10, 0, 0), (12, 0, 0)], tail_look="fur", grin=True, cheads=True,
         pal=dict(SKIN=skin("fair"), HAIR="#1e1a1e", FUR="#2a2628", LIGHT="#6a6266", MARK="#0e0c0e", EYE="#e83a2a", CLOTH="#1e1a1e", TRIM="#c82a1e", INNER="#7a3a3a", pattern="solid"),
         variants={"brown": dict(HAIR="#3a2614", FUR="#5a3e24", LIGHT="#a8845a", MARK="#2a1a0e", EYE="#e8a030", CLOTH="#3a2614"),
@@ -86,7 +86,7 @@ SPECIES = {
     "gigantopithecus_canid": dict(
         build="strong", outfit=dict(top=["bandeau"], bottom="loincloth", extras=["belt", "arm_wraps"],
                                     colors=dict(cloth2="#2a3a8a", leather="#6a6e7a", bandage="#3a4a9a")),
-        hair="mane", bangs="messy", ears=None, legs="fur", foot="paw", tail=None, hflower=True,
+        hair="bun", bangs="parted", ears=None, legs="fur", foot="paw", tail=None, hflower=True,
         pal=dict(SKIN=skin("fair"), HAIR="#1e2e8a", FUR="#2a3c9a", LIGHT="#8a9ad8", MARK="#101a4a", EYE="#4a6ad8", CLOTH="#2a3c9a", TRIM="#c8ccd8",
                  pattern="solid", extra=dict(flower="#e0281e", flower_in="#f8d040")),
         variants={"brown": dict(HAIR="#4a3020", FUR="#5a3a26", LIGHT="#a88060", MARK="#2a1a10", EYE="#c8902a", CLOTH="#5a3a26"),
@@ -98,7 +98,7 @@ SPECIES = {
     # twenty-first wave: the rheintalensis, a broad shaggy cave bear: wild blue hair, pelts, a necklace of teeth, a big club
     "rheintalensis_canid": dict(
         build="strong", outfit=dict(top=["sarashi"], bottom="loincloth", extras=["arm_wraps", "pearls"], colors=dict(bandage="#3a5ab0", cloth2="#2a3a7a")),
-        hair="mane", bangs="messy", ears="round", legs="fur", foot="paw", tail=[(1.5, 1.25, 1.25)], tail_rest=[(-20, 0, 0)], tail_look="fur",
+        hair="braid", bangs="blunt", ears="round", legs="fur", foot="paw", tail=[(1.5, 1.25, 1.25)], tail_rest=[(-20, 0, 0)], tail_look="fur",
         bigclub=True,
         pal=dict(SKIN=skin("tan"), HAIR="#2a4ab0", FUR="#2a4a9a", LIGHT="#8aa8e0", MARK="#14204a", EYE="#3a8ae8", CLOTH="#3a5ab0", TRIM="#f0e8d4",
                  pattern="solid", extra=dict(club="#6a7284", club_dark="#3a4050")),
@@ -136,7 +136,7 @@ SPECIES = {
     "tarnhelm_canid": dict(
         build="athletic", outfit=dict(top=["bandeau", "harness"], bottom="wrap_skirt", extras=["pauldron", "bracers", "belt"],
                                       colors=dict(cloth2="#2a3a8a", leather="#a8b4c8")),
-        hair="shaggy", bangs="messy", ears="fox", legs="fur", foot="paw", tarnhelm=True, glow=["helm_gem"],
+        hair="braid", bangs="blunt", ears="fox", legs="fur", foot="paw", tarnhelm=True, glow=["helm_gem"],
         tail=[(2, 2, 4), (2.5, 2.5, 4), (2, 2, 3)], tail_rest=[(-25, 0, 0), (10, 0, 0), (12, 0, 0)], tail_look="fur",
         pal=dict(SKIN=skin("fair"), HAIR="#c8d0e0", FUR="#4a5a9a", LIGHT="#dce4f4", MARK="#1e2a5a", EYE="#5ae8e0", CLOTH="#2a3a8a", TRIM="#c8d0dc",
                  pattern="solid", pupil=(1.6, 2.6), extra=dict(helm="#5a6aa8", gem="#5ae8c8")),
@@ -224,8 +224,8 @@ SPECIES = {
                   "town_clerk": dict(FUR="#f0c860", HAIR="#f0c860", LIGHT="#fff0c0", MARK="#c89a3a", EYE="#1e1a18", CLOTH="#3a8a4a", TRIM="#d82a2a")}),
     # fourteenth wave: the cu sith, the great green fairy hound, her tail curled up over her back
     "cu_sith_canid": dict(
-        build="athletic", outfit=dict(top=["sports"], bottom="shorts", extras=["belt", "scarf"], colors=dict(scarf="#e8dcb0", cloth2="#2a3a2a")),
-        hair="shaggy", bangs="messy", ears="fox", legs="fur", foot="paw", tail=[(1.75, 1.75, 4), (1.5, 1.5, 4), (1.25, 1.25, 3)],
+        build="slim", outfit=dict(top=["sweater"], bottom="wrap_skirt", extras=["scarf"], colors=dict(scarf="#e8dcb0", cloth2="#2a3a2a")),
+        hair="wavy", bangs="parted", ears="fox", legs="fur", foot="paw", tail=[(1.75, 1.75, 4), (1.5, 1.5, 4), (1.25, 1.25, 3)],
         tail_rest=[(-70, 0, 0), (45, 0, 0), (40, 0, 0)], tail_look="fur",
         pal=dict(SKIN=skin("fair"), HAIR="#1e4a2a", FUR="#2a5a34", LIGHT="#7aa880", MARK="#0e2a16", EYE="#e8e870", CLOTH="#e8dcb0", TRIM="#1e4a2a",
                  pattern="solid"),
@@ -235,8 +235,8 @@ SPECIES = {
                   "teal": dict(HAIR="#1e5a5a", FUR="#2a6a6a", LIGHT="#80b8b8", MARK="#0e2e2e")}),
     # fourteenth wave: the yeti, a huge shaggy snow woman with a blue-grey face
     "yeti_canid": dict(
-        build="strong", outfit=dict(top=["sarashi"], bottom="loincloth", extras=["arm_wraps"], colors=dict(bandage="#c8d8e8", cloth2="#7a8a9a")),
-        hair="mane", bangs="messy", ears="round", legs="fur", foot="paw", tail=[(1.5, 1.25, 1.25)], tail_rest=[(-20, 0, 0)], tail_look="fur",
+        build="plush", outfit=dict(top=["sarashi"], bottom="loincloth", extras=["arm_wraps"], colors=dict(bandage="#c8d8e8", cloth2="#7a8a9a")),
+        hair="flowing", bangs="wispy", ears="round", legs="fur", foot="paw", tail=[(1.5, 1.25, 1.25)], tail_rest=[(-20, 0, 0)], tail_look="fur",
         pal=dict(SKIN=skin("#a8b8cc"), HAIR="#f4f6fa", FUR="#eef2f8", LIGHT="#ffffff", MARK="#a8b4c4", EYE="#3a6ad8", CLOTH="#5a7aa8", TRIM="#c8d8e8",
                  pattern="solid"),
         variants={"grey": dict(HAIR="#a8acb4", FUR="#b8bcc4", LIGHT="#e0e2e8", MARK="#6a6e76"),

@@ -76,7 +76,7 @@ SPECIES = {
     # twentieth wave: the turtworld, a great blue tortoise who carries a little world on her shell: turf, two snowy peaks and a waterfall
     "turtworld_lizardfolk": dict(
         build="strong", outfit=dict(top=["halter"], bottom="sarong", extras=["belt"], colors=dict(cloth2="#2a4a8a", leather="#5a4a2a")),
-        hair="bun", bangs="blunt", ears=None, legs="scales", foot="claw", tail=[(1.75, 1.75, 2), (1.25, 1.25, 1.5)], tail_rest=[(-50, 0, 0), (10, 0, 0)],
+        hair="braid", bangs="parted", ears=None, legs="scales", foot="claw", tail=[(1.75, 1.75, 2), (1.25, 1.25, 1.5)], tail_rest=[(-50, 0, 0), (10, 0, 0)],
         tail_look="scale", shell="dome", island=True,
         pal=dict(SKIN="#7a9ad8", HAIR="#1e3270", FUR="#3a5ab0", LIGHT="#a8c0e8", MARK="#1e3270", EYE="#c83a3a", CLOTH="#2a4a8a", TRIM="#e8e0c8",
                  extra=dict(shell="#2a4a9a", shell_band="#6a8ad8", turf="#5aa04a", rock="#8a8a94", snow="#f4f8ff", water="#6ac8f0")),
@@ -217,7 +217,7 @@ SPECIES = {
                   "detective_croc": dict(SKIN=skin("#7ab04a"), FUR="#5a9a3a", HAIR="#2a5a1e", LIGHT="#e8e0a0", MARK="#2a5a1e", EYE="#e8c040", CLOTH="#1e1e24", TRIM="#e8c040")}),
     "turtle_lizardfolk": dict(
         build="petite", outfit=dict(top=["sports"], bottom="shorts", extras=["pearls"], colors=dict(cloth2="#3a7a8a")),
-        hair="bob", bangs="blunt", ears=None, legs="scales", foot="claw", tail=[(1.5, 1.5, 2), (1, 1, 1.5)], tail_rest=[(-50, 0, 0), (10, 0, 0)],
+        hair="wavy", bangs="parted", ears=None, legs="scales", foot="claw", tail=[(1.5, 1.5, 2), (1, 1, 1.5)], tail_rest=[(-50, 0, 0), (10, 0, 0)],
         tail_look="scale", shell=True,
         pal=dict(SKIN=skin("peach"), HAIR="#3a6a3a", FUR="#7aa85a", LIGHT="#e0e8b0", MARK="#4a6a3a", EYE="#3a2a1a", CLOTH="#e8d8a8", TRIM="#3a7a8a",
                  extra=dict(shell="#7a5a2a", shell_band="#c8a050")),
@@ -329,14 +329,14 @@ SPECIES = {
     # thirtieth wave: the cave gekko: pale, huge dark eyes, sticky toes; she walks up walls
     "cave_gekko_lizardfolk": dict(
         build="slim", outfit=dict(top=["sports"], bottom="shorts", colors=dict(cloth2="#3a3a4a")),
-        hair="bob", bangs="messy", ears=None, legs="scales", foot="claw", tail=[(2, 2, 3), (2.25, 2.25, 3), (1.75, 1.75, 3), (1, 1, 2.5)],
+        hair="ponytail", bangs="swept", ears=None, legs="scales", foot="claw", tail=[(2, 2, 3), (2.25, 2.25, 3), (1.75, 1.75, 3), (1, 1, 2.5)],
         tail_rest=[(-30, 0, 0), (10, 0, 0), (8, 0, 0), (6, 0, 0)], tail_look="scale",
         pal=dict(SKIN=skin("#e8e0d8"), HAIR="#b8b0a8", FUR="#d0c8c0", LIGHT="#f0ece8", MARK="#6a625a", EYE="#1e1a18", CLOTH="#4a4a5a", TRIM="#b8b0a8"),
         variants={"ochre": dict(HAIR="#c89a4a", FUR="#d8ac5a", MARK="#7a5a24"), "slate": dict(HAIR="#5a6270", FUR="#6a7280", MARK="#2a3038"),
                   "moss": dict(HAIR="#6a8a5a", FUR="#7a9a6a", MARK="#3a5a2a"), "rust": dict(HAIR="#a85a2a", FUR="#b86a3a", MARK="#5a2a14")}),
     "gecko_lizardfolk": dict(
         build="petite", outfit=dict(top=["sports"], bottom="shorts", extras=["armlets"], colors=dict(cloth2="#3a4a5a")),
-        hair="bob", bangs="messy", ears=None, legs="scales", foot="claw", tail=[(2, 2, 3), (2.25, 2.25, 3), (1.75, 1.75, 3), (1, 1, 2.5)],
+        hair="twintails", bangs="blunt", ears=None, legs="scales", foot="claw", tail=[(2, 2, 3), (2.25, 2.25, 3), (1.75, 1.75, 3), (1, 1, 2.5)],
         tail_rest=[(-30, 0, 0), (10, 0, 0), (8, 0, 0), (6, 0, 0)], tail_look="scale",
         pal=dict(SKIN=skin("peach"), HAIR="#e8c050", FUR="#f0d060", LIGHT="#f8f0d8", MARK="#5a3a2a", EYE="#c8a040", CLOTH="#3a8a7a", TRIM="#f0d060",
                  pattern="spots", pupil=(0.9, 3.4)),

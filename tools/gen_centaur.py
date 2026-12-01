@@ -27,7 +27,7 @@ SPECIES = {
     # thirty-seventh wave: the moose: tall and dark with great flat antlers, happiest up to her chest in a lake
     "moose_centaur": dict(
         build="strong", outfit=dict(top=["bandeau", "vest"], extras=["belt"], colors=dict(leather="#5a3a22")),
-        hair="shaggy", bangs="messy", tail=(1.5, 3, 1.5), antlers=True, blades=True,
+        hair="braid", bangs="parted", tail=(1.5, 3, 1.5), antlers=True, blades=True,
         pal=dict(SKIN=skin("tan"), HAIR="#2a1e16", FUR="#4a3424", LIGHT="#a8886a", MARK="#2a1c12", EYE="#2a1a10", CLOTH="#7a5a3a", TRIM="#c8a878",
                  pattern="solid"),
         variants={"dark": dict(FUR="#2a2018", HAIR="#141010"), "pale": dict(FUR="#8a7458", HAIR="#5a4a34"), "grey": dict(FUR="#6a6660", HAIR="#3a3632"), "red": dict(FUR="#6a3a22", HAIR="#3a1e12")}),
@@ -118,7 +118,7 @@ SPECIES = {
     # twenty-ninth wave: the zoglintaur, a rotting hoglin taur: raw pink-grey hide, bone showing, great tusks
     "zoglintaur_centaur": dict(
         build="strong", outfit=dict(top=["bandeau"], bottom="shorts", colors=dict(cloth2="#3a2a2a")),
-        hair="mane", bangs="messy", tail=(1.5, 5, 1.5), ears="round", tusks=True, grin=True,
+        hair="shaggy", bangs="jagged", tail=(1.5, 5, 1.5), ears="round", tusks=True, grin=True,
         pal=dict(SKIN=skin("#c8a8a0"), HAIR="#5a3a3e", FUR="#b87a78", LIGHT="#e0b0a8", MARK="#6a3a42", EYE="#e8302a", CLOTH="#3a2a2a", TRIM="#e0d8c0",
                  pattern="solid", extra=dict(tusk="#e8e0c8", tusk_band="#5a3a3e", wool="#5a3a3e")),
         variants={"ashen": dict(HAIR="#3a3a40", FUR="#8a8488", LIGHT="#c0b8b8", MARK="#4a464c", extra=dict(tusk="#e8e0c8", tusk_band="#3a3a40", wool="#3a3a40")),
@@ -128,7 +128,7 @@ SPECIES = {
     # twenty-eighth wave: the Ark Seraphim, a blue lion taur with feathered wings, a gold brow, a jewelled blanket and a small gold ark on her back
     "ark_seraphim_centaur": dict(
         build="athletic", outfit=dict(top=["bandeau"], extras=["usekh", "armlets", "belt"], colors=dict(usekh2="#e8c050")),
-        hair="flowing", bangs="parted", tail=(1, 9, 1), wings=True, ears="round", brow=True, blanket=True, ark=True,
+        hair="hime", bangs="blunt", tail=(1, 9, 1), wings=True, ears="round", brow=True, blanket=True, ark=True,
         pal=dict(SKIN=skin("#d8e4f4"), HAIR="#2a4a9a", FUR="#3a5ab0", LIGHT="#c8d8f0", MARK="#1e3478", EYE="#e8c050", CLOTH="#e8c050", TRIM="#2a4a9a",
                  pattern="solid", extra=dict(wing="#dce8f8", wing_tip="#3a5ab0", brow="#e8c050", blanket="#1e3478", blanket2="#e8c050", blanket3="#c8d8f0", ark="#e8c050", ark_dark="#a87a1e")),
         variants={"white": dict(HAIR="#e8ecf4", FUR="#f0f2f8", LIGHT="#ffffff", MARK="#a8b0c8", extra=dict(wing="#ffffff", wing_tip="#c8d0e0", brow="#e8c050", blanket="#2a4a9a", blanket2="#e8c050", blanket3="#ffffff", ark="#e8c050", ark_dark="#a87a1e")),
@@ -162,7 +162,7 @@ SPECIES = {
     # seventeenth wave: the stagel, a fawn taur, cream and blue-dappled, with budding antlers
     "stagel_centaur": dict(
         build="petite", outfit=dict(top=["halter", "capelet"], extras=["pearls"], colors=dict(cloth2="#a8c0f0")),
-        hair="wavy", tail=(2, 3, 1.5), antlers=True, ears="round",
+        bangs="parted", hair="bun", tail=(2, 3, 1.5), antlers=True, ears="round",
         pal=dict(SKIN=skin("fair"), HAIR="#e8d8c8", FUR="#e0cdb8", LIGHT="#ffffff", MARK="#4a7ad8", EYE="#2a5ab0", CLOTH="#4a7ad8", TRIM="#f8f4ec",
                  pattern="spots", extra=dict(antler="#e8d0a8", antler2="#c8a878")),
         variants={"brown": dict(FUR="#a8784a", HAIR="#7a5432", MARK="#f8f0e4", CLOTH="#3a6a3a", EYE="#2a1a10", extra=dict(antler="#e8d8b8", antler2="#a8885a")),

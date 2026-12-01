@@ -41,7 +41,7 @@ SPECIES = {
     # thirty-fifth wave: the troll: huge, mossy, stone in the sun and awake only when it sets
     "troll_devil": dict(
         build="strong", outfit=dict(top=["sarashi", "mantle"], bottom="loincloth", extras=["arm_wraps"], colors=dict(pelt="#5a6a3a")),
-        hair="shaggy", bangs="messy", ears="elf", legs="bare", foot="shoe", club=True,
+        hair="braid", bangs="messy", ears="elf", legs="bare", foot="shoe", club=True,
         pal=dict(SKIN="#8a8a7a", HAIR="#4a5a2a", FUR="#8a8a7a", LIGHT="#b8b8a8", MARK="#4a4a3e", EYE="#e8a030", CLOTH="#5a4a30", TRIM="#4a5a2a",
                  extra=dict(boot="#4a3a22")),
         variants={"moss": dict(SKIN="#6a8a5a", FUR="#6a8a5a", LIGHT="#a0b890", MARK="#3a5a2a"), "snow": dict(SKIN="#c8d4dc", FUR="#c8d4dc", LIGHT="#e8f0f4", MARK="#7a8a98", HAIR="#e8f0f4"),
@@ -179,7 +179,7 @@ SPECIES = {
                   "black": dict(SKIN="#4a4248", FUR="#4a4248", HAIR="#c82a3a", extra=dict(horn="#c82a3a", wing="#2a2428", wing_bone="#0e0c0e", tail_col="#4a4248"))}),
     "succubus_devil": dict(
         build="curvy", outfit=dict(top=["corset", "halter"], bottom="wrap_skirt", extras=["pearls"], colors=dict(cloth2="#1a0e14")),
-        hair="wavy", bangs="swept", ears="elf", legs="stockings", foot="shoe", tail=SPADE, tail_look="spade", tail_rest=SPADE_REST,
+        hair="drills", bangs="parted", ears="elf", legs="stockings", foot="shoe", tail=SPADE, tail_look="spade", tail_rest=SPADE_REST,
         horns="ram", wings="bat", flies=True,
         pal=dict(SKIN=skin("pale"), HAIR="#8a1a3a", FUR="#8a1a3a", LIGHT="#f8d0d8", MARK="#3a0a18", EYE="#e83a7a", CLOTH="#1a0e14", TRIM="#e83a7a",
                  pupil=(1.6, 2.4), extra=dict(horn="#1a0e14", wing="#8a1a3a", wing_bone="#2a0a14", tail_col="#1a0e14", stocking="#1a0e14", boot="#1a0e14")),
@@ -276,7 +276,7 @@ SPECIES = {
     # ninth wave: the oni, big and horned, a tiger-skin loincloth and an iron club (kanabo) in her right hand
     "oni_devil": dict(
         build="strong", outfit=dict(top=["sarashi"], bottom="loincloth", extras=["arm_wraps", "belt"], colors=dict(cloth2="#e8a830")),
-        hair="shaggy", bangs="messy", ears="elf", legs="bare", foot="shoe", horns="devil", club=True,
+        hair="mane", bangs="jagged", ears="elf", legs="bare", foot="shoe", horns="devil", club=True,
         pal=dict(SKIN="#d8584a", HAIR="#1e1a1e", FUR="#d8584a", LIGHT="#f0a090", MARK="#8a2a22", EYE="#f8d040", CLOTH="#f4f0e6", TRIM="#2a2420",
                  extra=dict(horn="#f4ecd8", boot="#3a2a20", tiger=True)),
         variants={"blue": dict(SKIN="#5a7ad0", FUR="#5a7ad0", LIGHT="#a0b8f0", MARK="#2a3a8a", HAIR="#f4f0e6"),

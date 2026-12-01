@@ -47,7 +47,7 @@ SPECIES = {
     # thirty-third wave: the nautilus: the ammonite's cousin who survived: a striped shell, many short arms, keeps to the deep
     "nautilus_mollusk": dict(
         build="slim", outfit=dict(top=["shells"], extras=["pearls"]),
-        hair="flowing", bangs="swept", ears="fin", body="ammonite",
+        hair="bun", bangs="swept", ears="fin", body="ammonite",
         pal=dict(SKIN=skin("fair"), HAIR="#a8583a", FUR="#f0e4d4", LIGHT="#fffaf0", MARK="#a8583a", EYE="#3a2a1e", CLOTH="#f0e0d0", TRIM="#e8d0a0",
                  INNER="#f0d8d0", extra=dict(shell="#f4ecdc", shell_band="#a8483a")),
         variants={"brown": dict(HAIR="#7a4a2a", extra=dict(shell="#e8d8c0", shell_band="#6a3a1e")),

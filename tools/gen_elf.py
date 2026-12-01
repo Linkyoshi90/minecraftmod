@@ -109,7 +109,7 @@ SPECIES = {
     "high_elf": dict(
         build="slim", outfit=dict(top=["kimono"], bottom="hakama", extras=["pearls"],
                                   colors=dict(kimono="#f4f2ea", kimono_trim="#d8b040", obi="#d8b040", cloth2="#f0ece0")),
-        hair="hime", bangs="blunt", ears="elf", legs="boots", foot="shoe", circlet=True,
+        hair="wavy", bangs="parted", ears="elf", legs="boots", foot="shoe", circlet=True,
         pal=dict(SKIN=skin("pale"), HAIR="#f0d070", FUR="#f0d070", LIGHT="#fff8d8", MARK="#c8a040", EYE="#3a8a5a", CLOTH="#f4f2ea", TRIM="#d8b040",
                  extra=dict(boot="#e8e0d0")),
         variants={"silver": dict(HAIR="#e0e4ec", EYE="#4a6aa8"),

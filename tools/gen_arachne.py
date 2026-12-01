@@ -59,7 +59,7 @@ SPECIES = {
     # eighteenth wave: the ushi-oni, the ox-headed spider demon of Japanese coasts, black and red, with an ox's horns
     "ushi_oni_arachne": dict(
         build="strong", outfit=dict(top=["sarashi"], extras=["arm_wraps", "belt"]),
-        abdomen=(9.5, 8, 10), hair="shaggy", bangs="messy", hairy=0.15, thick=True, ox_horns=True,
+        abdomen=(9.5, 8, 10), hair="mane", bangs="jagged", hairy=0.15, thick=True, ox_horns=True,
         pal=dict(SKIN=skin("tan"), HAIR="#1e1a1e", FUR="#1e1a1e", LIGHT="#4a3a3e", MARK="#b82a2a", EYE="#e83a2a", CLOTH="#e8e0d0", TRIM="#b82a2a",
                  pattern="bands", facemark="eyes", extra=dict(horn="#e8dcc0", horn_tip="#2a2420")),
         variants={"crimson": dict(FUR="#7a1a1e", HAIR="#3a0e10", LIGHT="#b84a3a", MARK="#1e1a1e", EYE="#f8d03a"),

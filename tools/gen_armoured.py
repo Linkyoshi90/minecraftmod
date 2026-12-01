@@ -19,7 +19,7 @@ SPECIES = {
     # thirty-seventh wave: the pangolin: brown overlapping scales, a long tail, and a very long tongue for ants
     "pangolin_armoured": dict(
         build="slim", outfit=dict(top=["bandeau"], bottom="shorts", extras=["belt"], colors=dict(cloth2="#5a4a3a")),
-        hair="bob", bangs="blunt", ears=None, legs="scales", foot="claw",
+        hair="hime", bangs="blunt", ears=None, legs="scales", foot="claw",
         tail=[(2.25, 2.25, 3), (2, 2, 3), (1.5, 1.5, 3), (1, 1, 3)], tail_rest=[(-20, 0, 0), (10, 0, 0), (10, 0, 0), (8, 0, 0)], tail_look="scale",
         pal=dict(SKIN=skin("peach"), HAIR="#6a4a2e", FUR="#8a6240", LIGHT="#d8c0a0", MARK="#4a3220", EYE="#1e140e", CLOTH="#c8a878", TRIM="#6a4a2e",
                  pattern="bands", extra=dict(band="#8a6240", band_edge="#4a3220")),
@@ -62,7 +62,7 @@ SPECIES = {
     # fifteenth wave: the riverdillo, a river armadillo banded in blue and gold, a fish's fin on the end of her tail
     "riverdillo_armoured": dict(
         build="petite", outfit=dict(top=["halter"], bottom="shorts", extras=["armlets", "belt"], colors=dict(cloth2="#2a4a8a")),
-        hair="bob", bangs="swept", ears="horse", legs="scales", foot="claw", fin=True,
+        hair="ponytail", bangs="swept", ears="horse", legs="scales", foot="claw", fin=True,
         tail=[(1.5, 1.5, 3), (1.25, 1.25, 3), (1, 1, 3)], tail_rest=[(-30, 0, 0), (12, 0, 0), (10, 0, 0)], tail_look="scale",
         pal=dict(SKIN=skin("fair"), HAIR="#2a4ab8", FUR="#4a7ad8", LIGHT="#e8eef8", MARK="#1e2e7a", EYE="#e8a030", CLOTH="#e8c050", TRIM="#2a4a8a",
                  pattern="bands", extra=dict(band="#3a5ac8", band_edge="#e0b040", fin="#5a9ae8")),

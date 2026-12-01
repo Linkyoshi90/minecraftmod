@@ -22,7 +22,7 @@ SPECIES = {
     # thirty-ninth wave: the mole: velvet-black, broad digging hands, small eyes and a miner's patience
     "mole_rodent": dict(
         build="strong", outfit=dict(top=["sports"], bottom="shorts", extras=["belt", "pouch"], colors=dict(leather="#6a4a2a")),
-        hair="bob", bangs="blunt", ears=None, legs="fur", foot="paw", tail=[(1, 1, 1.5)], tail_rest=[(-20, 0, 0)], tail_look="fur",
+        hair="pixie", bangs="messy", ears=None, legs="fur", foot="paw", tail=[(1, 1, 1.5)], tail_rest=[(-20, 0, 0)], tail_look="fur",
         pal=dict(SKIN=skin("fair"), HAIR="#1e1e24", FUR="#2a2a30", LIGHT="#5a5a62", MARK="#141418", EYE="#141418", CLOTH="#a87a4a", TRIM="#e8b860",
                  pattern="solid"),
         variants={"star": dict(CLOTH="#c84a6a", TRIM="#f088a8"), "grey": dict(FUR="#5a5a62", HAIR="#3a3a42"), "golden": dict(FUR="#a8884a", HAIR="#7a5a2a", LIGHT="#d8c080"),
@@ -257,7 +257,7 @@ SPECIES = {
     # fourteenth wave: the silkcoon, a raccoon of silky white fur swirled in blue, a ringed bushy tail
     "silkcoon_rodent": dict(
         build="petite", outfit=dict(top=["halter", "capelet"], bottom="shorts", extras=["pearls"], colors=dict(cloth2="#2a4a9a")),
-        hair="bob", bangs="parted", ears="round", legs="fur", foot="paw",
+        hair="wavy", bangs="wispy", ears="round", legs="fur", foot="paw",
         tail=[(2, 2, 4), (2.25, 2.25, 4), (2, 2, 3)], tail_rest=[(-30, 0, 0), (15, 0, 0), (12, 0, 0)], tail_look="fur",
         pal=dict(SKIN=skin("fair"), HAIR="#e8eef8", FUR="#f0f4fa", LIGHT="#ffffff", MARK="#3a5ab8", EYE="#2a3a8a", CLOTH="#3a5ab8", TRIM="#f0f4fa",
                  pattern="bars"),
@@ -284,7 +284,7 @@ SPECIES = {
                               extra=dict(cone="#ffb070", cone_scale="#c8502a"))}),
     "ratatoskr_rodent": dict(
         build="petite", outfit=dict(top=["bandeau", "vest"], bottom="shorts", extras=["satchel", "scarf"], colors=dict(scarf="#3a7a4a", leather="#5a3a22")),
-        hair="ponytail", bangs="messy", ears="tuft", legs="fur", foot="paw",
+        hair="twintails", bangs="jagged", ears="tuft", legs="fur", foot="paw",
         tail=[(2.5, 2.5, 4), (3, 3, 4), (2.75, 2.75, 4), (2, 2, 3)], tail_rest=[(-70, 0, 0), (55, 0, 0), (45, 0, 0), (40, 0, 0)], tail_look="fur",
         pal=dict(SKIN=skin("fair"), HAIR="#b8501e", FUR="#c8602a", LIGHT="#f0e0c8", MARK="#7a3414", EYE="#2a1a10", CLOTH="#4a6a3a", TRIM="#c8a050",
                  pattern="solid"),

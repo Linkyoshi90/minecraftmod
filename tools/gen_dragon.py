@@ -91,7 +91,7 @@ SPECIES = {
                   "violet": dict(HAIR="#6a3ab8", FUR="#8a5ad8", LIGHT="#e4d8f8", MARK="#3a1a7a", extra=dict(wing="#e0d0f8", wing_tip="#8a5ad8", leaf="#a87ae8", leaf_tip="#ece0fc", band="#e8903a", band_mark="#7a3a14"))}),
     "macawtl_dragon": dict(
         build="slim", outfit=dict(top=["bandeau", "harness"], extras=["bracers"], colors=dict(leather="#c8ccd8", cloth2="#1e3a9a")),
-        hair="flowing", bangs="swept", ears=None, lower="none", wings="feather", wing_scale=1.1, flies=True, macaw=True, rearing=True,
+        hair="ponytail", bangs="jagged", ears=None, lower="none", wings="feather", wing_scale=1.1, flies=True, macaw=True, rearing=True,
         pal=dict(SKIN=skin("fair"), HAIR="#1e3a9a", FUR="#2a4ab8", LIGHT="#c8d8f4", MARK="#0e1e5a", EYE="#f0c030", CLOTH="#1e3a9a", TRIM="#c8ccd8",
                  pupil=(0.9, 3.4), extra=dict(wing="#2a4ab8", wing_tip="#0e1e5a", plume="#3a6ae0", plume_tip="#c8ccd8", beak="#4a4a56", claw="#c8ccd8")),
         variants={"scarlet": dict(HAIR="#b81e1e", FUR="#d02a2a", LIGHT="#f8e0a0", MARK="#3a5ab8", CLOTH="#b81e1e", EYE="#f0e8d0",

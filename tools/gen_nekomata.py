@@ -84,7 +84,7 @@ SPECIES = {
     # scorpion's sting
     "manticore_nekomata": dict(
         build="curvy", outfit=dict(top=["bandeau", "mantle"], bottom="strips", extras=["armlets", "belt"]),
-        ears="cat", hair="mane", bangs="swept", tail=((1.5, 1.5, 4), (1.5, 1.5, 4), (1.75, 1.75, 3)), tail_pattern="solid", stinger=True,
+        ears="cat", hair="shaggy", bangs="jagged", tail=((1.5, 1.5, 4), (1.5, 1.5, 4), (1.75, 1.75, 3)), tail_pattern="solid", stinger=True,
         pal=dict(SKIN=skin("fair"), HAIR="#7a9ae0", FUR="#7a94d8", LIGHT="#e0e8fa", MARK="#3a4a8a", EYE="#2a4a9a", CLOTH="#3a4a8a", TRIM="#e8c050",
                  INNER="#e8a8c0", pattern="solid", facemark="whisker", extra=dict(sting="#2a2a3a")),
         variants={"sand": dict(HAIR="#c8783a", FUR="#d8a868", LIGHT="#f8ecd4", MARK="#7a4a1e", EYE="#c8902a", CLOTH="#7a2a1e", extra=dict(sting="#3a1e14")),

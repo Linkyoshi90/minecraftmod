@@ -103,7 +103,7 @@ SPECIES = {
     # twentieth wave (folklore): the Mothman of Point Pleasant, a soft blue moth girl with feathery antennae, a furry ruff, spotted
     # wings and red eyes that shine in the dark
     "mothman_bug": dict(
-        build="standard", outfit=dict(top=["sweater"], bottom="wrap_skirt", colors=dict(cloth2="#3a5ab8")), hair="wavy", bangs="wispy", ears="plume",
+        build="athletic", outfit=dict(top=["sweater"], bottom="wrap_skirt", colors=dict(cloth2="#3a5ab8")), hair="shaggy", bangs="messy", ears="plume",
         legs="fur", foot="paw", wings="moth", flies=True, collar=True,
         pal=dict(SKIN="#a8bcec", HAIR="#5a7ad0", FUR="#6a88d8", LIGHT="#c8d8f8", MARK="#2a3a8a", EYE="#e82a2a", CLOTH="#4a6ac8", TRIM="#2a3a8a",
                  extra=dict(antenna="#2a3a8a", wing="#5a7ad0", wing_vein="#2a3a8a", wing_alpha=240, wing_pattern="eyespot", eyespot="#2a3a8a")),
@@ -174,7 +174,7 @@ SPECIES = {
                   # homage (2026-10-30): Mothra: gold and orange wings, a white ruff
                   "kaiju_moth": dict(HAIR="#f4f0e0", FUR="#f8e8a0", MARK="#c8501e", CLOTH="#e8902a", TRIM="#f8f4e8", extra=dict(antenna="#7a4a2a", wing="#e8902a", wing_vein="#5a2014", wing_alpha=245, wing_pattern="bands"))}),
     "firefly_bug": dict(
-        build="petite", outfit=dict(top=["halter"], bottom="wrap_skirt", colors=dict(cloth2="#3a2a24")), hair="bob", bangs="blunt", ears="antenna",
+        build="petite", outfit=dict(top=["halter"], bottom="wrap_skirt", colors=dict(cloth2="#3a2a24")), hair="twintails", bangs="swept", ears="antenna",
         legs="bare", foot="shoe", wings="insect", flies=True, lantern=True, glow=["lantern"],
         pal=dict(SKIN=skin("fair"), HAIR="#2a2420", FUR="#3a2a24", LIGHT="#f8e8a0", MARK="#e85a2a", EYE="#3a2a20", CLOTH="#e85a2a", TRIM="#f8d040",
                  extra=dict(wing="#4a3a30", wing_vein="#2a1e18", wing_alpha=230, antenna="#2a2420", boot="#2a2420", lantern="#f8e070")),
@@ -545,8 +545,8 @@ SPECIES["pixi_bug"] = dict(
               "lemon": dict(HAIR="#f8e890", CLOTH="#fcf0b0", extra=dict(wing="#fcf8d8", wing_vein="#e8c850", wing_alpha=120, boot="#e8c850")),
               "dusk": dict(HAIR="#c0a8f0", CLOTH="#d0c0f4", extra=dict(wing="#e4dcf8", wing_vein="#a890e0", wing_alpha=120, boot="#a890e0"))})
 SPECIES["rlff_bug"] = dict(
-    build="curvy", outfit=dict(top=["kimono"], bottom="hakama", extras=["pearls"], colors=dict(kimono="#e8d090", kimono_trim="#f8e8b0", obi="#c8a040", cloth2="#e8d090")),
-    hair="flowing", bangs="parted", ears="elf", legs="bare", foot="shoe", wings="butterfly", wing_scale=1.2, flies=True,
+    build="petite", outfit=dict(top=["kimono"], bottom="hakama", extras=["pearls"], colors=dict(kimono="#e8d090", kimono_trim="#f8e8b0", obi="#c8a040", cloth2="#e8d090")),
+    hair="odango", bangs="blunt", ears="elf", legs="bare", foot="shoe", wings="butterfly", wing_scale=1.2, flies=True,
     pal=dict(SKIN=skin("fair"), HAIR="#e8c878", FUR="#e8c878", LIGHT="#fff4d0", MARK="#b08a3a", EYE="#6a8a3a", CLOTH="#e8d090", TRIM="#f8e8b0",
              extra=dict(wing="#f4e4b0", wing_vein="#c8a040", wing_alpha=130, wing_pattern="border", boot="#c8a040")),
     variants={"moss": dict(HAIR="#8ac878", extra=dict(wing="#d0ecc0", wing_vein="#5a9a4a", wing_alpha=130, wing_pattern="border", kimono="#c8e4b0", boot="#5a9a4a")),

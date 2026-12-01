@@ -53,7 +53,7 @@ SPECIES = {
     # thirty-fifth wave: the selkie: a seal who sheds her skin at the shore; a grey pelt worn round her shoulders like a cloak
     "selkie_mermaid": dict(
         build="slim", outfit=dict(top=["bandeau", "capelet"], extras=["pearls"]),
-        ears=None, hair="flowing", bangs="wispy", fluke=(7, .75, 3.5), seal=True,
+        ears=None, hair="wavy", bangs="parted", fluke=(7, .75, 3.5), seal=True,
         pal=dict(SKIN=skin("pale"), HAIR="#2a2a30", FUR="#7a7a84", LIGHT="#c8c8d0", MARK="#3a3a44", EYE="#2a4a6a", CLOTH="#7a7a84", TRIM="#e8e4dc",
                  pattern="smallspots"),
         variants={"silver": dict(FUR="#b8b8c0", HAIR="#d8d8e0"), "dark": dict(FUR="#3a3a44", HAIR="#141418"),
@@ -171,8 +171,8 @@ SPECIES = {
                   "pink": dict(HAIR="#f0a0c0", FUR="#e8a8c8", LIGHT="#fcecf4", MARK="#a83a6a", EYE="#5a2a4a", CLOTH="#7ad8c8", INNER="#f8d0e0")}),
     # nineteenth wave: the moopie, a sea cow: cream and brown spots, cow's ears and little horns, a mane of sea-green curls
     "moopie_mermaid": dict(
-        build="curvy", outfit=dict(top=["bandeau"], extras=["pearls", "bell_collar"], colors=dict(cloth2="#3ab89a")),
-        ears="cow", hair="wavy", bangs="swept", fluke=(7, .75, 3.5), size=1.1, cowhorns=True,
+        build="curvy", outfit=dict(top=["halter"], extras=["pearls", "bell_collar"], colors=dict(cloth2="#3ab89a")),
+        ears="cow", hair="twintails", bangs="blunt", fluke=(7, .75, 3.5), size=1.1, cowhorns=True,
         pal=dict(SKIN=skin("fair"), HAIR="#3ab89a", FUR="#e8dcc4", LIGHT="#f8f0e0", MARK="#8a5a3a", EYE="#7a4ab8", CLOTH="#3ab89a", TRIM="#f0d070",
                  INNER="#f0a8b0", pattern="patches", extra=dict(horn="#e8dcc0")),
         variants={"brown": dict(HAIR="#7a4a2a", FUR="#a8784a", MARK="#5a3a1e", CLOTH="#c87a3a"),
@@ -257,7 +257,7 @@ SPECIES = {
                   "trident_hood": dict(HAIR="#f4f6fa", FUR="#5a8ad8", MARK="#2a4a9a", LIGHT="#f0f4fa", CLOTH="#5a8ad8", TRIM="#f4f6fa", EYE="#3a8ae8")}),
     "seal_mermaid": dict(
         build="curvy", outfit=dict(top=["bandeau"], extras=["pearls"]),
-        ears=None, hair="bob", fluke=(7, .75, 3.5), seal=True,
+        ears=None, bangs="messy", hair="pixie", fluke=(7, .75, 3.5), seal=True,
         pal=dict(SKIN=skin("fair"), HAIR="#6a6a6e", FUR="#8a8a8e", LIGHT="#c8c8c8", MARK="#3a3a3e", EYE="#1e1a18", CLOTH="#e8e4dc", TRIM="#7a9ab0",
                  pattern="smallspots"),
         variants={"grey": dict(FUR="#5a5a5e", MARK="#2a2a2e", pattern="blotches", HAIR="#4a4a4e"),
@@ -297,8 +297,8 @@ SPECIES = {
                   "jade": dict(FUR="#4a5a3a", HAIR="#2e3a22", LIGHT="#a8b888", MARK="#1e2614", CLOTH="#c8a040")}),
     # twenty-seventh wave: Cetus, the sea monster of the Greek myths, drawn as a huge, soft, pale whale of a girl with a great flat fluke
     "cetus_mermaid": dict(
-        build="curvy", outfit=dict(top=["bandeau"], colors=dict(cloth2="#a8c8e8")),
-        ears=None, hair="wavy", bangs="swept", fluke=(12, .75, 4.5), size=1.3,
+        build="strong", outfit=dict(top=["bandeau", "harness"], extras=["armlets"], colors=dict(cloth2="#a8c8e8")),
+        ears=None, hair="flowing", bangs="parted", fluke=(12, .75, 4.5), size=1.3,
         pal=dict(SKIN=skin("#d8e8f8"), HAIR="#b8d4f0", FUR="#a8c8ec", LIGHT="#f0f6fc", MARK="#6a94c8", EYE="#2a4a8a", CLOTH="#a8c8e8", TRIM="#f0f6fc",
                  pattern="solid", extra=dict(belly_white=True)),
         variants={"bw": dict(SKIN=skin("fair"), HAIR="#1e1e24", FUR="#1e1e24", LIGHT="#f4f4f6", MARK="#0e0e12", EYE="#3a3a4a", CLOTH="#1e1e24", TRIM="#f4f4f6", extra=dict(belly_white=True)),
@@ -306,8 +306,8 @@ SPECIES = {
                   "white": dict(SKIN=skin("pale"), HAIR="#f4f6f8", FUR="#f0f2f4", LIGHT="#ffffff", MARK="#b8c0cc", EYE="#c83a5a", CLOTH="#b8c0cc", extra=dict(belly_white=True)),
                   "deep": dict(SKIN=skin("#8aa8d0"), HAIR="#2a4a8a", FUR="#2a4a8a", LIGHT="#a8c0e0", MARK="#14285a", EYE="#e8d040", CLOTH="#14285a", extra=dict(belly_white=True))}),
     "dugong_mermaid": dict(
-        build="curvy", outfit=dict(top=["bandeau"], extras=["pearls"]),
-        ears=None, hair="wavy", bangs="swept", fluke=(9, .75, 3.5), size=1.15,
+        build="plush", outfit=dict(top=["shells"], extras=["pearls"]),
+        ears=None, hair="bun", bangs="wispy", fluke=(9, .75, 3.5), size=1.15,
         pal=dict(SKIN=skin("fair"), HAIR="#5a4a42", FUR="#9a9a9c", LIGHT="#d8d4d0", MARK="#7a7a7e", EYE="#3a3a4a", CLOTH="#3a9a6a", TRIM="#e8e0c8",
                  pattern="solid"),
         variants={"brown": dict(FUR="#8a7a6a", HAIR="#7a6a5a", MARK="#6a5a4a"),
@@ -327,7 +327,7 @@ SPECIES = {
     # thirteenth wave: the rust otter, a dark otter hung with copper charms
     "rust_otter_mermaid": dict(
         build="athletic", outfit=dict(top=["sports"], extras=["armlets", "belt"], colors=dict(cloth2="#5a3a22", leather="#7a4a24")),
-        ears="round", hair="shaggy", bangs="messy", fluke=(3.5, .75, 4), charms=True, size=0.95,
+        ears="round", hair="ponytail", bangs="swept", fluke=(3.5, .75, 4), charms=True, size=0.95,
         pal=dict(SKIN=skin("tan"), HAIR="#2e2620", FUR="#3a2e26", LIGHT="#9a8470", MARK="#1e1814", EYE="#d8803a", CLOTH="#b8642a", TRIM="#d8803a",
                  pattern="solid", extra=dict(belly_white=True, copper="#d8803a")),
         variants={"brown": dict(HAIR="#5a3a22", FUR="#6a4a2e", LIGHT="#c8a880", MARK="#3a2414"),
@@ -347,8 +347,8 @@ SPECIES = {
                   "pale": dict(HAIR="#c8b090", FUR="#d8c0a0", LIGHT="#f8ece0", MARK="#9a8064", CLOTH="#5a7ac8", extra=dict(belly_white=True, bill="#8a7a7a"))}),
     # twelfth wave: the moonseal, a night-blue seal with crescent moons on her tail (they glow) and little antlers
     "moonseal_mermaid": dict(
-        build="curvy", outfit=dict(top=["bandeau"], extras=["pearls"], colors=dict(cloth2="#e8f0f8")),
-        ears=None, hair="wavy", bangs="swept", fluke=(7, .75, 3.5), seal=True, moon=True, glow=["crescent"], glow_boost=1.5,
+        build="slim", outfit=dict(top=["bandeau", "capelet"], extras=["pearls"], colors=dict(cloth2="#e8f0f8")),
+        ears=None, hair="hime", bangs="blunt", fluke=(7, .75, 3.5), seal=True, moon=True, glow=["crescent"], glow_boost=1.5,
         pal=dict(SKIN=skin("pale"), HAIR="#e8eef8", FUR="#2a3a8a", LIGHT="#e8eef8", MARK="#14204a", EYE="#5ab8f0", CLOTH="#e8eef8", TRIM="#5ab8f0",
                  pattern="solid", extra=dict(belly_white=True, moon="#f4f8ff", antler="#e8e0d0")),
         variants={"purple": dict(HAIR="#f0e8f8", FUR="#5a3a8a", MARK="#2a1a4a", EYE="#c88af0", TRIM="#c88af0", extra=dict(belly_white=True, moon="#f8f0ff", antler="#e8e0d0")),
@@ -369,7 +369,7 @@ SPECIES = {
     # tenth wave: the axolume, a glowing axolotl of the lush caves: her gills, crest and fluke glow (glow masks)
     "axolume_mermaid": dict(
         build="petite", outfit=dict(top=["halter"], extras=["pearls"], colors=dict(cloth2="#1e2a6a")),
-        ears="gill", hair="odango", fluke=(4.5, .5, 3), dorsal=(.5, 2.5, 9), axolotl=True, glow=["ear_a", "dorsal", "fluke"],
+        ears="gill", bangs="blunt", hair="twintails", fluke=(4.5, .5, 3), dorsal=(.5, 2.5, 9), axolotl=True, glow=["ear_a", "dorsal", "fluke"],
         pal=dict(SKIN="#a8c8f0", HAIR="#3a5ad8", FUR="#3a5ad8", LIGHT="#a8d8ff", MARK="#7af0ff", EYE="#1a1a3e", CLOTH="#1e2a6a", TRIM="#7af0ff",
                  pattern="spots", INNER="#7af0ff"),
         variants={"rose": dict(SKIN="#f0c0d8", HAIR="#d84a9a", FUR="#d84a9a", LIGHT="#f8c8e8", MARK="#ffb0f0", INNER="#ffb0f0", TRIM="#ffb0f0"),
