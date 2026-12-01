@@ -23,8 +23,8 @@ from girl_lib import H, cube, pick, noise, skin, CLEAR  # noqa: E402
 
 SPECIES = {
     # thirty-ninth wave: the rafflesia: one vast red bloom spotted white, and a smell that keeps everything well back
-    "rafflesia_flora": dict(
-        build="curvy", outfit=dict(top=["bandeau"], extras=["pearls"]), hair="wavy", bangs="parted", ears=None, lower="none", plant="flower",
+    "rafflesia_flora": dict(                         # (2026-12-01: her own look, not the alraune's: plush, shaggy, a halter, armlets)
+        build="plush", outfit=dict(top=["halter"], extras=["armlets", "belt"]), hair="shaggy", bangs="messy", ears=None, lower="none", plant="flower",
         pal=dict(SKIN="#e8c8b0", HAIR="#a82a2a", FUR="#a82a2a", LIGHT="#f8d8c8", MARK="#5a1414", EYE="#5a1414", CLOTH="#a82a2a", TRIM="#5a7a3a",
                  extra=dict(petal="#b8302a", petal_in="#f0e0d0", leaf="#4a6a3a")),
         variants={"dark": dict(HAIR="#6a1414", CLOTH="#6a1414", extra=dict(petal="#7a1a1a", petal_in="#e0c8b8", leaf="#3a5a2a")),
@@ -49,7 +49,7 @@ SPECIES = {
                   "violet": dict(HAIR="#b88ae8", CLOTH="#e8d8f8", extra=dict(petal="#b88ae8", petal_in="#f8e070", leaf="#3a7a6a"))}),
     # thirty-second wave: the rose: a deep red bloom round her hips, green-tinged skin, thorny grace
     "rose_flora": dict(
-        build="curvy", outfit=dict(top=["corset"], extras=["pearls"], colors=dict(cloth2="#3a6a2a")), hair="wavy", bangs="swept", ears=None, lower="none", plant="flower",
+        build="curvy", outfit=dict(top=["corset"], extras=["pearls"], colors=dict(cloth2="#3a6a2a")), hair="drills", bangs="swept", ears=None, lower="none", plant="flower",
         pal=dict(SKIN="#e8d8c8", HAIR="#b81e2e", FUR="#b81e2e", LIGHT="#f8c0c0", MARK="#6a0e1a", EYE="#3a7a3a", CLOTH="#b81e2e", TRIM="#3a6a2a",
                  extra=dict(petal="#c8202e", petal_in="#7a0e1a", leaf="#2e6a2a")),
         variants={"white": dict(HAIR="#f8f0e8", CLOTH="#f0e8e0", extra=dict(petal="#f8f4ec", petal_in="#e8d8a8", leaf="#3a7a2a")),

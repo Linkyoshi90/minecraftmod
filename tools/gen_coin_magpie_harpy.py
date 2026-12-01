@@ -554,6 +554,34 @@ def animations(an):
         sym("hand", hold(-20, 0, 0))))
 
 
+# ----------------------------------------------------------------------------- her own mesh (2026-12-01)
+# She used to be the crow's cubes exactly. Now the crow's rig with the magpie's kit (crow_kits.py): twin tails, a
+# necklace of stolen coins, rounded wings, the magpie's very long graduated tail, a thief's capelet and shorts.
+import gen_crow_harpy as Cr  # noqa: E402
+import crow_kits as K  # noqa: E402
+
+KIT = K.Kit(hair="twin", crest="none", ruff="coins", wings="round", tail="graduated", outfit="thief", prop="pouch")
+_own_paint = paint
+
+
+def declare_parts():  # noqa: F811
+    Cr.NAME, Cr.KIT = NAME, KIT
+    Cr.declare_parts()
+
+
+def build_model():  # noqa: F811
+    Cr.NAME, Cr.KIT = NAME, KIT
+    return Cr.build_model()
+
+
+def paint(v=None):  # noqa: F811
+    v = v or DEFAULT
+    pt = H.Painter.__new__(H.Painter)
+    pt.T = _own_paint(v)
+    K.paint(pt, v, KIT)
+    return pt.T
+
+
 if __name__ == "__main__":
     declare_parts()
     H.run(NAME, paint, build_model, animations, speak="caw", head_center=(0, 22.5 + L), body_center=(0, 15.5 + L),

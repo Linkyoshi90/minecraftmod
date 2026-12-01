@@ -20,13 +20,13 @@ from harpy_lib import CLEAR, BROAD, pick, noise, ramp, rgb
 
 @dataclass
 class Kit:
-    hair: str = "crow"          # crow | bob | hime | mane | fluffy | crop | pony | long | messy
+    hair: str = "crow"          # crow | bob | hime | mane | fluffy | crop | pony | long | messy | twin
     crest: str = "tufts"        # tufts | jay | eagle | spikes | comb | crown | kokoshnik | sun | halo | none
-    ruff: str = "crow"          # crow | fluff | scarf | band | gold | gorget | eri | hackle | none
+    ruff: str = "crow"          # crow | fluff | scarf | band | gold | gorget | eri | hackle | coins | none
     wings: str = "fingered"     # fingered | round | pointed | great
     pale_secondaries: bool = False   # the secondaries in the ruff's colour (the condor's white wing patch)
-    tail: str = "wedge"         # wedge | fan | fork | upright | plumes | square | long
-    outfit: str = "wrap"        # wrap | robe | apron | armor | kimono | royal | courier | tribal | poncho
+    tail: str = "wedge"         # wedge | fan | fork | upright | plumes | square | long | graduated
+    outfit: str = "wrap"        # wrap | robe | apron | armor | kimono | royal | courier | tribal | poncho | thief
     legs: str = "bare"          # bare | feathered
     prop: str = "pouch"         # pouch | scroll | none
 
@@ -41,6 +41,7 @@ EXTRA = {
     ("hair", "crop"): [("strand_b", 1.5, 4.5, 1)],
     ("hair", "pony"): [("strand_p", 2, 11, 1.5), ("tie", 1.75, 1.5, 1.5)],
     ("hair", "messy"): [("strand_b", 1.5, 4.5, 1)],
+    ("hair", "twin"): [("strand_p", 2, 11, 1.5), ("tie", 1.75, 1.5, 1.5)],
     ("crest", "jay"): [("crest_f", 1.25, 5.5, .5)],
     ("crest", "eagle"): [("crest_f", 1.25, 5.5, .5)],
     ("crest", "spikes"): [("spike", 1, 6, .5)],
@@ -58,6 +59,7 @@ EXTRA = {
     ("ruff", "gorget"): [("gorget", 4.5, 1.75, 3.75)],
     ("ruff", "eri"): [("eri", 1, 4, .25)],
     ("ruff", "hackle"): [("hackle", 1.5, 4.5, .5)],
+    ("ruff", "coins"): [("coin", 1, 1, .25), ("chain", 4.5, .25, .25)],
     ("wings", "round"): [("sec_r", 1.5, 7, .5), ("prim_r", 1.5, 7.5, .5)],
     ("wings", "pointed"): [("prim_p", 1.5, 13, .5)],
     ("wings", "great"): [("sec_g", 1.75, 10, .5), ("prim_g", 2, 13, .5)],
@@ -67,6 +69,7 @@ EXTRA = {
     ("tail", "plumes"): [("plume", 1, 12, .25), ("tail_s", 1.5, 6, .5)],
     ("tail", "square"): [("tail_sq", 1.75, 7, .5)],
     ("tail", "long"): [("tail_long", 1.5, 13, .5)],
+    ("tail", "graduated"): [("tail_mag", 1.5, 17, .5), ("tail_long", 1.5, 13, .5), ("tail_s", 1.5, 6, .5)],
     ("outfit", "robe"): [("robe", 2, 9, .5), ("robe_side", .5, 9, 2.5)],
     ("outfit", "apron"): [("dress", 2, 6.5, .5), ("dress_side", .5, 6.5, 2.5), ("apron", 4.5, 6, .25), ("bib", 3, 2.5, .25),
                           ("bow", 2.5, 1.25, .5)],
@@ -77,6 +80,7 @@ EXTRA = {
     ("outfit", "courier"): [("shorts", 5.5, 2, 4), ("strap", .75, 7.5, .25), ("satchel", 3, 2.5, 1.5), ("letter", 2, 1.5, .25)],
     ("outfit", "tribal"): [("fskirt", 1.5, 6, .5), ("armlet", 2, .75, 2)],
     ("outfit", "poncho"): [("poncho", 6.5, 4.5, .25), ("dress", 2, 6.5, .5), ("dress_side", .5, 6.5, 2.5)],
+    ("outfit", "thief"): [("shorts", 5.5, 2, 4), ("capelet", 6.75, 4.5, .25), ("pouchlet", 1.25, 1.5, 1)],
     ("legs", "feathered"): [("trousers", 2.5, 5, 2.5)],
     ("prop", "pouch"): [("pouch", 2, 2, 1.5), ("trinket", .5, 1.5, .5), ("key", .5, 2, .25), ("clip", 1, 1, .5)],
     ("prop", "scroll"): [("scroll", 1, 3.5, 1), ("seal", .75, .75, .25)],
@@ -90,7 +94,7 @@ def declare(kit):
 
 
 STRANDS = {"crow": {"strand_s1", "strand_s2", "strand_l1"}, "hime": {"strand_m1", "strand_l1", "strand_l2"},
-           "mane": {"strand_l1", "strand_l2", "strand_m1", "strand_m2"}, "pony": {"strand_s1", "strand_s2"},
+           "mane": {"strand_l1", "strand_l2", "strand_m1", "strand_m2"}, "pony": {"strand_s1", "strand_s2"}, "twin": {"strand_s1", "strand_s2"},
            "long": {"strand_m1", "strand_m2", "strand_l1", "strand_l2"}, "messy": {"strand_s1", "strand_s2"}}
 
 
@@ -179,6 +183,9 @@ def hair(kit, C, HG):
                 ("strand_l1", -6.2, 26.2, 0.6, -7, 3), ("strand_l2", -6.0, 26.2, 2.4, -10, 4)]
         back = [("strand_l1" if i % 2 else "strand_l2", -4.8 + 0.96 * i, 26.8, 4.9 + 0.3 * (i % 3), (-4.8 + 0.96 * i) * 2.0, 6 + 2 * (i % 3))
                 for i in range(11)]
+    elif s == "twin":                           # a magpie's mischief: twin tails high on the head
+        side = [("strand_s1", -6.1, 26.4, -3.2, -6, 0), ("strand_s2", -6.0, 26.4, -1.0, -8, 2)]
+        back = [("strand_s1" if i % 2 else "strand_s2", -4.4 + 1.1 * i, 26.6, 4.9, (-4.4 + 1.1 * i) * 2, 6) for i in range(9)]
     elif s == "messy":
         side = [("strand_s1", -6.2, 26.4, -3.0, -12, 0), ("strand_b", -6.3, 26.4, -0.6, -16, 4), ("strand_s2", -6.1, 26.4, 1.8, -14, 6)]
         back = [("strand_s1" if i % 2 else "strand_s2", -4.6 + 1.15 * i, 27.0, 4.8 + 0.25 * (i % 2), (-4.6 + 1.15 * i) * 3.5, 14 + 3 * (i % 2))
@@ -186,7 +193,10 @@ def hair(kit, C, HG):
     out_back = [HG(*b) for b in back]
     if s == "pony":
         out_back.append(C("tie", [-0.875, 27.4, 4.6]))
-    return head, [HG(*sd) for sd in side], out_back
+    side_out = [HG(*sd) for sd in side]
+    if s == "twin":                             # each tail hangs from high behind the ear, flaring out (mirrored with hair_side_r)
+        side_out += [HG("strand_p", -6.4, 28.8, 2.6, -24, 16), C("tie", [-6.6, 27.6, 2.4])]
+    return head, side_out, out_back
 
 
 def crest(kit, C):
@@ -245,6 +255,11 @@ def ruff(kit, C, HG):
     elif s == "eri":
         e = C("eri", [-1.35, 15.6, -2.95], pivot=[-0.85, 19.6, -2.8], rotation=[0, 0, -24])
         out += [e, H.mirror_cube(e)]
+    elif s == "coins":                          # a necklace of stolen coins
+        out.append(C("chain", [-2.25, 19.2, -1.75]))
+        for i in range(7):
+            x = -2.15 + 0.72 * i
+            out.append(HG("coin", x - 0.5, 19.2 - 0.18 * (3 - abs(i - 3)), -1.95, (i - 3) * 6, -10))
     elif s == "hackle":
         for i, x in enumerate((-2.4, -0.9, 0.6, 2.0)):
             out.append(HG("hackle", x, 20.4, -2.25 - 0.1 * (i % 2), (-1) ** i * 5, -34))
@@ -290,6 +305,10 @@ def tail(kit, HG):
         return [HG("tail_sq", -4.2 + 1.3 * i, 12.8, 3.4 + 0.2 * (i % 2), -10 + 4 * i, 8) for i in range(6)]
     if s == "long":
         return [HG("tail_long", x, 12.7, 3.4 + 0.25 * (i % 2), ang, 7) for i, (x, ang) in enumerate(zip((-3.3, -2.0, -0.75, 0.5, 1.8), (-8, -4, 0, 4, 8)))]
+    if s == "graduated":                        # the magpie's: two very long middle feathers, each pair out shorter
+        return ([HG("tail_mag", x, 12.7, 3.5 + 0.2 * i, a, 8) for i, (x, a) in enumerate(((-1.3, -2), (-0.2, 2)))]
+                + [HG("tail_long", x, 12.7, 3.4, a, 8) for x, a in ((-2.5, -7), (1.0, 7))]
+                + [HG("tail_s", x, 12.7, 3.3, a, 8) for x, a in ((-3.6, -12), (2.1, 12))])
     return None
 
 
@@ -354,6 +373,9 @@ def outfit(kit, C, HG, cx):
         add["skirt"] = panels("dress", "dress_side", C, HG, flare=8)
         add["body"] = [C("poncho", [-3.25, 15.2, -2.95], pivot=[0, 19.7, -2.6], rotation=[-9, 0, 0]),
                        C("poncho", [-3.25, 15.2, 2.0], pivot=[0, 19.7, 2.2], rotation=[9, 0, 0])]
+    elif s == "thief":                          # shorts, a short capelet, a belt hung with little pouches
+        add["skirt"] = [C("shorts", [-2.75, 11.7, -2.0])] + [C("pouchlet", [x, 11.3, -2.6]) for x in (-2.7, 1.45)]
+        add["body"] = [C("capelet", [-3.375, 15.4, 1.9], pivot=[0, 19.9, 2.0], rotation=[10, 0, 0])]
     return add
 
 
@@ -540,6 +562,22 @@ def paint(pt, v, kit):
     pt("dhoti", "all", dhoti)
     pt("armlet", "all", gold(rgb(190, 30, 50) if kit.outfit == "royal" else None))
     pt("shorts", "all", lambda f, x, y, w, h: LEATHER[3] if y == 0 else pick(CLOTH, 0.3 + (noise(x, y, 99) - 0.5) * 0.12 + (0.1 if x % 6 == 0 else 0), x, y))
+    # ---- the magpie's kit
+    pt("tail_mag", "all", feather(pal, 0, 1, 2))
+    COIN = ramp([rgb(150, 110, 30), rgb(214, 170, 60), rgb(248, 220, 120)])
+    pt("coin", "all", lambda f, x, y, w, h: COIN[2] if (f in BROAD and (x + y) % 3 == 0) else COIN[1] if f in BROAD else COIN[0])
+    pt("chain", "all", lambda f, x, y, w, h: COIN[1] if x % 2 else COIN[0])
+
+    def capelet(f, x, y, w, h):
+        if f not in BROAD:
+            return CLOTH[0]
+        if y >= h - 3 and abs(x + 0.5 - w / 2) > (h - y) * 3:
+            return CLEAR                                   # cut to a point at the back
+        if y < 2:
+            return LEATHER[2]
+        return pick(CLOTH, 0.35 + (noise(x, y, 101) - 0.5) * 0.12 - (0.08 if f == "north" else 0), x, y)
+    pt("capelet", "all", capelet)
+    pt("pouchlet", "all", lambda f, x, y, w, h: COIN[2] if (f == "north" and y == 1 and x == w // 2) else pick(LEATHER, 0.45 + 0.2 * (y < 2), x, y))
     pt("strap", "all", lambda f, x, y, w, h: LEATHER[2] if f in BROAD and x == 1 else LEATHER[1])
 
     def satchel(f, x, y, w, h):

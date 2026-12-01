@@ -55,9 +55,9 @@ SPECIES = {
                   "black": dict(HAIR="#2a2428", extra=dict(shell="#3a3438", shell_band="#141014")),
                   "blue": dict(HAIR="#3a6a8a", extra=dict(shell="#d8e8f0", shell_band="#2a5a7a"))}),
     # thirty-third wave: the sea slug: a nudibranch in loud colours, frilled, wearing what she has eaten
-    "sea_slug_mollusk": dict(
-        build="slim", outfit=dict(top=["halter"], bottom="wrap_skirt", extras=["pearls"], colors=dict(cloth2="#e8703a")),
-        hair="wavy", bangs="wispy", ears=None, legs="stockings", foot="shoe", body="jelly",
+    "sea_slug_mollusk": dict(                      # (2026-12-01: her own look, not the anemone's: twin tails, a capelet, shorts)
+        build="petite", outfit=dict(top=["bandeau", "capelet"], bottom="shorts", extras=["belt", "pearls"], colors=dict(cloth2="#e8703a")),
+        hair="twintails", bangs="jagged", ears=None, legs="stockings", foot="shoe", body="jelly",
         pal=dict(SKIN=skin("#e8d8f0"), HAIR="#7a3ad8", FUR="#9a5ae8", LIGHT="#f8d040", MARK="#e8703a", EYE="#2a1a4a", CLOTH="#7a3ad8", TRIM="#f8d040",
                  INNER="#f8c0a0", extra=dict(stocking="#9a5ae8", boot="#f8d040")),
         variants={"blue": dict(HAIR="#2a6ad8", FUR="#3a8ae8", MARK="#f8f4ec", LIGHT="#f8a040", CLOTH="#2a6ad8", extra=dict(stocking="#3a8ae8", boot="#f8a040")),

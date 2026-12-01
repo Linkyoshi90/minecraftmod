@@ -531,6 +531,31 @@ def animations(an):
         sym("arm", hold(6, 0, 0)), sym("forearm", hold(-10, 0, 0))))
 
 
+# ----------------------------------------------------------------------------- her own mesh (2026-12-01)
+# She used to be the ostrich's cubes plus the casque. Now the ostrich's rig with the cassowary's own build
+# (ostrich_kits.py, LOOK "cassowrath"): a coarse shaggy mantle, long sleek hair, red wattles, bare black wing quills
+# instead of feathers, a drooping rump plume, three toes with the dagger claw on the inner one, and the casque.
+import gen_ostrich_harpy as Os  # noqa: E402
+import ostrich_kits as OK  # noqa: E402
+
+_own_declare, _own_paint = declare_parts, paint
+
+
+def declare_parts():  # noqa: F811
+    Os.NAME, OK.LOOK = NAME, "cassowrath"
+    OK.declare(_own_declare)
+
+
+def build_model():  # noqa: F811
+    Os.NAME, OK.LOOK = NAME, "cassowrath"
+    return OK.build_model()
+
+
+def paint(v=None):  # noqa: F811
+    v = v or DEFAULT
+    return OK.paint(_own_paint(v), v)
+
+
 def main():
     declare_parts()
     H.run(NAME, paint, build_model, animations, speak="display",

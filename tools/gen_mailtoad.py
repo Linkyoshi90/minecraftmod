@@ -39,9 +39,11 @@ def declare_parts():
     A.declare_base(SIZES)
     for args in [
         ("gland", 4, 3, 4.5), ("ridge", 4.25, 1, 2.5), ("drop", 1, 1, 1), ("wart", 1, .75, 1),
-        ("brim", 13, .75, 12), ("crown", 7.5, 3, 7), ("band", 8, .75, 7.5),
-        ("shorts", 10.5, 3.5, 7), ("bib", 8, 5, .5), ("pocket", 2.5, 2, .5), ("o_strap", .75, 5, .5),
-        ("cane", 1, 14, 1), ("blade", .25, 7, 2), ("pail", 2.5, 2.5, 2.5), ("pail_lid", 2.75, .5, 2.75), ("handle", .25, 2.5, .25),
+        # her own look (2026-12-01), no longer the cane toad's hat and overalls: a peaked postal cap with a badge, an open
+        # uniform jacket with brass buttons and gold piping over uniform shorts, a mail satchel on a strap with letters in it
+        ("cap", 9, 2.75, 8.5), ("cap_band", 9.25, .75, 8.75), ("visor", 7, .5, 3), ("badge", 1.5, 1.5, .25),
+        ("shorts", 10.5, 3.5, 7), ("jacket", 11.75, 4.75, 7.25, ("down",)), ("collar_j", 8, 1.25, 6, ("down",)),
+        ("satchel", 1.75, 3.5, 4.5), ("flap", .25, 2, 4.75), ("letter", .25, 1.5, 3), ("m_strap", .75, 13, .25),
     ]:
         H.part(*args)
 
@@ -90,15 +92,14 @@ def _paint():
     pt("drop", "all", lambda f, x, y, w, h: pick(PAL.MILK, 0.85 - 0.3 * (x > w - 2 or y > h - 2), x, y))
     pt("wart", "all", lambda f, x, y, w, h: pick(PAL.warts["ramp"], 0.9 if (f == "up" or (x < 2 and y < 2)) else 0.4, x, y))
 
-    def weave(f, x, y, w, h):
-        if f in ("up",):
-            return pick(STRAW, 0.55 + 0.2 * (((x // 2) + (y // 2)) % 2) + (noise(x, y, 9) - 0.5) * 0.1, x, y)
+    def cloth(f, x, y, w, h):
         if f == "down":
             return STRAW[0]
-        return pick(STRAW, 0.50 + 0.2 * (((x // 2) + (y // 2)) % 2) + (noise(x, y, 11) - 0.5) * 0.1, x, y)
-    pt("brim", "all", weave)
-    pt("crown", "all", weave)
-    pt("band", "all", lambda f, x, y, w, h: pick(RIBBON, 0.55 + 0.2 * (y % 2 == 0), x, y))
+        return pick(STRAW, 0.55 + 0.12 * (f == "up") + (noise(x, y, 9) - 0.5) * 0.1, x, y)
+    pt("cap", "all", cloth)
+    pt("cap_band", "all", lambda f, x, y, w, h: CLEAR if f in ("up", "down") else pick(STRAW, 0.25 + 0.1 * (y == 0), x, y))
+    pt("visor", "all", lambda f, x, y, w, h: pick(STRAW, 0.15 + 0.15 * (f == "up"), x, y))
+    pt("badge", "all", lambda f, x, y, w, h: pick(RIBBON, 0.85 if (x + y) % 3 == 0 else 0.5, x, y))
 
     def burlap(f, x, y, w, h):
         if f in ("up", "down"):
@@ -107,15 +108,26 @@ def _paint():
         if f in BROAD and 3 <= x <= w - 4 and 3 <= y <= h - 4 and noise(x // 5, y // 5, 13) > 0.78:
             return pick(DENIM, 0.55 + weave_, x, y)                           # a denim patch
         return pick(BURLAP, 0.45 + weave_ + (noise(x, y, 15) - 0.5) * 0.1, x, y)
-    pt("shorts", "all", burlap)
-    pt("bib", "all", burlap)
-    pt("pocket", "all", lambda f, x, y, w, h: pick(DENIM, 0.5 + 0.2 * (y == 1 or x == 0 or x == w - 1), x, y))
-    pt("o_strap", "all", lambda f, x, y, w, h: pick(BURLAP, 0.3 + 0.2 * (y % 4 == 0), x, y))
-    pt("cane", "all", lambda f, x, y, w, h: CLEAR)                                 # no cane bundle
-    pt("blade", "all", lambda f, x, y, w, h: CLEAR)
-    pt("pail", "all", lambda f, x, y, w, h: pick(TIN, 0.55 + 0.25 * (x < 3) - 0.2 * (y % 8 == 0) + (noise(x, y, 19) - 0.5) * 0.1, x, y))
-    pt("pail_lid", "all", lambda f, x, y, w, h: pick(TIN, 0.65, x, y))
-    pt("handle", "all", lambda f, x, y, w, h: pick(TIN, 0.3, x, y))
+    pt("shorts", "all", lambda f, x, y, w, h: RIBBON[1] if (f in ("east", "west") and x == w // 2) else
+       pick(BURLAP, 0.45 + (noise(x, y, 15) - 0.5) * 0.1, x, y))                    # a gold stripe down each side
+
+    def jacket(f, x, y, w, h):
+        if f == "north" and 9 <= x < w - 9:
+            return CLEAR                                                            # worn open
+        if f == "up" and 9 <= x < w - 9 and 3 <= y < h - 3:
+            return CLEAR
+        if f == "north" and x in (6, w - 7) and y % 5 == 2:
+            return RIBBON[2]                                                        # brass buttons
+        if y >= h - 1 or (f == "north" and x in (8, w - 9)):
+            return RIBBON[1]                                                        # gold piping
+        return pick(BURLAP, 0.5 + 0.1 * (f == "up") + (noise(x, y, 17) - 0.5) * 0.1, x, y)
+    pt("jacket", "all", jacket)
+    pt("collar_j", "all", lambda f, x, y, w, h: CLEAR if (f == "up" and 3 <= x < w - 3 and 3 <= y < h - 3) or (f == "north" and 8 <= x < w - 8)
+       else (RIBBON[1] if y == 0 else pick(BURLAP, 0.6, x, y)))
+    pt("satchel", "all", lambda f, x, y, w, h: pick(TIN, 0.55 + 0.25 * (x < 3) - 0.2 * (y % 8 == 0) + (noise(x, y, 19) - 0.5) * 0.1, x, y))
+    pt("flap", "all", lambda f, x, y, w, h: RIBBON[2] if (f in ("east", "west") and y == h - 2 and x == w // 2) else pick(TIN, 0.68, x, y))
+    pt("letter", "all", lambda f, x, y, w, h: H.rgb(180, 60, 50) if (f in ("east", "west") and y == 1 and x == 2) else H.rgb(236, 226, 200))
+    pt("m_strap", "all", lambda f, x, y, w, h: pick(TIN, 0.35 + 0.15 * (y % 6 == 0), x, y))
     return pt.T
 
 
@@ -199,26 +211,26 @@ def extras(r, g):
     # short scraggly hair under the hat
     r.add("hair_back", "head", [0, top - 1.2, 4.5], [HG(n, x, top - 1.2, 4.9 + 0.25 * (i % 2), x * 1.4, 4 + 2 * (i % 3)) for i, (n, x) in enumerate(zip(("strand_s", "strand_m", "strand_s", "strand_m", "strand_s"), (-3.6, -1.8, 0.0, 1.8, 3.6)))])
 
-    # straw hat with a red band
-    hy = top + 0.5
+    # a peaked postal cap with a gold badge, tipped a little forward
+    hy = top + 0.3
     zc = z0 + 4.25
-    r.put("head", cube("brim", [-6.5, hy, zc - 6.0]), cube("crown", [-3.75, hy + 0.75, zc - 3.5]), cube("band", [-4.0, hy + 0.75, zc - 3.75]))
+    rot = dict(pivot=[0, hy, zc], rotation=[-6, 0, 0])
+    r.put("head", cube("cap", [-4.5, hy, zc - 4.25], **rot), cube("cap_band", [-4.625, hy, zc - 4.375], **rot),
+          cube("visor", [-3.5, hy + 0.1, zc - 7.0], pivot=[0, hy, zc - 4.25], rotation=[-14, 0, 0]),
+          cube("badge", [-0.75, hy + 0.9, zc - 4.6], **rot))
 
-    # burlap overalls with a patched pocket
-    r.put("body", cube("shorts", [-5.25, g.hips_y0 - 0.25, -3.5]), cube("bib", [-4.0, g.mid_y0 + 0.6, -3.75]), cube("pocket", [-1.25, g.mid_y0 + 1.2, -4.25]))
-    for x in (-3.4, 2.65):
-        r.put("body", cube("o_strap", [x, g.chest_y0 + 2.2, g.chest_front - 0.5]), cube("o_strap", [x, g.chest_y0 + 2.2, 3.3]))
+    # uniform shorts, an open uniform jacket with a stand collar, a strap across her from the right shoulder
+    cw, ch, cd = A.S("chest")
+    r.put("body", cube("shorts", [-5.25, g.hips_y0 - 0.25, -3.5]),
+          cube("jacket", [-5.875, g.chest_y0 + 0.5, g.chest_front - 0.375]),
+          cube("collar_j", [-4.0, g.chest_y0 + ch + 0.1, g.chest_front + 0.25]),
+          cube("m_strap", [-0.375, g.mid_y0 - 1.0, g.chest_front - 0.7], pivot=[0, g.chest_y0 + 3.0, g.chest_front - 0.575], rotation=[0, 0, 40]))
 
-    # sugar cane bundle on her back, lunch pail at her belt
-    cn = []
-    by = g.mid_y0 - 1.0
-    for x, rz, rx in ((-1.8, 9, -7), (0.0, -2, -10), (1.8, -11, -6)):
-        cn.append(cube("cane", [x - 0.5, by, 3.6], pivot=[x, by, 4.1], rotation=[rx, 0, rz]))
-        cn.append(cube("blade", [x - 0.125, by + 11.0, 3.4], pivot=[x, by, 4.1], rotation=[rx - 14, 0, rz]))
-        cn.append(cube("blade", [x - 0.125, by + 8.0, 3.2], pivot=[x, by, 4.1], rotation=[rx - 22, 90, rz]))
-    r.add("cane", "body", [0, by, 4.1], cn)
-    px, py = 5.9, g.hips_y0 + 1.0
-    r.add("pail", "body", [px, g.hips_y0 + 2.8, 0], [HG("handle", px - 0.125, g.hips_y0 + 2.8, 0.0), cube("pail_lid", [px - 1.375, py + 1.9, -1.4]), cube("pail", [px - 1.25, py - 0.6, -1.25])])
+    # the cane bone stays (the game knows it) but carries nothing now; the pail bone is her mail satchel
+    r.add("cane", "body", [0, g.mid_y0 - 1.0, 4.1], [])
+    px, py = 6.0, g.hips_y0 + 1.0
+    r.add("pail", "body", [px, g.hips_y0 + 2.8, 0], [cube("satchel", [px - 0.9, py - 1.0, -2.25]), cube("flap", [px + 0.85, py + 0.75, -2.375]),
+                                                       cube("letter", [px - 0.4, py + 2.0, -1.6]), cube("letter", [px + 0.1, py + 1.8, -1.1])])
 
     # warts on the limbs and back
     cx = -SPEC.legx

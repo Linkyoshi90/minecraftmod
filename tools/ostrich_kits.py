@@ -21,7 +21,7 @@ import harpy_lib as H
 import gen_ostrich_harpy as Os
 from harpy_lib import cube, mirror_cube, pick, noise, rgb, ramp, CLEAR, BROAD
 
-LOOK = None              # landharpy | emu | emberu
+LOOK = None              # landharpy | emu | emberu | cassowrath
 
 SHAGGY = [("sec_a", 2, 4, .5), ("sec_b", 2, 4, .5), ("prim_a", 1.75, 4.5, .5), ("prim_b", 1.75, 4.5, .5),
           ("tail_f", 2, 8, .5), ("tail_g", 2, 8, .5), ("toe1", 1, 1, 3), ("talon", 1, .5, 1.75)]
@@ -33,6 +33,7 @@ EXTRA = {
     "emberu": SHAGGY + [("shag", 1.5, 6, .5), ("braid", 1.25, 13, 1.25), ("bead", 1, 1, 1), ("headband", 10, 1, 10, ("up", "down")),
                         ("charm_h", .75, 2, .25), ("neckl_a", 4.5, .5, .5), ("neckl_b", 5.5, .5, .5), ("armband", 2.25, .75, 2.25, ("up", "down")),
                         ("string", .5, 5.5, .5)],
+    "cassowrath": SHAGGY[4:] + [("shag", 1.5, 8, .5), ("quill", .5, 6.5, .5), ("wattle", 1, 2.5, .5), ("dagger", 1.25, .75, 3)],
 }
 _RUNNER = {"toe_big", "claw_big", "toe_small", "claw_small", "strand_xl1", "strand_xl2", "leaf_l", "leaf_side", "tassel", "bang_d",
            "ahoge_tip", "strand_s1", "strand_s2", "back_cover"}
@@ -41,11 +42,12 @@ DROP = {
                   "strand_xl2", "hfeather", "bang_d", "ahoge_tip"},
     "emu": _RUNNER | {"hfeather"},
     "emberu": _RUNNER,
+    "cassowrath": (_RUNNER - {"strand_xl1"}) | {"hfeather", "sec_a", "sec_b", "prim_a", "prim_b", "cov_c", "strand_m2", "tuft"},
 }
 
 
-def declare():
-    Os.declare_parts()
+def declare(base=None):
+    (base or Os.declare_parts)()
     for args in EXTRA[LOOK]:
         H.part(*args)
     for p in DROP[LOOK]:
@@ -57,7 +59,7 @@ C, HG, CH, HGH, L, HEAD = Os.C, Os.HG, Os.CH, Os.HGH, Os.L, Os.HEAD
 
 def build_model():
     k = LOOK
-    runner = k in ("emu", "emberu")
+    runner = k in ("emu", "emberu", "cassowrath")
     m = H.Model(Os.NAME)
     bone = m.bone
     bone("root", None, [0, 0, 0])
@@ -76,7 +78,7 @@ def build_model():
         body.append(HG("trim", x, 15.9, -2.75, 6 if i % 2 else -6))
     if k == "landharpy":                                # an open denim jacket and a neckerchief
         body += [C("jacket", [-3.375, 15.5, -2.125]), HG("kerchief", -1.375, 20.7, -1.95, 0, -8)]
-    elif k == "emu":                                    # a shaggy mantle of hair-like feathers, two layers, open at the front
+    elif k in ("emu", "cassowrath"):                    # a shaggy mantle of hair-like feathers, two layers, open at the front
         for layer, (yt, rxk) in enumerate(((20.2, 10), (17.2, 8))):
             for i in range(6):
                 x = -3.4 + 1.2 * i
@@ -86,6 +88,9 @@ def build_model():
                 body += [r, mirror_cube(r)]
         r = HG("shag", -4.0, 20.2, -2.6, -10, -12)          # falling over the shoulders in front
         body += [r, mirror_cube(r)]
+        if k == "cassowrath":                           # two red wattles hanging from the front of her neck
+            r = HG("wattle", -1.15, 21.2, -1.75, 8, -10)
+            body += [r, mirror_cube(r)]
     else:                                               # emberu: bead necklaces and a shaggy cape at the back
         body += [C("neckl_a", [-2.25, 19.05, -1.95]), C("neckl_b", [-2.75, 18.55, -2.2])]
         for i in range(6):
@@ -105,7 +110,7 @@ def build_model():
             sk.append(HG(p, x, 13.7, -2.95 - 0.15 * (i % 2), rz, -9))
         if k == "emu":                                  # a woven bag on her hip, for whatever she lifts out of a chest
             sk += [HG("bag_loop", -3.9, 13.9, -0.25, -6), HG("bag", -4.75, 12.6, -0.625, -6)]
-        else:                                           # a string skirt with bead tips over the apron
+        elif k == "emberu":                             # a string skirt with bead tips over the apron
             for i in range(5):
                 x = -3.2 + 0.55 * i
                 for xx in (x, -x - 0.5):
@@ -122,7 +127,7 @@ def build_model():
     head = [CH("head", [-4, 20, -4]), CH("hair_cap", [-4, 20, -4], inflate=0.75)]
     ear_r = CH("ear", [-5.0, 21.7, -1.2])
     head += [ear_r, mirror_cube(ear_r)]
-    wild = {"landharpy": 1.6, "emu": 1.4, "emberu": 0.6}[k]
+    wild = {"landharpy": 1.6, "emu": 1.4, "emberu": 0.6, "cassowrath": 0.4}[k]
     bangs = (("bang_e", -5.0, -6), ("bang_a", -3.1, 4), ("bang_b", -1.4, -3), ("bang_c", 0.2, 4), ("bang_a", 1.7, -4), ("bang_b", 3.2, 7))
     if k == "emberu":                                   # parted in the middle under the headband
         bangs = (("bang_e", -5.0, -4), ("bang_c", -3.1, 3), ("bang_a", -1.5, 2), ("bang_a", 0.0, -2), ("bang_c", 1.6, -3), ("bang_b", 3.2, 4))
@@ -132,7 +137,7 @@ def build_model():
     head.append(mirror_cube(head[-1]))
     tufts = {"landharpy": ((-2.6, -1.0), (0.2, -2.4), (2.6, -0.6), (-1.0, 1.8), (1.6, 2.0)),
              "emu": ((-2.4, -1.2), (0.6, -1.8), (2.4, 0.2), (-0.8, 1.8)),
-             "emberu": ((-1.4, 0.4), (1.4, 1.0))}[k]
+             "emberu": ((-1.4, 0.4), (1.4, 1.0)), "cassowrath": ()}[k]
     for x, z in tufts:
         head.append(CH("tuft", [x - 1.1, 28.2, z - 0.9], pivot=[x, 28.2, z], rotation=[-z * 8, 0, -x * 8]))
     bone("head", "body", [0, 20 + HEAD, 0], head)
@@ -151,6 +156,11 @@ def build_model():
                                   ("strand_l1", -6.4, 26.4, 0.6, -12, 4), ("strand_m2", -6.1, 26.4, 2.4, -16, 7))]
         names = ["strand_l1", "strand_m2", "strand_l2", "strand_m1"]
         back = [HGH(names[i % 4], -5.4 + 0.9 * i, 27.0, 4.9 + 0.3 * (i % 3), (-5.4 + 0.9 * i) * 2.6, 7 + 3 * (i % 3)) for i in range(13)]
+    elif k == "cassowrath":                             # long, sleek, straight blue-black hair
+        side = [HGH(*s) for s in (("strand_m1", -6.0, 26.4, -3.3, -2, 0), ("strand_l1", -6.1, 26.4, -1.5, -3, 0),
+                                  ("strand_l2", -6.0, 26.4, 0.5, -3, 2), ("strand_l1", -5.9, 26.4, 2.3, -4, 3))]
+        back = [HGH("strand_xl1" if i % 3 == 1 else ("strand_l1" if i % 2 else "strand_l2"), -5.0 + 0.95 * i, 27.0, 4.9 + 0.2 * (i % 2),
+                    (-5.0 + 0.95 * i) * 0.6, 4 + i % 2) for i in range(11)]
     else:                                               # emberu: two beaded braids in front, long straight hair behind
         side = [HGH("strand_m1", -6.0, 26.4, -0.6, -4, 2)]
         bw, bh, bd = H.PARTS["braid"]["size"]
@@ -170,6 +180,8 @@ def build_model():
         for x, rz in ((-1.6, 14), (0.35, -14)):
             crest.append(HGH("hfeather", x, 27.6, 4.4, rz, 162))
         bone("hair_crest", "head", [0, 28 + HEAD, 0], crest)
+    if k == "cassowrath":                               # her horn casque (bone of its own, as before)
+        bone("casque", "head", [0, 28.4 + HEAD, -1], [CH("casque", [-1, 28.4, -2.5], pivot=[0, 28.4, -1], rotation=[-18, 0, 0])])
 
     # ---- arms
     arm = [C("arm_up", [-4.625, 16, -0.875])]
@@ -194,7 +206,10 @@ def build_model():
     for r, (ytop, xs, ps) in enumerate(rows):
         for x, p in zip(xs, ps):
             w.append(C(p, [x, ytop - 2.5, 3.3 + 0.2 * r]))
-    if k == "landharpy":                                # kept folded: hanging straight down her back
+    if k == "cassowrath":                               # no feathers at all: a few bare black quills
+        secs = []
+        w += [HG("quill", x, 15.0, 2.6 + 0.2 * (i % 2), a) for i, (x, a) in enumerate(zip((-6.6, -5.6, -4.6, -3.6), (-14, -9, -5, -1)))]
+    elif k == "landharpy":                              # kept folded: hanging straight down her back
         secs = zip((-6.5, -5.2, -3.9, -2.6), (-4, -3, -1, 0))
     else:
         secs = zip((-7.5, -6.0, -4.5, -3.0), (-9, -6, -3, 0))
@@ -202,6 +217,8 @@ def build_model():
         w.append(HG("sec_a" if i % 2 == 0 else "sec_b", x, 15.5, 2.3 + 0.25 * (i % 2), ang))
     bone("wing_r", "body", [-2.5, 19 + L, 2.3], w, mirror=True)
     tips = zip((-7.6, -6.3, -5.0, -3.7), (-6, -4, -2, 0)) if k == "landharpy" else zip((-9.0, -7.25, -5.5, -3.75), (-20, -14, -8, -2))
+    if k == "cassowrath":
+        tips = []
     pr = [HG("prim_a" if i % 2 == 0 else "prim_b", x, 15.5, 2.8 + 0.25 * (i % 2), ang) for i, (x, ang) in enumerate(tips)]
     bone("wing_tip_r", "wing_r", [-6, 15.5 + L, 3.0], pr, mirror=True)
 
@@ -229,8 +246,10 @@ def build_model():
         for dx, ry, ln in ((-1.6, 16, 0.0), (-0.5, 0, 0.5), (0.6, -16, 0.0)):
             x = cx + dx
             piv = [x + 0.5, 0.5, -1.0]
+            claw = "dagger" if (k == "cassowrath" and dx > 0) else "talon"       # the cassowary's dagger on the inner toe
+            cl = H.PARTS[claw]["size"][2]
             foot += [cube("toe1", [x, 0, -4.0 - ln], pivot=piv, rotation=[0, ry, 0]),
-                     cube("talon", [x, 0, -5.75 - ln], pivot=piv, rotation=[0, ry, 0])]
+                     cube(claw, [x - (0.125 if claw == "dagger" else 0), 0, -4.0 - ln - cl], pivot=piv, rotation=[0, ry, 0])]
     else:                                               # landharpy: the ostrich's two toes with much bigger claws
         foot += [cube("toe_big", [cx - 0.25, 0, -5.25]),
                  cube("claw_big", [cx - 0.375, 0, -8.5], pivot=[cx + .5, 1.0, -5.25], rotation=[20, 0, 0]),
@@ -303,7 +322,11 @@ def paint(tex, v):
             pt(p, "all", grey)
 
     # ---- emu and emberu
-    if LOOK in ("emu", "emberu"):
+    pt("quill", "all", lambda f, x, y, w, h: pick(FEA, 0.12 + 0.2 * (y == 0) + (noise(x, y, 102) - 0.5) * 0.1, x, y))
+    WAT = v.wattle or ramp([rgb(100, 14, 20), rgb(160, 26, 32), rgb(212, 52, 50), rgb(240, 100, 86)])
+    pt("wattle", "all", lambda f, x, y, w, h: pick(WAT, 0.6 - 0.3 * (y / h) + (noise(x, y, 103) - 0.5) * 0.15, x, y))
+    pt("dagger", "all", lambda f, x, y, w, h: pal.TALON[1] if (f == "up" or y == 0) else pal.TALON[0])
+    if LOOK in ("emu", "emberu", "cassowrath"):
         for p, base in (("sec_a", 0.35), ("sec_b", 0.30), ("prim_a", 0.25), ("prim_b", 0.28), ("tail_f", 0.30), ("tail_g", 0.36)):
             pt(p, "all", shaggy(FEA, base))
         pt("shag", "all", shaggy(FEA, 0.38, 93))

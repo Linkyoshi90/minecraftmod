@@ -163,9 +163,10 @@ SPECIES = {
                   "coral": dict(HAIR="#c83a2a", FUR="#c84a3a", MARK="#1e1a18", LIGHT="#f8e0c0", EYE="#f8d040",
                                 extra=dict(snake="#d8402a", snake_band="#1e1a18", snake_band2="#f0d040", blindfold="#1e1a18"))}),
     # fifteenth wave: the caraviper, a blue cobra with a wide hood, banded and patterned with gold glyphs
+    # (2026-12-01: her own look, not the king cobra's: a blunt hime cut, a much wider hood, a capelet over the bandeau, a wrap skirt)
     "caraviper_lamia": dict(
-        build="slim", outfit=dict(top=["bandeau"], bottom="loincloth", extras=["usekh", "armlets"], colors=dict(cloth2="#e8c050")),
-        thick=1.0, hair="bob", hood=True,
+        build="slim", outfit=dict(top=["bandeau", "capelet"], bottom="wrap_skirt", extras=["usekh", "bracers"], colors=dict(cloth2="#e8c050")),
+        thick=1.0, hair="hime", bangs="blunt", hood=True, hood_size=(7.5, 8.5),
         pal=dict(SKIN=skin("fair"), HAIR="#1e2a6a", FUR="#2a4ab0", LIGHT="#e8dcb0", MARK="#e8b840", EYE="#f8c030", CLOTH="#1e2a6a", TRIM="#e8c050",
                  pattern="bands", facemark="scales"),
         variants={"sand": dict(FUR="#c8a46a", MARK="#5a3a1a", LIGHT="#f4e8c8", HAIR="#6a4a22", CLOTH="#2a5a7a"),
@@ -240,7 +241,8 @@ def declare(sp):
     parts = [(n, round(w * k * 4) / 4, round(h * k * 4) / 4 if i else h, round(dd * (st if i else 1) * 4) / 4) for i, (n, w, h, dd) in enumerate(SEGS)]
     extra = serpent_rig.parts() if d.get("rearing") else []
     if d.get("hood"):
-        extra.append(("hood_p", 5.5, 6.5, .5))
+        hw, hh = d.get("hood_size", (5.5, 6.5))
+        extra.append(("hood_p", hw, hh, .5))
     if d.get("crown"):
         extra += [("crown", 4.5, 1, 4.5), ("crown_spike", .75, 1.5, .5), ("crown_gem", 1, 1, .25)]
     if d.get("rattle"):
