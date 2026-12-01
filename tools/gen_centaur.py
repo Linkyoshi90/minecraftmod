@@ -248,9 +248,9 @@ SPECIES = {
                   "steppe": dict(FUR="#b08a52", HAIR="#7a5a32", LIGHT="#d8b880", MARK="#6a4a24", CLOTH="#4a7a4a"),
                   "ember": dict(FUR="#3a2a24", HAIR="#1e1410", LIGHT="#6a5040", MARK="#140e0a", CLOTH="#e8a830", extra=dict(tusk="#e8c050"))}),
     # tenth wave: the aurorantler, a deer taur whose antlers glow (glow masks) in the colours of the northern lights
-    "aurorantler_centaur": dict(
-        build="slim", outfit=dict(top=["halter", "capelet"], extras=["pearls"], colors=dict(cloth2="#2a3a6a")),
-        hair="flowing", tail=(2, 3, 1.5), antlers=True, glow=["antler_a", "antler_b", "antler_c"],
+    "aurorantler_centaur": dict(                     # (2026-12-01: her own look, not the other deer's: a strong frame, a braid, a sweater and scarf)
+        build="athletic", outfit=dict(top=["sweater"], extras=["scarf"], colors=dict(cloth2="#2a3a6a")),
+        hair="braid", bangs="blunt", tail=(2, 3, 1.5), antlers=True, glow=["antler_a", "antler_b", "antler_c"],
         pal=dict(SKIN=skin("pale"), HAIR="#e8f4ff", FUR="#4a5a7a", LIGHT="#c8d8f0", MARK="#2a3450", EYE="#6af0d0", CLOTH="#2a3a6a", TRIM="#a8f0e0",
                  pattern="solid", extra=dict(antler="#6af0d0", antler2="#8a6af0")),
         variants={"violet": dict(FUR="#4a3a6a", MARK="#2a1e40", EYE="#c88af8", extra=dict(antler="#c88af8", antler2="#6a8af0")),
@@ -298,9 +298,9 @@ SPECIES = {
                   "white": dict(FUR="#ece8e0", MARK="#a8a49c", HAIR="#ffffff", EYE="#4a8ac8"),
                   "black": dict(FUR="#26242a", MARK="#0e0c10", HAIR="#c8c0b0", EYE="#e8d040")}),
     # thirteenth wave: the momoshika, a white-and-blue deer taur with peach blossoms in her antlers
-    "momoshika_centaur": dict(
-        build="slim", outfit=dict(top=["halter", "capelet"], extras=["pearls"], colors=dict(cloth2="#f4c0d0")),
-        hair="flowing", tail=(2, 3, 1.5), antlers=True, blossoms=True, ears="round",
+    "momoshika_centaur": dict(                       # (2026-12-01: petite, odango buns, a kimono)
+        build="petite", outfit=dict(top=["kimono"], colors=dict(cloth2="#f4c0d0")),
+        hair="odango", bangs="blunt", tail=(2, 3, 1.5), antlers=True, blossoms=True, ears="round",
         pal=dict(SKIN=skin("pale"), HAIR="#f4f0f8", FUR="#d8e4f4", LIGHT="#ffffff", MARK="#3a5ab0", EYE="#e86aa0", CLOTH="#3a5ab0", TRIM="#f8b8d0",
                  pattern="spots", extra=dict(antler="#f0e8e0", antler2="#e8d8d0", bloom="#f8a8c8", bloom_in="#f8e070")),
         variants={"pink": dict(FUR="#f4d8e4", MARK="#c8507a", HAIR="#fbe8f0", CLOTH="#c8507a",
@@ -359,18 +359,18 @@ SPECIES = {
                   "white": dict(FUR="#e8eeee", HAIR="#f4f8f8", LIGHT="#ffffff", MARK="#c0c8c8", EYE="#3a8ab8"),
                   "peat": dict(FUR="#4a3424", HAIR="#2a1e14", LIGHT="#6a5444", MARK="#2a1c12"),
                   "sea": dict(FUR="#2a5a64", HAIR="#2a7a7a", LIGHT="#5a8a94", MARK="#1a3a44")}),
-    "unicorn_centaur": dict(
-        build="slim", outfit=dict(top=["halter", "capelet"], extras=["armlets", "pearls"], colors=dict(cloth2="#e8c050")),
-        hair="flowing", tail=(2, 9, 2), uhorn=True,
+    "unicorn_centaur": dict(                         # (2026-12-01: curvy, ringlets, a laced corset and pearls)
+        build="curvy", outfit=dict(top=["corset"], extras=["pearls"], colors=dict(cloth2="#e8c050")),
+        hair="drills", bangs="swept", tail=(2, 9, 2), uhorn=True,
         pal=dict(SKIN=skin("fair"), HAIR="#f8f4ff", FUR="#f6f4f8", LIGHT="#ffffff", MARK="#d8d0e0", EYE="#a86ad8", CLOTH="#c8a8e8", TRIM="#e8c050",
                  pattern="solid", extra=dict(horn="#f0c850")),
         variants={"silver": dict(FUR="#c0c4cc", HAIR="#e8ecf4", MARK="#8a90a0", CLOTH="#5a6a9a", extra=dict(horn="#e8e8f0")),
                   "rose": dict(FUR="#f8d8e4", HAIR="#f8b8d0", MARK="#e0a0b8", CLOTH="#e86a9a", extra=dict(horn="#f8e0a0")),
                   "midnight": dict(FUR="#2a2e5a", HAIR="#c8d0ff", MARK="#1a1e3a", LIGHT="#4a4e7a", EYE="#e8c050", CLOTH="#e8c050", extra=dict(horn="#c8d8ff")),
                   "rainbow": dict(HAIR="#f8a8c8", extra=dict(horn="#f0c850", rainbow=True))}),
-    "pegasus_centaur": dict(
-        build="slim", outfit=dict(top=["halter", "capelet"], extras=["armlets", "pearls"], colors=dict(cloth2="#e8c050")),
-        hair="flowing", tail=(2, 9, 2), wings=True,
+    "pegasus_centaur": dict(                         # (2026-12-01: an athlete of the air: a high ponytail, a racer-back top and harness, bracers)
+        build="athletic", outfit=dict(top=["sports", "harness"], extras=["bracers"], colors=dict(cloth2="#e8c050")),
+        hair="ponytail", bangs="swept", tail=(2, 9, 2), wings=True,
         pal=dict(SKIN=skin("fair"), HAIR="#f4f0e8", FUR="#f2f0ec", LIGHT="#ffffff", MARK="#c8c4bc", EYE="#4a8ac8", CLOTH="#3a6aa8", TRIM="#e8c050",
                  pattern="solid", extra=dict(wing="#f6f4f0", wing_tip="#c8c4bc")),
         variants={"grey": dict(FUR="#b0b0b4", HAIR="#e0e0e4", MARK="#7a7a80", pattern="dapple", extra=dict(wing="#e8e8ec", wing_tip="#8a8a90")),
