@@ -38,7 +38,7 @@ SPECIES = {
                   "black": dict(FUR="#2a2624", HAIR="#1a1614", LIGHT="#5a5450", MARK="#100c0a", extra=dict(horn="#f0e8d8"))}),
     "easter_jackalope": dict(
         build="petite", outfit=dict(top=["halter"], bottom="wrap_skirt", extras=["bell_collar"], colors=dict(cloth2="#f8f0a8")),
-        hair="twintails", bangs="swept", ears="lop", legs="fur", foot="long", tail=PUFF, tail_look="puff", basket=True,
+        hair="odango", bangs="swept", ears="lop", legs="fur", foot="long", tail=PUFF, tail_look="puff", basket=True,
         pal=dict(SKIN=skin("peach"), HAIR="#f4c0d0", FUR="#f8d4de", LIGHT="#fff4f6", MARK="#e8a8b8", EYE="#5a9ad8", CLOTH="#a8e0c8", TRIM="#f8d870",
                  INNER="#f0a0b4"),
         variants={"mint": dict(FUR="#cceedd", HAIR="#a8e0c4", LIGHT="#f0fbf6", MARK="#88c8a8", CLOTH="#f4b8c8"),
@@ -63,7 +63,7 @@ SPECIES = {
                   "dusk": dict(FUR="#8a7a8e", HAIR="#5a4a62", LIGHT="#d8d0dc", MARK="#3a2e42", CLOTH="#a8582a")}),
     "volcano_jackalope": dict(
         build="petite", outfit=dict(top=["sports"], bottom="shorts", extras=["scarf"], colors=dict(scarf="#d84a2a")),
-        hair="bob", bangs="wispy", ears="round", legs="fur", foot="paw", tail=[(1.75, 1.75, 1.5)], tail_look="puff",
+        hair="ponytail", bangs="jagged", ears="round", legs="fur", foot="paw", tail=[(1.75, 1.75, 1.5)], tail_look="puff",
         pal=dict(SKIN=skin("tan"), HAIR="#5a3e2a", FUR="#6e5038", LIGHT="#c8b090", MARK="#3a2a1e", EYE="#2a1a10", CLOTH="#3a3a3e", TRIM="#e87a2a",
                  INNER="#c89080"),
         variants={"dark": dict(FUR="#3e2e24", HAIR="#2a1e16", LIGHT="#8a7464", MARK="#1e140e"),

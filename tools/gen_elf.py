@@ -408,7 +408,7 @@ SPECIES["knocker_elf"] = dict(
               "tin": dict(HAIR="#a8a8b0", CLOTH="#5a6270", extra=dict(boot="#3a3a42")), "ochre": dict(HAIR="#c89a4a", CLOTH="#a87a2a", extra=dict(boot="#3a2a1a"))})
 SPECIES["kaguya_elf"] = dict(
     build="slim", outfit=dict(top=["kimono"], bottom="hakama", extras=["pearls"], colors=dict(kimono="#f4f0f8", kimono_trim="#b8a0e0", obi="#b8a0e0", cloth2="#e8e0f4")),
-    hair="hime", bangs="blunt", ears=None, legs="bare", foot="shoe",
+    hair="bun", bangs="blunt", ears=None, legs="bare", foot="shoe",
     pal=dict(SKIN=skin("pale"), HAIR="#1a1a24", FUR="#1a1a24", LIGHT="#e8e0f4", MARK="#0e0e14", EYE="#6a4ac8", CLOTH="#f4f0f8", TRIM="#b8a0e0", extra=dict(boot="#e8e0f4")),
     variants={"silver": dict(HAIR="#d8dce8", extra=dict(boot="#e8e0f4")), "bamboo": dict(HAIR="#2a4a2a", EYE="#3a8a4a", extra=dict(boot="#d8ecd0", kimono="#e4f0dc")),
               "rose": dict(HAIR="#4a1e3a", EYE="#c83a7a", extra=dict(boot="#f4d8e4", kimono="#f8e4ec")), "gold": dict(HAIR="#e8c860", EYE="#a87a1e", extra=dict(boot="#f8ecc8", kimono="#fcf4dc"))})

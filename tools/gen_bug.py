@@ -188,7 +188,7 @@ SPECIES = {
     # thirteenth wave: the scarabronze, a bronze scarab: a gilded crown, a domed shell of two wing-cases on her back
     "scarabronze_bug": dict(
         build="athletic", outfit=dict(top=["bandeau"], bottom="wrap_skirt", extras=["usekh", "armlets", "belt"], colors=dict(cloth2="#2a3a8a", usekh2="#2a3a8a")),
-        hair="hime", bangs="blunt", ears="antenna", legs="stockings", foot="shoe", crown=True, elytra=True,
+        hair="bob", bangs="parted", ears="antenna", legs="stockings", foot="shoe", crown=True, elytra=True,
         pal=dict(SKIN=skin("tan"), HAIR="#1e1a2e", FUR="#a8702a", LIGHT="#e8b860", MARK="#4a2a10", EYE="#e8c040", CLOTH="#2a3a8a", TRIM="#e8c040",
                  extra=dict(antenna="#4a2a10", stocking="#7a4a1e", boot="#4a2a10", shell="#b07a30", shell2="#e8c060")),
         variants={"blue": dict(FUR="#2a3a8a", LIGHT="#6a8ad8", MARK="#141e4a", CLOTH="#a8702a",
@@ -536,7 +536,7 @@ VIEWS = [("idle", 0, 0, 0), ("idle", 0, -35, 10), ("idle", 0, 90, 0), ("idle", 0
 # twenty-eighth wave: the pixi, a tiny blue fairy in a plain sundress (the fairy's rig; too small to share a bed, like the fairy); the rlff, a tall golden spirit
 # of forest streams on the Fairy Queen's rig, in a long gold gown
 SPECIES["pixi_bug"] = dict(
-    build="petite", outfit=dict(top=["halter"], bottom="wrap_skirt", colors=dict(cloth2="#a8d0f4")), hair="bob", bangs="swept", ears="elf",
+    build="petite", outfit=dict(top=["halter"], bottom="wrap_skirt", colors=dict(cloth2="#a8d0f4")), hair="pixie", bangs="wispy", ears="elf",
     legs="bare", foot="shoe", wings="fairy", flies=True,
     pal=dict(SKIN=skin("pale"), HAIR="#a8d0f4", FUR="#a8d0f4", LIGHT="#ffffff", MARK="#6a9ad8", EYE="#4a7ac8", CLOTH="#a8d0f4", TRIM="#d8ecfc",
              extra=dict(wing="#e0f0fc", wing_vein="#a8d0f4", wing_alpha=120, boot="#a8d0f4")),

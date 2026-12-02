@@ -26,7 +26,7 @@ SPECIES = {
     # thirty-eighth wave: the book spirit, a tsukumogami: an old book that woke up, page-pale, ink at her fingertips
     "book_spirit_devil": dict(
         build="slim", outfit=dict(top=["kimono"], colors=dict(kimono="#e8dcc0", kimono_trim="#7a2a22", obi="#7a2a22")),
-        hair="hime", bangs="blunt", ears=None, legs="bare", foot="shoe",
+        hair="braid", bangs="parted", ears=None, legs="bare", foot="shoe",
         pal=dict(SKIN="#f0e8d4", HAIR="#2a2428", FUR="#f0e8d4", LIGHT="#f8f4e4", MARK="#3a3034", EYE="#2a2428", CLOTH="#e8dcc0", TRIM="#7a2a22",
                  extra=dict(boot="#5a2a22")),
         variants={"blue": dict(TRIM="#2a4a8a", HAIR="#1e2a4a"), "green": dict(TRIM="#2a6a4a", HAIR="#14301e"), "gold": dict(TRIM="#c8a040", HAIR="#5a3a14"), "old": dict(SKIN="#d8c8a0", FUR="#d8c8a0", HAIR="#5a4a3a")}),
@@ -161,7 +161,7 @@ SPECIES = {
     # sixteenth wave: the kikimora, a little house spirit in a sarafan and a knotted headscarf
     "kikimora_devil": dict(
         build="petite", outfit=dict(top=["sweater"], bottom="wrap_skirt", extras=["belt"], colors=dict(cloth2="#c83a2a")),
-        hair="braid", bangs="parted", ears=None, legs="stockings", foot="shoe", kerchief=True,
+        hair="twintails", bangs="parted", ears=None, legs="stockings", foot="shoe", kerchief=True,
         pal=dict(SKIN=skin("fair"), HAIR="#8a6a3a", FUR="#8a6a3a", LIGHT="#f4f0e4", MARK="#3a2a1a", EYE="#4a6a3a", CLOTH="#f4f0e4", TRIM="#e8c040",
                  extra=dict(kerchief="#c83a2a", kerchief_dot="#f4f0e4", stocking="#f4f0e4", boot="#5a3a22")),
         variants={"blue": dict(extra=dict(cloth2="#2a4a8a", kerchief="#2a4a8a")),
