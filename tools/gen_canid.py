@@ -39,7 +39,7 @@ SPECIES = {
     # thirty-fifth wave: the spotted hyena: broad shoulders, a sloping back, a laugh that carries for miles
     "hyena_canid": dict(
         build="athletic", outfit=dict(top=["sports"], bottom="shorts", extras=["belt"], colors=dict(leather="#4a3a2a")),
-        hair="ponytail", bangs="jagged", ears="round", legs="fur", foot="paw", tail=[(1.5, 1.5, 3), (1.75, 1.75, 3)], tail_rest=[(-40, 0, 0), (10, 0, 0)], tail_look="fur",
+        hair="mane", bangs="swept", ears="round", legs="fur", foot="paw", tail=[(1.5, 1.5, 3), (1.75, 1.75, 3)], tail_rest=[(-40, 0, 0), (10, 0, 0)], tail_look="fur",
         pal=dict(SKIN=skin("tan"), HAIR="#3a2e20", FUR="#b89a6a", LIGHT="#e0cca0", MARK="#3a2a1a", EYE="#c8902a", CLOTH="#6a3a2a", TRIM="#3a2a1a",
                  pattern="spots", pupil=(1.6, 2.6)),
         variants={"striped": dict(FUR="#a8a090", MARK="#2a2620", pattern="bars"),
@@ -98,7 +98,7 @@ SPECIES = {
     # twenty-first wave: the rheintalensis, a broad shaggy cave bear: wild blue hair, pelts, a necklace of teeth, a big club
     "rheintalensis_canid": dict(
         build="strong", outfit=dict(top=["sarashi"], bottom="loincloth", extras=["arm_wraps", "pearls"], colors=dict(bandage="#3a5ab0", cloth2="#2a3a7a")),
-        hair="braid", bangs="blunt", ears="round", legs="fur", foot="paw", tail=[(1.5, 1.25, 1.25)], tail_rest=[(-20, 0, 0)], tail_look="fur",
+        hair="twintails", bangs="jagged", ears="round", legs="fur", foot="paw", tail=[(1.5, 1.25, 1.25)], tail_rest=[(-20, 0, 0)], tail_look="fur",
         bigclub=True,
         pal=dict(SKIN=skin("tan"), HAIR="#2a4ab0", FUR="#2a4a9a", LIGHT="#8aa8e0", MARK="#14204a", EYE="#3a8ae8", CLOTH="#3a5ab0", TRIM="#f0e8d4",
                  pattern="solid", extra=dict(club="#6a7284", club_dark="#3a4050")),

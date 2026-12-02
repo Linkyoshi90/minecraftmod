@@ -74,7 +74,7 @@ SPECIES = {
     # blanket and harness hung with tassels and bells
     "ceibler_centaur": dict(
         build="slim", outfit=dict(top=["halter", "capelet"], extras=["armlets"], colors=dict(cloth2="#2a48b0")),
-        hair="flowing", bangs="wispy", tail=(2.5, 4, 1.5), horns=True, fleece=True, blanket=True, bells=True,
+        hair="bun", bangs="wispy", tail=(2.5, 4, 1.5), horns=True, fleece=True, blanket=True, bells=True,
         pal=dict(SKIN=skin("fair"), HAIR="#e8f0fc", FUR="#c8d8f4", LIGHT="#f4f8ff", MARK="#2a48b0", EYE="#2a3a9a", CLOTH="#2a48b0", TRIM="#e8f0fc",
                  pattern="diamonds", pattern_scale=2.4, extra=dict(horn="#3a5ac8", bell="#e8f0fc", blanket="#2a48b0", blanket2="#f4f8ff", blanket3="#5ac8f0")),
         variants={"rose": dict(FUR="#f4d8e4", HAIR="#fff4f8", MARK="#c84a7a", CLOTH="#c84a7a", EYE="#8a2a5a",

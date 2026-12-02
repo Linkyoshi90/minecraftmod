@@ -57,7 +57,7 @@ SPECIES = {
     # twenty-third wave: the titanoboa, the greatest snake that ever lived: huge, olive-brown with dark blotches, a cream belly
     "titanoboa_lamia": dict(
         build="strong", outfit=dict(top=["sports"], extras=["armlets"], colors=dict(cloth2="#5a4a2a")),
-        thick=1.45, hair="flowing", bangs="parted",
+        thick=1.45, hair="ponytail", bangs="parted",
         pal=dict(SKIN=skin("fair"), HAIR="#4a3a1e", FUR="#9a8a4a", LIGHT="#f0e4b8", MARK="#3a2e14", EYE="#c89a2a", CLOTH="#5a4a2a", TRIM="#e8d8a0",
                  pattern="blotches", facemark="scales"),
         variants={"green": dict(HAIR="#2a4a1e", FUR="#6a8a3a", MARK="#1e3010", CLOTH="#3a4a1e", EYE="#d8b030"),

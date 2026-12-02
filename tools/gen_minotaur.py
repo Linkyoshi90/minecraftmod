@@ -106,7 +106,7 @@ SPECIES = {
     "dustbison_minotaur": dict(
         build="petite", outfit=dict(top=["bandeau", "mantle"], bottom="loincloth", extras=["bell_collar"], colors=dict(cloth2="#e8d0a8")),
         hair="mane", bangs="messy", ears="cow", legs="hoof", foot="hoof", horns="bull", tail=COW_TAIL, tail_look="tuft", tail_rest=TAIL_REST,
-        male=dict(hair="wavy", horns="bull", outfit=dict(top=["vest"], bottom="shorts", extras=["scarf", "belt"])),
+        male=dict(hair="pixie", horns="bull", outfit=dict(top=["vest"], bottom="shorts", extras=["scarf", "belt"])),
         pal=dict(SKIN=skin("fair"), HAIR="#3a5ac8", FUR="#4a6ad8", LIGHT="#f0dcb8", MARK="#e8b878", EYE="#2a5ab0", CLOTH="#3a5ac8", TRIM="#e8c070",
                  INNER="#c8a8b8", pattern="spots", extra=dict(horn="#c8ccd4", hoof="#1e2a5a")),
         variants={"plains": dict(FUR="#5a3e28", HAIR="#3a2618", LIGHT="#c8a880", MARK="#8a6a4a", EYE="#2a1a10", CLOTH="#a87a4a", extra=dict(horn="#2a2420", hoof="#1e1a18")),
