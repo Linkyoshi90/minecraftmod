@@ -118,7 +118,7 @@ SPECIES = {
     # twenty-ninth wave: the zoglintaur, a rotting hoglin taur: raw pink-grey hide, bone showing, great tusks
     "zoglintaur_centaur": dict(
         build="strong", outfit=dict(top=["bandeau"], bottom="shorts", colors=dict(cloth2="#3a2a2a")),
-        hair="shaggy", bangs="jagged", tail=(1.5, 5, 1.5), ears="round", tusks=True, grin=True,
+        hair="mane", bangs="messy", tail=(1.5, 5, 1.5), ears="round", tusks=True, grin=True,
         pal=dict(SKIN=skin("#c8a8a0"), HAIR="#5a3a3e", FUR="#b87a78", LIGHT="#e0b0a8", MARK="#6a3a42", EYE="#e8302a", CLOTH="#3a2a2a", TRIM="#e0d8c0",
                  pattern="solid", extra=dict(tusk="#e8e0c8", tusk_band="#5a3a3e", wool="#5a3a3e")),
         variants={"ashen": dict(HAIR="#3a3a40", FUR="#8a8488", LIGHT="#c0b8b8", MARK="#4a464c", extra=dict(tusk="#e8e0c8", tusk_band="#3a3a40", wool="#3a3a40")),

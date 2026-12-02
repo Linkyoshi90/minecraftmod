@@ -44,7 +44,7 @@ SPECIES = {
     # long dark hair, red eyes, and her own black blade in her hand, its edge glowing faintly. Found as a sword in old places.
     "cursed_blade_undead": dict(
         build="slim", outfit=dict(top=["corset", "capelet"], bottom="shorts", extras=["belt", "bracers"], colors=dict(cloth2="#2a1e30", leather="#1e161e")),
-        hair="hime", bangs="blunt", ears=None, legs="bare", foot="shoe", cblade=True, glow=["cb_edge"],
+        hair="ponytail", bangs="jagged", ears=None, legs="bare", foot="shoe", cblade=True, glow=["cb_edge"],
         pal=dict(SKIN="#c8bccc", HAIR="#1a141e", FUR="#c8bccc", LIGHT="#ece4f0", MARK="#5a3a6a", EYE="#e82a4a", CLOTH="#241a2a", TRIM="#8a5aa8",
                  extra=dict(boot="#140e16", blade="#1e1a22", edge="#c84af0", hilt="#5a3a6a")),
         variants={"crimson": dict(TRIM="#c82a3a", extra=dict(boot="#140e16", blade="#1e1a22", edge="#f03a4a", hilt="#7a1e2a", cloth2="#3a141a")),

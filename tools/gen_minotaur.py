@@ -25,7 +25,7 @@ SPECIES = {
     "rhino_minotaur": dict(
         build="strong", outfit=dict(top=["sports"], bottom="shorts", extras=["belt", "bracers"], colors=dict(leather="#5a4a3a")),
         hair="bob", bangs="blunt", ears="round", legs="hoof", foot="hoof", horns="rhino", tail=COW_TAIL, tail_look="tuft", tail_rest=TAIL_REST,
-        male=dict(hair="pixie", outfit=dict(top=["harness"], bottom="shorts", extras=["belt", "bracers"], colors=dict(leather="#5a4a3a"))),
+        male=dict(hair="braid", outfit=dict(top=["harness"], bottom="shorts", extras=["belt", "bracers"], colors=dict(leather="#5a4a3a"))),
         pal=dict(SKIN=skin("tan"), HAIR="#3a3a40", FUR="#7a7a80", LIGHT="#a8a8ac", MARK="#4a4a50", EYE="#2a2018", CLOTH="#a87a3a", TRIM="#e8e0d0",
                  INNER="#a88a8a", extra=dict(horn="#d8d0c0", hoof="#3a3634")),
         variants={"white": dict(FUR="#b8b4ac", HAIR="#7a766e"), "black": dict(FUR="#3a3a3e", HAIR="#1e1e22"),
@@ -165,7 +165,7 @@ SPECIES = {
     "aurochs_minotaur": dict(
         build="strong", outfit=dict(top=["sarashi"], bottom="loincloth", extras=["arm_wraps", "belt"]),
         hair="ponytail", bangs="parted", ears="cow", legs="hoof", foot="hoof", horns="bull_big", tail=COW_TAIL, tail_look="tuft", tail_rest=TAIL_REST,
-        male=dict(hair="bun", outfit=dict(top=["harness"], bottom="loincloth", extras=["arm_wraps"])),
+        male=dict(hair="mane", outfit=dict(top=["harness"], bottom="loincloth", extras=["arm_wraps"])),
         pal=dict(SKIN=skin("peach"), HAIR="#1a1614", FUR="#1e1a18", LIGHT="#c8b8a0", MARK="#0e0c0a", EYE="#3a2a1a", CLOTH="#d8cfbc", TRIM="#a88a5a",
                  INNER="#a88a7a", pattern="solid", extra=dict(horn="#f0e6d0", horn_tip="#2a2420", hoof="#1a1614")),
         variants={"red": dict(FUR="#6a2e1a", HAIR="#4a1e10", LIGHT="#c8987a"),
@@ -175,7 +175,7 @@ SPECIES = {
     "water_buffalo_minotaur": dict(
         build="athletic", outfit=dict(top=["bandeau"], bottom="sarong", extras=["satchel"], colors=dict(cloth2="#3a7a6a")),
         hair="sidetail", bangs="wispy", ears="cow", legs="hoof", foot="hoof", horns="buffalo", tail=COW_TAIL, tail_look="tuft", tail_rest=TAIL_REST,
-        male=dict(hair="pixie", outfit=dict(top=["sarashi"], bottom="hakama", extras=["satchel"], colors=dict(cloth2="#3a7a6a"))),
+        male=dict(hair="flowing", outfit=dict(top=["sarashi"], bottom="hakama", extras=["satchel"], colors=dict(cloth2="#3a7a6a"))),
         pal=dict(SKIN=skin("tan"), HAIR="#2a2a2e", FUR="#4a4a50", LIGHT="#8a8a90", MARK="#2a2a2e", EYE="#2a2018", CLOTH="#e8b040", TRIM="#c87a2a",
                  INNER="#a88a8a", extra=dict(horn="#3a3632", hoof="#2a2624")),
         variants={"black": dict(FUR="#1e1e22", HAIR="#141418", LIGHT="#4a4a50"),

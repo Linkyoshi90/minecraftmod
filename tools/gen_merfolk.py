@@ -37,7 +37,7 @@ SPECIES = {
     # thirty-seventh wave: the electric eel: long and dark, a yellow line down her and the glow of what's coming
     "eel_mermaid": dict(
         build="slim", outfit=dict(top=["sports"], colors=dict()),
-        ears="fin", hair="flowing", bangs="wispy", fluke=(.5, 4, 4.5), glow=["fluke"],
+        ears="fin", hair="pixie", bangs="jagged", fluke=(.5, 4, 4.5), glow=["fluke"],
         pal=dict(SKIN=skin("pale"), HAIR="#1e2a2a", FUR="#2a3a3a", LIGHT="#f0e04a", MARK="#f0e04a", EYE="#f0e04a", CLOTH="#1e2a2a", TRIM="#f0e04a",
                  pattern="bars"),
         variants={"moray": dict(FUR="#6a5a2a", HAIR="#3a3014", MARK="#c8b050"), "blue": dict(FUR="#1e3a6a", HAIR="#14243e", MARK="#5ac0f0", LIGHT="#5ac0f0", EYE="#5ac0f0"),
@@ -45,7 +45,7 @@ SPECIES = {
     # thirty-sixth wave: the Lorelei of the Rhine: long gold hair, a green tail, a comb, a song
     "lorelei_mermaid": dict(
         build="curvy", outfit=dict(top=["bandeau"], extras=["pearls"]),
-        ears=None, hair="flowing", bangs="parted", fluke=(.5, 6, 5), long_fins=True,
+        ears=None, hair="braid", bangs="parted", fluke=(.5, 6, 5), long_fins=True,
         pal=dict(SKIN=skin("fair"), HAIR="#e8c860", FUR="#3a8a6a", LIGHT="#c8e8c8", MARK="#1e5a44", EYE="#3a8ac8", CLOTH="#e8e4dc", TRIM="#e8c860",
                  pattern="solid"),
         variants={"silver": dict(HAIR="#d8dce4", FUR="#6a7a9a"), "red": dict(HAIR="#a83a2a", FUR="#2a6a7a"),
@@ -192,7 +192,7 @@ SPECIES = {
     # seventeenth wave: the sawfin, a sawfish girl in blue barding with a fleur-de-lis shield, her saw of a snout out in front
     "sawfin_mermaid": dict(
         build="athletic", outfit=dict(top=["bandeau", "harness"], extras=["pauldron", "belt"], colors=dict(leather="#3a5ab0")),
-        ears="fin", hair="shaggy", bangs="swept", fluke=(.75, 7, 5), dorsal=(.75, 5, 4), saw=True,
+        ears="fin", hair="ponytail", bangs="jagged", fluke=(.75, 7, 5), dorsal=(.75, 5, 4), saw=True,
         pal=dict(SKIN=skin("fair"), HAIR="#4a6ab8", FUR="#5a7ac8", LIGHT="#f0ece4", MARK="#2a4a9a", EYE="#2a4a9a", CLOTH="#3a5ab0", TRIM="#e8e8f0",
                  pattern="solid", extra=dict(belly_white=True, gills=True, saw="#f0ece4", shield="#3a5ab0", lily="#e8e8f0")),
         variants={"grey": dict(FUR="#7a8490", HAIR="#5a6470", MARK="#3a424c", CLOTH="#2a3a4a",
@@ -317,7 +317,7 @@ SPECIES = {
     # fifteenth wave: the reeffin, a blue reef mermaid crowned with branching coral, long trailing fins
     "reeffin_mermaid": dict(
         build="slim", outfit=dict(top=["halter"], extras=["pearls", "armlets"], colors=dict(cloth2="#e86a5a")),
-        ears="fin", hair="flowing", bangs="wispy", fluke=(.5, 6.5, 5.5), long_fins=True, scales=True, coral=True,
+        ears="fin", hair="sidetail", bangs="swept", fluke=(.5, 6.5, 5.5), long_fins=True, scales=True, coral=True,
         pal=dict(SKIN=skin("#8ab0e0"), HAIR="#2a5ab8", FUR="#3a7ad8", LIGHT="#c8e0f8", MARK="#1e3a8a", EYE="#f8d040", CLOTH="#f07a6a", TRIM="#f8d8a0",
                  pattern="solid", extra=dict(coral="#f86a7a", coral_tip="#f8c8a0")),
         variants={"pink": dict(HAIR="#e86a9a", FUR="#f08ab0", LIGHT="#fcd8e8", MARK="#a83a6a", CLOTH="#3ab8c0", extra=dict(coral="#f8a040", coral_tip="#f8e0a0")),
@@ -380,7 +380,7 @@ SPECIES = {
     # ninth wave: the siren, a scaled tail with long trailing fins, fin ears and flowing hair
     "siren_mermaid": dict(
         build="curvy", outfit=dict(top=["halter"], extras=["pearls", "armlets"], colors=dict(cloth2="#2a6a7a")),
-        ears="fin", hair="flowing", bangs="wispy", fluke=(.5, 6.5, 5.5), long_fins=True, scales=True, size=1.05,
+        ears="fin", hair="drills", bangs="parted", fluke=(.5, 6.5, 5.5), long_fins=True, scales=True, size=1.05,
         pal=dict(SKIN=skin("pale"), HAIR="#3ab8b0", FUR="#2a9a98", LIGHT="#b8f0e8", MARK="#1a6a70", EYE="#e8d040", CLOTH="#e8f4f0", TRIM="#e8d8a0",
                  pattern="solid"),
         variants={"pearl": dict(HAIR="#f4f4f8", FUR="#d8dce4", LIGHT="#ffffff", MARK="#a8b0c0", EYE="#8a6ad8", CLOTH="#c8a8e8"),
