@@ -587,8 +587,20 @@ public abstract class AbstractHarpy extends PathfinderMob implements GeoEntity, 
         this.livened = true;
         for (var g : this.goalSelector.getAvailableGoals()) if (g.getGoal() instanceof net.minecraft.world.entity.ai.goal.RandomStrollGoal) return;
         this.goalSelector.addGoal(1, new net.minecraft.world.entity.ai.goal.PanicGoal(this, 1.25));
-        this.goalSelector.addGoal(8, this.canFly() ? new net.minecraft.world.entity.ai.goal.WaterAvoidingRandomFlyingGoal(this, 1.0)
-                : new net.minecraft.world.entity.ai.goal.WaterAvoidingRandomStrollGoal(this, 0.9));
+        if (this.floatsOnWater()) {
+            // the vanilla wander heads for land whenever she is in water: afloat, a water bird lets it start only now and then,
+            // so she floats a while (entity/ai/PaddleGoal drifts her about) before flying off
+            this.goalSelector.addGoal(8, new net.minecraft.world.entity.ai.goal.WaterAvoidingRandomFlyingGoal(this, 1.0) {
+                @Override
+                public boolean canUse() {
+                    if (AbstractHarpy.this.isInWater() && AbstractHarpy.this.getRandom().nextInt(12) != 0) return false;
+                    return super.canUse();
+                }
+            });
+        } else {
+            this.goalSelector.addGoal(8, this.canFly() ? new net.minecraft.world.entity.ai.goal.WaterAvoidingRandomFlyingGoal(this, 1.0)
+                    : new net.minecraft.world.entity.ai.goal.WaterAvoidingRandomStrollGoal(this, 0.9));
+        }
         this.goalSelector.addGoal(9, new net.minecraft.world.entity.ai.goal.LookAtPlayerGoal(this, Player.class, 8.0F));
         this.goalSelector.addGoal(10, new net.minecraft.world.entity.ai.goal.RandomLookAroundGoal(this));
     }
