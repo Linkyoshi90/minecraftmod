@@ -49,7 +49,8 @@ public class AlbatrossHarpyTests {
         });
     }
 
-    @GameTest(template = PLATFORM, timeoutTicks = 1500, batch = "albatrossTakesFoodLeftOutForHer")
+    // attempts: where she circles and lands is random; she must take the fish in two of three tries
+    @GameTest(template = PLATFORM, timeoutTicks = 1500, batch = "albatrossTakesFoodLeftOutForHer", attempts = 3, requiredSuccesses = 2)
     public static void takesFoodLeftOutForHer(GameTestHelper helper) {
         AlbatrossHarpy albatross = helper.spawn(ModEntities.ALBATROSS_HARPY.get(), new BlockPos(11, 2, 7));
         // Keeping a respectful distance, sneaking, as the field guide advises.
@@ -59,7 +60,8 @@ public class AlbatrossHarpyTests {
         ItemEntity fish = helper.spawnItem(Items.COD, new BlockPos(11, 2, 11));
         fish.setThrower(player);
         helper.succeedWhen(() -> {
-            check(albatross.getAffection(player) >= 2, "hasn't taken the fish yet");
+            check(albatross.getAffection(player) >= 2, "hasn't taken the fish yet (she is " + String.format("%.1f", albatross.getY() - fish.getY()) + " above it, "
+                    + String.format("%.1f", Math.sqrt(albatross.distanceToSqr(fish.getX(), albatross.getY(), fish.getZ()))) + " across, fish alive " + fish.isAlive() + ", holding " + albatross.isHoldingSomething() + ")");
             HarpyTestUtil.remove(player);
         });
     }

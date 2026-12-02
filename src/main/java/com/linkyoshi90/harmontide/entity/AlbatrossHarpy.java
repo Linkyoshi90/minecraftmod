@@ -212,7 +212,8 @@ public class AlbatrossHarpy extends AbstractHarpy {
             if (beat == 8) h.playSound(ModSounds.ALBATROSS_AMBIENT.get(), 1.0F, 1.1F);
         }, null));
         this.goalSelector.addGoal(3, new SnatchGoal(this, 1.5, SnatchGoal.From.INVENTORY, 3600, 9000, p -> !this.isTrusting(p)));
-        this.goalSelector.addGoal(4, new SeekItemGoal(this, 1.2, 16.0));
+        // Soaring 12-20 blocks up, she still spots food left out in a clearing below and glides down for it.
+        this.goalSelector.addGoal(4, new SeekItemGoal(this, 1.2, 16.0, 24.0));
         this.goalSelector.addGoal(5, new com.linkyoshi90.harmontide.entity.ai.FollowBoatGoal(this, 5.0, 6.0));   // she follows ships, wide and high
         this.goalSelector.addGoal(6, new AlbatrossFlightGoal(this));
         this.goalSelector.addGoal(7, new LookAtPlayerGoal(this, Player.class, 16.0F));

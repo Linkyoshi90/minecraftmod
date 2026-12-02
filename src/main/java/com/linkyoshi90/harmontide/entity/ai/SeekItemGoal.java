@@ -13,13 +13,20 @@ public class SeekItemGoal extends Goal {
     private final AbstractHarpy harpy;
     private final double speed;
     private final double radius;
+    private final double reachUp;
     private ItemEntity target;
     private int ticks;
 
     public SeekItemGoal(AbstractHarpy harpy, double speed, double radius) {
+        this(harpy, speed, radius, 4.0);
+    }
+
+    /** reachUp: how far above or below her she still spots something (a soaring seabird eyes the ground far below). */
+    public SeekItemGoal(AbstractHarpy harpy, double speed, double radius, double reachUp) {
         this.harpy = harpy;
         this.speed = speed;
         this.radius = radius;
+        this.reachUp = reachUp;
         this.setFlags(EnumSet.of(Flag.MOVE));
     }
 
@@ -31,7 +38,7 @@ public class SeekItemGoal extends Goal {
     public boolean canUse() {
         if (this.harpy.isHoldingSomething() || this.harpy.getRandom().nextInt(reducedTickDelay(10)) != 0) return false;
         if (!EventHooks.canEntityGrief(this.harpy.level(), this.harpy)) return false; // vanilla item pickup obeys mobGriefing too
-        this.target = this.harpy.level().getEntitiesOfClass(ItemEntity.class, this.harpy.getBoundingBox().inflate(this.radius, 4, this.radius), this::isWanted)
+        this.target = this.harpy.level().getEntitiesOfClass(ItemEntity.class, this.harpy.getBoundingBox().inflate(this.radius, this.reachUp, this.radius), this::isWanted)
                 .stream().min(Comparator.comparingDouble(this.harpy::distanceToSqr)).orElse(null);
         return this.target != null;
     }

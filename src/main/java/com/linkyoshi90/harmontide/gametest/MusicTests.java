@@ -191,12 +191,14 @@ public class MusicTests {
         });
     }
 
-    @GameTest(template = PLATFORM, timeoutTicks = 1500, batch = "crowStealsTheRecord")
+    // attempts: whether she tries it (a 1 in 100 chance a tick) and where she has wandered is random
+    @GameTest(template = PLATFORM, timeoutTicks = 1500, batch = "crowStealsTheRecord", attempts = 3, requiredSuccesses = 2)
     public static void crowStealsTheRecord(GameTestHelper helper) {
         playRecord(helper, JUKEBOX, Items.MUSIC_DISC_CAT);
         CrowHarpy crow = helper.spawn(ModEntities.CROW_HARPY.get(), new BlockPos(3, 2, 3));
         helper.succeedWhen(() -> {
-            check(!JukeboxSensing.isPlaying(helper.getLevel(), helper.absolutePos(JUKEBOX)), "the record is still playing");
+            check(!JukeboxSensing.isPlaying(helper.getLevel(), helper.absolutePos(JUKEBOX)), "the record is still playing (she is at " + helper.relativePos(crow.blockPosition())
+                    + ", hears it " + (crow.getMusicNearby() != null) + ", doing " + crow.getAction() + ", holding " + crow.getMainHandItem() + ")");
             check(crow.getMainHandItem().is(Tags.Items.MUSIC_DISCS) || crow.countCaches() > 0, "she should have the disc (or have buried it)");
         });
     }

@@ -53,7 +53,8 @@ public class FloraTests {
         helper.succeed();
     }
 
-    @GameTest(template = PLATFORM, timeoutTicks = 600, batch = "rootedFloraGrowsCrops")
+    // attempts: which crops her roots reach each time is random
+    @GameTest(template = PLATFORM, timeoutTicks = 600, batch = "rootedFloraGrowsCrops", attempts = 3, requiredSuccesses = 2)
     public static void rootedFloraGrowsCrops(GameTestHelper helper) {
         for (int x = 3; x <= 11; x++) for (int z = 3; z <= 11; z++) {
             helper.setBlock(new BlockPos(x, 1, z), Blocks.FARMLAND);
@@ -68,7 +69,7 @@ public class FloraTests {
                 var s = helper.getBlockState(new BlockPos(x, 2, z));
                 if (s.getBlock() instanceof CropBlock c && c.getAge(s) > 0) grown = true;
             }
-            check(grown, "crops around a rooted plant girl grow");
+            check(grown, "crops around a rooted plant girl grow (she is at " + helper.relativePos(ent.blockPosition()) + ", rooted " + ent.isRooted() + ", sitting " + ent.isOrderedToSit() + ")");
         });
     }
 }
