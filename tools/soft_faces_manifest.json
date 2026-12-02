@@ -34,7 +34,7 @@
   "argentinosaurus_lizardfolk": "51f0c65739b44703b6102da230c6b5a5",
   "argentowlis_harpy": "111cf8235e50017b3f69dec4651c36c1",
   "argentowlis_harpy_hatchling": "47f81b77b1cae2b13e22e6aaf9eaf54c",
-  "ark_seraphim_centaur": "27bfdf3038994d8d75abcbdfb561f4b1",
+  "ark_seraphim_centaur": "8a87dd629ea7c2e87f7d14800bd52ac0",
   "armadillo_armoured": "2277a1101d997de4705908f68236b183",
   "aurochs_minotaur": "91170f2e6897c9953ccc2ae737fa92e2",
   "aurochs_minotaur_male": "56bf23986bb2a8137c2248ee7068a43f",
@@ -74,8 +74,8 @@
   "box_turtle_lizardfolk": "5a414be6373e6728978d1c98cb786904",
   "brasshorn_minotaur": "3e8bcf1d076ca887569fbab2fc13dfda",
   "brasshorn_minotaur_male": "0364fbfa0b8b71fcf16849c092c91a3a",
-  "bronzejaw_minotaur": "83f20c5e7bbc70bd1372766234f68568",
-  "bronzejaw_minotaur_male": "6b196daec7df289bb9509075eadf69eb",
+  "bronzejaw_minotaur": "54be4991e885437626406ab83d6cb5b6",
+  "bronzejaw_minotaur_male": "0318bbe7e02435554e1e8397c1e481b6",
   "brownie_elf": "a8634025e90016ea49b3e631ccf2f4d4",
   "bullfrog": "c395a9eb4de0ee7f0a28c45f01f60dde",
   "bullfrog_froglet": "055dc4cc0a138df9e047338cfb7d061d",
@@ -95,9 +95,9 @@
   "cassowrath_harpy": "741a3be5401364078e3d81292dd59de2",
   "cassowrath_harpy_hatchling": "460995d8ff636ba48e695763ce882321",
   "cattle_minotaur": "b62f2d58ec8f7b9f91b4d0aef09b91b5",
-  "cattle_minotaur_male": "569ebb9f39688f5d9828b4d7f4897240",
+  "cattle_minotaur_male": "0979a226da6ff94e980223d2192851d7",
   "cave_bat": "bd6dec14c7d3a8225ae7bf416cbdd94b",
-  "cave_gekko_lizardfolk": "e58f9b923d28fde46da1069cb5088c9d",
+  "cave_gekko_lizardfolk": "b5ff788e6d9e7318833aaef9d4c72620",
   "cave_spider_arachne": "9dd6c1d01c6703a41850377d6e70e4c0",
   "ceibler_centaur": "9190b49077d901d34c4728cb84457468",
   "censer_lion_nekomata": "c9714d6c670b81dba3b0c616dc025250",
@@ -157,7 +157,7 @@
   "dragonfly_bug": "b9a7b547c6e2ae29346d396730d90185",
   "draugr_undead": "63e9314f58e4a58276619809fd1d51aa",
   "dromedary_centaur": "de077ad6538094bc1930e8220728fbb8",
-  "drowned_undead": "0acd4734828f56d6dc6fb59a6566ba56",
+  "drowned_undead": "d9b975bb80185b0d7e02a6e0827b7508",
   "dryad_flora": "6854d8affce2b1f474c6a08a0fd93893",
   "duck_harpy": "eafb9653c3db0572bb8f3f4e79f1c9c7",
   "duck_harpy_hatchling": "97423b1b71a195766d4d65a061cbf0f0",
@@ -165,7 +165,7 @@
   "dullahan_undead": "505d345f8148dd4495a0b7b1fd6c50ed",
   "dunefennec_kitsune": "a8534af5bca4bd7ea62ce00c8dd4269a",
   "dustbison_minotaur": "ffd7d1af4bbbb569314055562fe9c07e",
-  "dustbison_minotaur_male": "55c52e333c2e86cff03f833f2ad883d0",
+  "dustbison_minotaur_male": "60784c0c9b57a8cbcbe2286c586d6bff",
   "dwarf_elf": "ebb2769db86a38954f86c531407356e3",
   "easter_jackalope": "8a001482f00b28c51caa15b1de8a46db",
   "echidna_lamia": "41829492ef8c4314e1e4d2bcdff14c12",
@@ -189,7 +189,7 @@
   "fire_bellied_toad": "d02efe04e37c3d22f81a7cc5a110403d",
   "fire_bellied_toad_froglet": "d36842a8c078174bbcbd8a98eba9186c",
   "fire_giant_devil": "b1119907d368c479f4448a1c754a9e37",
-  "firefly_bug": "489fd68446af2ef925f7ff51b7173d96",
+  "firefly_bug": "328000a27417a1d4025d60f97484382b",
   "firesprite_devil": "6257229d4cfe655431bb8622fb04ac4b",
   "fishman_mermaid": "0cc55aacbfdeb643c62450ff350b4422",
   "flamingo_harpy": "622d1671ae761ea118b3cbca2ebe3dbc",
@@ -233,7 +233,7 @@
   "halberelk_centaur": "6d99ee17d39c2ad17586f7ce771da866",
   "hellhound_canid": "2a0c8a4da3b6efb414ba10de296e4839",
   "hermit_crab_crustacean": "27b8b465c6a7c653dd6f0f0213336482",
-  "high_elf": "be306c75fa5350752aacafed59f98364",
+  "high_elf": "954465396004993d642cb385e27d731b",
   "highland_minotaur": "21f5fee66ade09ff82a9bf37f18db5c2",
   "highland_minotaur_male": "0417938a1a29eb0c07231b53db4efa7c",
   "hippo_minotaur": "b8086ca5fda4361e1620d6d54814a6d3",
@@ -390,11 +390,11 @@
   "ostrich_harpy_hatchling": "053fe03c7f02cb8d8731c55ecdaa4dee",
   "owl_harpy": "da6fe5084ce0a9e0aa04e9eb592196e6",
   "owl_harpy_hatchling": "4ba21715f709fba27d1f8cab4e57d233",
-  "palmyr_centaur": "b7008a2267216440b9789d92b6f6de75",
+  "palmyr_centaur": "431f97d012cdbb77e9347d4ed49c3e6d",
   "panda_canid": "ea58c1ce65047bc5d8efe27f15f77311",
   "pangolin_armoured": "b5336de6aaa28b9d724815eb7f940d77",
   "papillon_bug": "0bb88e9829f83761f9eb8a87316210f6",
-  "papillon_larva_bug": "2c77682ec1f92481fc62181c2b748f79",
+  "papillon_larva_bug": "7f3266fd8cf36b52ab0cd70594769760",
   "pazuzu_devil": "3aa9f399142402ce3285d2194cdd9ae6",
   "peacock_spider_arachne": "836db72bdbc577681cb44491ce47aab9",
   "peaflare_harpy": "39608f08b9f20b22db515e07e9bc470c",
@@ -410,7 +410,7 @@
   "phoenix_harpy_hatchling": "79bd0e9f6220d23728c7b9ef00963f06",
   "piglette_armoured": "b7e3043bf8e71806f1fdd5d4fd58e905",
   "pineskrell_rodent": "064eeabbbf62f0ffa3eaaeb7609e5e0d",
-  "piranha_mermaid": "bc11892deb8031d905b9d47d3819d77a",
+  "piranha_mermaid": "72f327d7864df47a46994ec8e632ce22",
   "pixi_bug": "70271dbc4e5d41b85cc7419c938364b3",
   "platypus_mermaid": "6e789deac50b3e388a05ed284af84ae1",
   "poison_dart_frog": "296b4092d988dc59846a6b3489c81d86",
@@ -447,8 +447,8 @@
   "rheintalensis_canid": "aee30e0d36e83c3cdd54b6ff643a4949",
   "rhino_minotaur": "df9535e640636bf41bfcba69763fba49",
   "rhino_minotaur_male": "0e5cb160935f01e05ec0cc62b3680985",
-  "rhiwool_minotaur": "54482d8e89b29ba0857ee3372e34d4ba",
-  "rhiwool_minotaur_male": "14b9e4246c1f7d34a98f7c4f05546597",
+  "rhiwool_minotaur": "62098ee7399ce8d99b7f0ff6f6ecb0a1",
+  "rhiwool_minotaur_male": "0c6f75c87adb16069a51a79474b2ed55",
   "riflebird_harpy": "78e4d9e418190d60ed34d4221f325a07",
   "riflebird_harpy_hatchling": "6165e45e7d58975d8ae271b23d4d787a",
   "riverdillo_armoured": "48be94ae23d665cd6c6f843108bd441d",
@@ -493,8 +493,8 @@
   "silkcoon_rodent": "4650b2188cc5fbbb2fb5b9d7107d9e89",
   "siren_mermaid": "7bf5903c88dc6e327e58a4d7f457a13e",
   "skeleton_undead": "cbb6fc0c4217ae85519f2008a541eb7e",
-  "skjoldram_minotaur": "3f810fa1143425ecb1f990fdb6725feb",
-  "skjoldram_minotaur_male": "5d059a5a7e8d5bbd70f6f49c35342d5f",
+  "skjoldram_minotaur": "e184c09a81149f20f33ed9812b2d67ff",
+  "skjoldram_minotaur_male": "a6f4f3600374d45b4d4403c34c81fdd9",
   "skunk_rodent": "bbd1379ad94dba6388a680ccff027fa9",
   "skycrow_harpy": "6128a4f968fe650331339059051c8ae8",
   "skycrow_harpy_hatchling": "f586ad01dfb92890bb59f691c2cf3921",
@@ -558,7 +558,7 @@
   "tsuchinoko_lamia": "5bea40f36303b7732cdd8d471b907454",
   "turquoise_serpent_lamia": "828d5b289b2c2804b061902baf2634e5",
   "turtfolk_lizardfolk": "fcbd3313fb91c30f61c1a5dff5fb061a",
-  "turtle_lizardfolk": "beb415cc917d8f1ed14655e329970624",
+  "turtle_lizardfolk": "a2e6fb83e228fffc41cb70f3496827aa",
   "turtworld_lizardfolk": "65b012fb5e9dffab3c177cfddfce7e54",
   "tuskin_minotaur": "9b04e64e34fa62cffc0e69d49aeb5dc5",
   "tuskin_minotaur_male": "d15c6fef6f93c4748f22667a69eb087a",
@@ -595,7 +595,7 @@
   "wyvern_dragon": "550ac964c1e56dc9095dc90498d5c81e",
   "xiangliu_lamia": "d51165bf2d99cb0cf0cdbc353977b0d8",
   "yak_minotaur": "1c03268d20d713dbd71364adec4a8499",
-  "yak_minotaur_male": "c364e0268cf31fd07bc7d0cacf3eefe0",
+  "yak_minotaur_male": "384962328f3f93faccfdd6308ec8e878",
   "yatagarasu_harpy": "f49ca72c1dee57abc4876da55e40119f",
   "yatagarasu_harpy_hatchling": "eff3a62adb5bf45f5cb9c29595862c60",
   "yeti_canid": "7d9af74ac11c2011a3fe310dc0e71725",
@@ -6381,7 +6381,7 @@
    {
     "lids": [
      [
-      87,
+      156,
       150,
       26,
       14,
@@ -6394,8 +6394,8 @@
      "cap": {
       "down": {
        "uv": [
-        5,
-        214
+        53,
+        219
        ],
        "uv_size": [
         1,
@@ -13320,7 +13320,7 @@
    {
     "lids": [
      [
-      142,
+      282,
       98,
       26,
       14,
@@ -13333,8 +13333,8 @@
      "cap": {
       "down": {
        "uv": [
-        273,
-        158
+        130,
+        171
        ],
        "uv_size": [
         1,
@@ -13508,7 +13508,7 @@
      "cap": {
       "down": {
        "uv": [
-        416,
+        452,
         159
        ],
        "uv_size": [
@@ -17115,8 +17115,8 @@
    {
     "lids": [
      [
-      0,
-      156,
+      84,
+      98,
       26,
       14,
       3,
@@ -17128,8 +17128,8 @@
      "cap": {
       "down": {
        "uv": [
-        194,
-        252
+        453,
+        152
        ],
        "uv_size": [
         1,
@@ -17138,8 +17138,8 @@
       },
       "east": {
        "uv": [
-        0,
-        98
+        476,
+        0
        ],
        "uv_size": [
         32,
@@ -17148,8 +17148,8 @@
       },
       "north": {
        "uv": [
-        165,
-        65
+        410,
+        0
        ],
        "uv_size": [
         32,
@@ -17158,8 +17158,8 @@
       },
       "south": {
        "uv": [
-        198,
-        65
+        443,
+        0
        ],
        "uv_size": [
         32,
@@ -17168,8 +17168,8 @@
       },
       "up": {
        "uv": [
-        66,
-        98
+        33,
+        65
        ],
        "uv_size": [
         32,
@@ -17178,8 +17178,8 @@
       },
       "west": {
        "uv": [
-        33,
-        98
+        0,
+        65
        ],
        "uv_size": [
         32,
@@ -17190,8 +17190,8 @@
      "head": {
       "down": {
        "uv": [
-        132,
-        65
+        377,
+        0
        ],
        "uv_size": [
         32,
@@ -17200,8 +17200,8 @@
       },
       "east": {
        "uv": [
-        33,
-        65
+        278,
+        0
        ],
        "uv_size": [
         32,
@@ -17220,8 +17220,8 @@
       },
       "south": {
        "uv": [
-        0,
-        65
+        245,
+        0
        ],
        "uv_size": [
         32,
@@ -17230,8 +17230,8 @@
       },
       "up": {
        "uv": [
-        99,
-        65
+        344,
+        0
        ],
        "uv_size": [
         32,
@@ -17240,8 +17240,8 @@
       },
       "west": {
        "uv": [
-        66,
-        65
+        311,
+        0
        ],
        "uv_size": [
         32,
@@ -28660,8 +28660,8 @@
      "cap": {
       "down": {
        "uv": [
-        169,
-        161
+        438,
+        164
        ],
        "uv_size": [
         1,
@@ -32540,7 +32540,7 @@
    {
     "lids": [
      [
-      95,
+      21,
       98,
       26,
       14,
@@ -32553,8 +32553,8 @@
      "cap": {
       "down": {
        "uv": [
-        288,
-        151
+        49,
+        159
        ],
        "uv_size": [
         1,
@@ -66637,7 +66637,7 @@
    {
     "lids": [
      [
-      135,
+      45,
       125,
       26,
       14,
@@ -66650,8 +66650,8 @@
      "cap": {
       "down": {
        "uv": [
-        442,
-        179
+        126,
+        178
        ],
        "uv_size": [
         1,
@@ -69893,7 +69893,7 @@
    {
     "lids": [
      [
-      165,
+      106,
       98,
       26,
       14,
@@ -69906,7 +69906,7 @@
      "cap": {
       "down": {
        "uv": [
-        344,
+        379,
         156
        ],
        "uv_size": [
@@ -76122,7 +76122,7 @@
    {
     "lids": [
      [
-      369,
+      370,
       98,
       26,
       14,
@@ -76135,8 +76135,8 @@
      "cap": {
       "down": {
        "uv": [
-        18,
-        174
+        511,
+        182
        ],
        "uv_size": [
         1,
@@ -76297,7 +76297,7 @@
    {
     "lids": [
      [
-      442,
+      234,
       98,
       26,
       14,
@@ -76310,7 +76310,7 @@
      "cap": {
       "down": {
        "uv": [
-        396,
+        409,
         180
        ],
        "uv_size": [
@@ -83918,7 +83918,7 @@
    {
     "lids": [
      [
-      333,
+      246,
       98,
       26,
       14,
@@ -83931,8 +83931,8 @@
      "cap": {
       "down": {
        "uv": [
-        138,
-        176
+        64,
+        175
        ],
        "uv_size": [
         1,
@@ -84106,7 +84106,7 @@
      "cap": {
       "down": {
        "uv": [
-        269,
+        297,
         178
        ],
        "uv_size": [
@@ -101289,8 +101289,8 @@
    {
     "lids": [
      [
-      0,
-      119,
+      348,
+      98,
       26,
       14,
       3,
@@ -101302,7 +101302,7 @@
      "cap": {
       "down": {
        "uv": [
-        266,
+        318,
         178
        ],
        "uv_size": [
@@ -101312,7 +101312,7 @@
       },
       "east": {
        "uv": [
-        0,
+        66,
         65
        ],
        "uv_size": [
@@ -101322,8 +101322,8 @@
       },
       "north": {
        "uv": [
-        420,
-        0
+        0,
+        65
        ],
        "uv_size": [
         32,
@@ -101332,8 +101332,8 @@
       },
       "south": {
        "uv": [
-        453,
-        0
+        33,
+        65
        ],
        "uv_size": [
         32,
@@ -101342,7 +101342,7 @@
       },
       "up": {
        "uv": [
-        66,
+        132,
         65
        ],
        "uv_size": [
@@ -101352,7 +101352,7 @@
       },
       "west": {
        "uv": [
-        33,
+        99,
         65
        ],
        "uv_size": [
@@ -101364,7 +101364,7 @@
      "head": {
       "down": {
        "uv": [
-        387,
+        479,
         0
        ],
        "uv_size": [
@@ -101374,7 +101374,7 @@
       },
       "east": {
        "uv": [
-        288,
+        380,
         0
        ],
        "uv_size": [
@@ -101384,7 +101384,7 @@
       },
       "north": {
        "uv": [
-        222,
+        314,
         0
        ],
        "uv_size": [
@@ -101394,7 +101394,7 @@
       },
       "south": {
        "uv": [
-        255,
+        347,
         0
        ],
        "uv_size": [
@@ -101404,7 +101404,7 @@
       },
       "up": {
        "uv": [
-        354,
+        446,
         0
        ],
        "uv_size": [
@@ -101414,7 +101414,7 @@
       },
       "west": {
        "uv": [
-        321,
+        413,
         0
        ],
        "uv_size": [
@@ -101452,7 +101452,7 @@
      ]
     ],
     "rect": [
-     222,
+     314,
      0,
      32,
      32
@@ -103542,11 +103542,11 @@
   "src/main/resources/assets/harmontide/textures/entity/argentowlis_harpy_snow.png": "f570f35c189b4738d71a11404d7d43e4",
   "src/main/resources/assets/harmontide/textures/entity/argentowlis_harpy_sooty.png": "dbd02ca73056204c8bbe97b351377539",
   "src/main/resources/assets/harmontide/textures/entity/argentowlis_harpy_tawny.png": "852aef97e32e2e8f16148779a39e1523",
-  "src/main/resources/assets/harmontide/textures/entity/ark_seraphim_centaur.png": "8216fbb34517c0e05794a764dbba3c6a",
-  "src/main/resources/assets/harmontide/textures/entity/ark_seraphim_centaur_gold.png": "cfdbfa29523586cc6721e78c67819993",
-  "src/main/resources/assets/harmontide/textures/entity/ark_seraphim_centaur_rose.png": "140489d015a392aedd43d345522105d3",
-  "src/main/resources/assets/harmontide/textures/entity/ark_seraphim_centaur_void.png": "59752fbecf56909b0bc50fe106035fe1",
-  "src/main/resources/assets/harmontide/textures/entity/ark_seraphim_centaur_white.png": "64f8e913ae4b81a4271ef8126c04783c",
+  "src/main/resources/assets/harmontide/textures/entity/ark_seraphim_centaur.png": "5cb0b5fa4fd4d084d79c26e332ca4d0a",
+  "src/main/resources/assets/harmontide/textures/entity/ark_seraphim_centaur_gold.png": "e49203b9f24082c145ed6a7549bdadfe",
+  "src/main/resources/assets/harmontide/textures/entity/ark_seraphim_centaur_rose.png": "b3f8044b5428b53ae7e6a99d02e2916c",
+  "src/main/resources/assets/harmontide/textures/entity/ark_seraphim_centaur_void.png": "33723b5ce44325288c2b4e96f731c460",
+  "src/main/resources/assets/harmontide/textures/entity/ark_seraphim_centaur_white.png": "21138bed5dee360f111ba80b62951a2c",
   "src/main/resources/assets/harmontide/textures/entity/armadillo_armoured.png": "211ccade921cbc3ff5d9ba1c9f8f307b",
   "src/main/resources/assets/harmontide/textures/entity/armadillo_armoured_giant.png": "80595c082a736a356833578028eca9c1",
   "src/main/resources/assets/harmontide/textures/entity/armadillo_armoured_pink_fairy.png": "d0dce7be5add11afe95675e09b6e4531",
@@ -103738,16 +103738,16 @@
   "src/main/resources/assets/harmontide/textures/entity/brasshorn_minotaur_male_wool.png": "a6d036aa6c4d0d07d6f0ab29ed6903b3",
   "src/main/resources/assets/harmontide/textures/entity/brasshorn_minotaur_white.png": "92219b76f82d46012f6e86b3aa83b276",
   "src/main/resources/assets/harmontide/textures/entity/brasshorn_minotaur_wool.png": "ce27e7ba2b95cd9ab7830b61f3f51fee",
-  "src/main/resources/assets/harmontide/textures/entity/bronzejaw_minotaur.png": "736a36307606ecbc0fccad3129652158",
-  "src/main/resources/assets/harmontide/textures/entity/bronzejaw_minotaur_black.png": "73e2540b40fba17fa1ee946e83397a46",
-  "src/main/resources/assets/harmontide/textures/entity/bronzejaw_minotaur_brown.png": "ae1f780b136ba3c0c7dba8f4da2d159e",
-  "src/main/resources/assets/harmontide/textures/entity/bronzejaw_minotaur_grey.png": "c063f913d77c4a12a1cf818f4677457b",
-  "src/main/resources/assets/harmontide/textures/entity/bronzejaw_minotaur_male.png": "9b18ddc819b998567dce351728860886",
-  "src/main/resources/assets/harmontide/textures/entity/bronzejaw_minotaur_male_black.png": "57871c0e394a400fd5eaa2e2ba6aa173",
-  "src/main/resources/assets/harmontide/textures/entity/bronzejaw_minotaur_male_brown.png": "f085e8a7172bc2078222e0d983c16545",
-  "src/main/resources/assets/harmontide/textures/entity/bronzejaw_minotaur_male_grey.png": "9aa106d0ba50f837bb5897b44042d0b1",
-  "src/main/resources/assets/harmontide/textures/entity/bronzejaw_minotaur_male_red.png": "1d5fc00fcfbc149a4b24e748bdb0f462",
-  "src/main/resources/assets/harmontide/textures/entity/bronzejaw_minotaur_red.png": "2774d46125d965fd152b6ea7a95cd7d2",
+  "src/main/resources/assets/harmontide/textures/entity/bronzejaw_minotaur.png": "f14000a65c7552f37463a1bebaa66540",
+  "src/main/resources/assets/harmontide/textures/entity/bronzejaw_minotaur_black.png": "f11502eb0e20d008fb7c8d7f55237f53",
+  "src/main/resources/assets/harmontide/textures/entity/bronzejaw_minotaur_brown.png": "e506d09933a2251bd5c31130d8eee8dc",
+  "src/main/resources/assets/harmontide/textures/entity/bronzejaw_minotaur_grey.png": "429098b721ad2517b1c7212a148366e7",
+  "src/main/resources/assets/harmontide/textures/entity/bronzejaw_minotaur_male.png": "477458384b064a17fd9d430be57dc5a3",
+  "src/main/resources/assets/harmontide/textures/entity/bronzejaw_minotaur_male_black.png": "aa2f0549ada6825f1af074395256bee7",
+  "src/main/resources/assets/harmontide/textures/entity/bronzejaw_minotaur_male_brown.png": "0af2aad2327a39e3c53036a898b00caa",
+  "src/main/resources/assets/harmontide/textures/entity/bronzejaw_minotaur_male_grey.png": "2d3ac4b4f3408db90badfe66dd1496b3",
+  "src/main/resources/assets/harmontide/textures/entity/bronzejaw_minotaur_male_red.png": "910126c32d08b8316ab0185a58036b4a",
+  "src/main/resources/assets/harmontide/textures/entity/bronzejaw_minotaur_red.png": "62eb0d0436c0c5d23ea8f9e3dcef95d9",
   "src/main/resources/assets/harmontide/textures/entity/brownie_elf.png": "1c43d4eb83890d3e298e569029c02cda",
   "src/main/resources/assets/harmontide/textures/entity/brownie_elf_green.png": "3d77ccb879431b12ddc478793f70024d",
   "src/main/resources/assets/harmontide/textures/entity/brownie_elf_grey.png": "841c4b61bf2982f4e7d278ec2bd0f961",
@@ -103833,12 +103833,12 @@
   "src/main/resources/assets/harmontide/textures/entity/cattle_minotaur_hereford.png": "6c9424673bde3aa3fe9d62052cd492c5",
   "src/main/resources/assets/harmontide/textures/entity/cattle_minotaur_highland.png": "6b1a30b6428ad3805565ed172e42e61b",
   "src/main/resources/assets/harmontide/textures/entity/cattle_minotaur_jersey.png": "387b69d5358b4fb1919bcc6d0fe768eb",
-  "src/main/resources/assets/harmontide/textures/entity/cattle_minotaur_male.png": "2ee1019f658e14b79c146a84ab1f1462",
-  "src/main/resources/assets/harmontide/textures/entity/cattle_minotaur_male_angus.png": "3dd814f869c1ad13c7674768c7cfcb50",
-  "src/main/resources/assets/harmontide/textures/entity/cattle_minotaur_male_hereford.png": "3966f3816d0653ed03f56bced4337a63",
-  "src/main/resources/assets/harmontide/textures/entity/cattle_minotaur_male_highland.png": "05ca9cba63eab6845ca9f43c47d00875",
-  "src/main/resources/assets/harmontide/textures/entity/cattle_minotaur_male_jersey.png": "0373547129179f0c6d49d5ad1902f0f8",
-  "src/main/resources/assets/harmontide/textures/entity/cattle_minotaur_male_pink_dairy.png": "237a38f44206faa10e95b4955a62ae55",
+  "src/main/resources/assets/harmontide/textures/entity/cattle_minotaur_male.png": "333dc4743f3063292796f3a26b9ffa56",
+  "src/main/resources/assets/harmontide/textures/entity/cattle_minotaur_male_angus.png": "b1686336f633e20016de229bc2fd8282",
+  "src/main/resources/assets/harmontide/textures/entity/cattle_minotaur_male_hereford.png": "6b7a4fa5740c52e68fc92af9cae65431",
+  "src/main/resources/assets/harmontide/textures/entity/cattle_minotaur_male_highland.png": "e4e74ed29092d02c9e7c2c54eb27ebd5",
+  "src/main/resources/assets/harmontide/textures/entity/cattle_minotaur_male_jersey.png": "de4b3dd54df2d88aa8a2a13ac33cc73b",
+  "src/main/resources/assets/harmontide/textures/entity/cattle_minotaur_male_pink_dairy.png": "e30f0b94d5553dba032fdf9dd4c1bd66",
   "src/main/resources/assets/harmontide/textures/entity/cattle_minotaur_pink_dairy.png": "28a1b9d354bc2234729071d840b453ad",
   "src/main/resources/assets/harmontide/textures/entity/cave_bat.png": "47781bc9f8143243632087fba2186c9b",
   "src/main/resources/assets/harmontide/textures/entity/cave_bat_fruit.png": "814609bb2459bc9ac820da7c0485d137",
@@ -103846,11 +103846,11 @@
   "src/main/resources/assets/harmontide/textures/entity/cave_bat_hoary.png": "593b3371e7ffc09026f969406dcb22f4",
   "src/main/resources/assets/harmontide/textures/entity/cave_bat_jewel_thief.png": "5c1731d59d44483715363aa62a9ef431",
   "src/main/resources/assets/harmontide/textures/entity/cave_bat_vampire.png": "0223e9b31c4522814105b7c80d3912e7",
-  "src/main/resources/assets/harmontide/textures/entity/cave_gekko_lizardfolk.png": "33f208cb4459b5189a0230348b9caf0b",
-  "src/main/resources/assets/harmontide/textures/entity/cave_gekko_lizardfolk_moss.png": "5d9ca462e31dd2064f3e096c59d9ee52",
-  "src/main/resources/assets/harmontide/textures/entity/cave_gekko_lizardfolk_ochre.png": "6a7ef00bf01a44ec9e9f889b78d05b08",
-  "src/main/resources/assets/harmontide/textures/entity/cave_gekko_lizardfolk_rust.png": "4c3c98be22c0461c0eddb18f78345584",
-  "src/main/resources/assets/harmontide/textures/entity/cave_gekko_lizardfolk_slate.png": "74c624db6ee7c4a2cd7a84208e6efea0",
+  "src/main/resources/assets/harmontide/textures/entity/cave_gekko_lizardfolk.png": "0ac34718e897daf7626a38fb61d743bd",
+  "src/main/resources/assets/harmontide/textures/entity/cave_gekko_lizardfolk_moss.png": "fc0c80caa806338ca41033ea890556b4",
+  "src/main/resources/assets/harmontide/textures/entity/cave_gekko_lizardfolk_ochre.png": "e67adb7d2da20338346ebdf8a58f8684",
+  "src/main/resources/assets/harmontide/textures/entity/cave_gekko_lizardfolk_rust.png": "2530f498251907f17e8819ded94c7595",
+  "src/main/resources/assets/harmontide/textures/entity/cave_gekko_lizardfolk_slate.png": "8cb515c3d80fb25be7753d9f1064b0f5",
   "src/main/resources/assets/harmontide/textures/entity/cave_spider_arachne.png": "68183f0b04074d2106f4dd96eaf73bcb",
   "src/main/resources/assets/harmontide/textures/entity/cave_spider_arachne_ash.png": "28ac0494e15885106e0bd0df7307933e",
   "src/main/resources/assets/harmontide/textures/entity/cave_spider_arachne_moss.png": "1134da5c46a62f4feb7c4ab6a5fafb4c",
@@ -104129,11 +104129,11 @@
   "src/main/resources/assets/harmontide/textures/entity/dromedary_centaur_piebald.png": "618e70ca177cf8ea98d85733e58f14ef",
   "src/main/resources/assets/harmontide/textures/entity/dromedary_centaur_red.png": "014bf6b5d9d2ab91a03e2a90e9d7532f",
   "src/main/resources/assets/harmontide/textures/entity/dromedary_centaur_white.png": "ca21c2f50e77b33e5edbdcc2f83cca63",
-  "src/main/resources/assets/harmontide/textures/entity/drowned_undead.png": "e70d95a9ab3439743c74925aa8d7c00b",
-  "src/main/resources/assets/harmontide/textures/entity/drowned_undead_deep.png": "a8d6465faf2f14e35a2d27d3ea4480e0",
-  "src/main/resources/assets/harmontide/textures/entity/drowned_undead_frozen.png": "f1725a9ede33f0ed2cbb403da74f768c",
-  "src/main/resources/assets/harmontide/textures/entity/drowned_undead_kelp.png": "1fedebf367704785c5df0e0dd7a12d7d",
-  "src/main/resources/assets/harmontide/textures/entity/drowned_undead_pale.png": "ad3b97a795836acc04f52a8fb9ea2269",
+  "src/main/resources/assets/harmontide/textures/entity/drowned_undead.png": "8380ff5769de8bc277d4c176b88f80a3",
+  "src/main/resources/assets/harmontide/textures/entity/drowned_undead_deep.png": "a5de9b6868c6a2fb8f5860860a1aad1c",
+  "src/main/resources/assets/harmontide/textures/entity/drowned_undead_frozen.png": "2a663a29da4326c65ad19180c57dca0a",
+  "src/main/resources/assets/harmontide/textures/entity/drowned_undead_kelp.png": "86d9000708cfa02199b9dfc5c458d14c",
+  "src/main/resources/assets/harmontide/textures/entity/drowned_undead_pale.png": "f2174305e48eeaa310baf20ed183eab9",
   "src/main/resources/assets/harmontide/textures/entity/dryad_flora.png": "6ec5244c3ae083af42dd0df9548aa6c7",
   "src/main/resources/assets/harmontide/textures/entity/dryad_flora_autumn.png": "992e560da42f6726a35670fdfc57d4a8",
   "src/main/resources/assets/harmontide/textures/entity/dryad_flora_birch.png": "7d5c7bf34cca809dc1d02b281525b3f4",
@@ -104164,11 +104164,11 @@
   "src/main/resources/assets/harmontide/textures/entity/dunefennec_kitsune_sand.png": "e65d77e373651ef9e0528e06c6015466",
   "src/main/resources/assets/harmontide/textures/entity/dustbison_minotaur.png": "ed9bf585b39c526cb41df4585b6eac7d",
   "src/main/resources/assets/harmontide/textures/entity/dustbison_minotaur_dusk.png": "7a85853f47847bba40dda1bf2050aa6b",
-  "src/main/resources/assets/harmontide/textures/entity/dustbison_minotaur_male.png": "bbec9cbe6cb0a18906b7ca2b25fd3623",
-  "src/main/resources/assets/harmontide/textures/entity/dustbison_minotaur_male_dusk.png": "06a1fb70214cc3c76159fc0a259ed726",
-  "src/main/resources/assets/harmontide/textures/entity/dustbison_minotaur_male_plains.png": "297c218d4464b92e07e444828b3ffbea",
-  "src/main/resources/assets/harmontide/textures/entity/dustbison_minotaur_male_rose.png": "374379e126b86313d065427ff76a514d",
-  "src/main/resources/assets/harmontide/textures/entity/dustbison_minotaur_male_white.png": "8f4cfdb4c68f51fa54ed1cbb3e22c17a",
+  "src/main/resources/assets/harmontide/textures/entity/dustbison_minotaur_male.png": "6dc5aec86c56a5f5e082aff24d942154",
+  "src/main/resources/assets/harmontide/textures/entity/dustbison_minotaur_male_dusk.png": "a0d1098224787e236cc8a8896bb33423",
+  "src/main/resources/assets/harmontide/textures/entity/dustbison_minotaur_male_plains.png": "f48b692bbbca1ca9d7659b8c411e369d",
+  "src/main/resources/assets/harmontide/textures/entity/dustbison_minotaur_male_rose.png": "5332319e00f89c55368f6f5064fca798",
+  "src/main/resources/assets/harmontide/textures/entity/dustbison_minotaur_male_white.png": "9d0fb72a2460f6abb4b0ba3a23349206",
   "src/main/resources/assets/harmontide/textures/entity/dustbison_minotaur_plains.png": "5c73cb08a9765d2338492c32b3ad65c0",
   "src/main/resources/assets/harmontide/textures/entity/dustbison_minotaur_rose.png": "45fc621034bb0cb5d2098c6810799c61",
   "src/main/resources/assets/harmontide/textures/entity/dustbison_minotaur_white.png": "9728e8b753a3e4c47328e7119dcb9dd4",
@@ -104272,11 +104272,11 @@
   "src/main/resources/assets/harmontide/textures/entity/fire_giant_devil_blue.png": "0146172a21cd59bfadb5b2e205bc2213",
   "src/main/resources/assets/harmontide/textures/entity/fire_giant_devil_gold.png": "83e444bf2eaffaa3eb2555306de040da",
   "src/main/resources/assets/harmontide/textures/entity/fire_giant_devil_green.png": "91a1d8540ac0b702f0e06138f145121d",
-  "src/main/resources/assets/harmontide/textures/entity/firefly_bug.png": "55a312e118a78b6a7272105d58375bca",
-  "src/main/resources/assets/harmontide/textures/entity/firefly_bug_blue.png": "7a391732555862495f9cfd75e82def3c",
-  "src/main/resources/assets/harmontide/textures/entity/firefly_bug_green.png": "1b23781256500a80367e1a1aa909caa8",
-  "src/main/resources/assets/harmontide/textures/entity/firefly_bug_pink.png": "bbcb2ac72aaa3b221d90b38b28123f4b",
-  "src/main/resources/assets/harmontide/textures/entity/firefly_bug_white.png": "c6941016bc785aecb4448610eb2170e3",
+  "src/main/resources/assets/harmontide/textures/entity/firefly_bug.png": "b84882c3e46483ca27cb56d53c8d146c",
+  "src/main/resources/assets/harmontide/textures/entity/firefly_bug_blue.png": "207fc0d8422623d0f23442ca1179f20e",
+  "src/main/resources/assets/harmontide/textures/entity/firefly_bug_green.png": "3b6e367f3ba00fedaeb2c2cd026de8af",
+  "src/main/resources/assets/harmontide/textures/entity/firefly_bug_pink.png": "0b6c9471c219d91758324ff693e70408",
+  "src/main/resources/assets/harmontide/textures/entity/firefly_bug_white.png": "b86091f8d16dce975b797b934216380d",
   "src/main/resources/assets/harmontide/textures/entity/firesprite_devil.png": "c79c2831292e482ae3ac3f3a27d45455",
   "src/main/resources/assets/harmontide/textures/entity/firesprite_devil_crimson.png": "2f469ed96f8d20190b38428a9da0c670",
   "src/main/resources/assets/harmontide/textures/entity/firesprite_devil_gold.png": "7f343f3217a7ee63f5e46a3c391ff7ab",
@@ -104482,12 +104482,12 @@
   "src/main/resources/assets/harmontide/textures/entity/hermit_crab_crustacean_nautilus.png": "cdaff56251d957c5a4453e976d1d6914",
   "src/main/resources/assets/harmontide/textures/entity/hermit_crab_crustacean_shulker.png": "62e0583ecf9c9d92ffe3e1ac214a8aa7",
   "src/main/resources/assets/harmontide/textures/entity/hermit_crab_crustacean_turban.png": "9b37eaf726b4476ff06bce84d810c7a5",
-  "src/main/resources/assets/harmontide/textures/entity/high_elf.png": "df7094f970137b940621618356ad1c6f",
-  "src/main/resources/assets/harmontide/textures/entity/high_elf_auburn.png": "a4df3376d909dd1f9f3e090355229758",
-  "src/main/resources/assets/harmontide/textures/entity/high_elf_ivory.png": "2bdf32f9739f3e1cd499efce648f4a87",
-  "src/main/resources/assets/harmontide/textures/entity/high_elf_sage_princess.png": "a81792a6f1277a8c21ba4699f1b473f0",
-  "src/main/resources/assets/harmontide/textures/entity/high_elf_silver.png": "96abb5fb874dd8326d4151b29c2cd1d2",
-  "src/main/resources/assets/harmontide/textures/entity/high_elf_sun.png": "ae56907b315626753b4746d9f9cf50e5",
+  "src/main/resources/assets/harmontide/textures/entity/high_elf.png": "b08b67ded598e656e7c7fff18bfbaa1a",
+  "src/main/resources/assets/harmontide/textures/entity/high_elf_auburn.png": "279e813f97afc937e48a5311792b8a29",
+  "src/main/resources/assets/harmontide/textures/entity/high_elf_ivory.png": "3a6829af98faa7023d2d43cea2aaa8ae",
+  "src/main/resources/assets/harmontide/textures/entity/high_elf_sage_princess.png": "2b465ba8abb1aa9c2534110ba40e1ee5",
+  "src/main/resources/assets/harmontide/textures/entity/high_elf_silver.png": "cc64f5275453f8e96decb7dece293802",
+  "src/main/resources/assets/harmontide/textures/entity/high_elf_sun.png": "8000d603371b286d984c46e32afd59a4",
   "src/main/resources/assets/harmontide/textures/entity/highland_minotaur.png": "69bc933864d7b7ac1af89f2c99a93662",
   "src/main/resources/assets/harmontide/textures/entity/highland_minotaur_black.png": "150212a67abd3be454de92b6147be50a",
   "src/main/resources/assets/harmontide/textures/entity/highland_minotaur_brindle.png": "971e576ed8b7777044f77457ffe8bb03",
@@ -105253,11 +105253,11 @@
   "src/main/resources/assets/harmontide/textures/entity/owl_harpy_hatchling.png": "1729dbd20aae780a737cf7111ec993c6",
   "src/main/resources/assets/harmontide/textures/entity/owl_harpy_snowy.png": "03c34e68a4a33fb88f83783af0ee02b0",
   "src/main/resources/assets/harmontide/textures/entity/owl_harpy_tawny.png": "0ec37520f732a4c656a487274ccfc73e",
-  "src/main/resources/assets/harmontide/textures/entity/palmyr_centaur.png": "ade6860aee4d7f33c9db470609b4a7c4",
-  "src/main/resources/assets/harmontide/textures/entity/palmyr_centaur_dusk.png": "46b48cba8ea1a413cbde2a249fd4fec7",
-  "src/main/resources/assets/harmontide/textures/entity/palmyr_centaur_teal.png": "c06fbe66fe9ba1882d9b46f40931163a",
-  "src/main/resources/assets/harmontide/textures/entity/palmyr_centaur_violet.png": "ef42d222a9aa45d67dcf852bfd858307",
-  "src/main/resources/assets/harmontide/textures/entity/palmyr_centaur_white.png": "f4ae46a9f74788893cf96db4b96c49fa",
+  "src/main/resources/assets/harmontide/textures/entity/palmyr_centaur.png": "ece0742d543c15ef65fc9331d151daa3",
+  "src/main/resources/assets/harmontide/textures/entity/palmyr_centaur_dusk.png": "fd888e7f78e2aff1285dbe49178e83eb",
+  "src/main/resources/assets/harmontide/textures/entity/palmyr_centaur_teal.png": "b5bf66df613b53bbad67c635013da95b",
+  "src/main/resources/assets/harmontide/textures/entity/palmyr_centaur_violet.png": "dc5aaf4ca8dd24856f533fb0a9bb70ed",
+  "src/main/resources/assets/harmontide/textures/entity/palmyr_centaur_white.png": "c895c24db6d9ba18f9897fda63382bae",
   "src/main/resources/assets/harmontide/textures/entity/panda_canid.png": "66be32f221db0e226c3b8cc125a179a0",
   "src/main/resources/assets/harmontide/textures/entity/panda_canid_brown.png": "3c40882ec0a0cbc9488957d5941c6ad8",
   "src/main/resources/assets/harmontide/textures/entity/panda_canid_cream.png": "92f0733a489be7419d376a29b6994df0",
@@ -105340,11 +105340,11 @@
   "src/main/resources/assets/harmontide/textures/entity/pineskrell_rodent_green.png": "873e9c86577d189162d833494911b2ad",
   "src/main/resources/assets/harmontide/textures/entity/pineskrell_rodent_purple.png": "2ceb295efddf5392531a859941925ad3",
   "src/main/resources/assets/harmontide/textures/entity/pineskrell_rodent_red.png": "3497e02ef5c5c642fd5590e102e9dac7",
-  "src/main/resources/assets/harmontide/textures/entity/piranha_mermaid.png": "bd8a6c196faca7818aa9d4d4ccc39b7a",
-  "src/main/resources/assets/harmontide/textures/entity/piranha_mermaid_black.png": "6fce2841aeb69771a0cdf28ccf105ff9",
-  "src/main/resources/assets/harmontide/textures/entity/piranha_mermaid_gold.png": "a5c3ac3d8f259e0ffd3ee3cd4fee1097",
-  "src/main/resources/assets/harmontide/textures/entity/piranha_mermaid_red.png": "0042e975d045e7d7a6dd2d2cd04702e6",
-  "src/main/resources/assets/harmontide/textures/entity/piranha_mermaid_silver.png": "689c9d9f16bd67aceebb4dd504cec4b7",
+  "src/main/resources/assets/harmontide/textures/entity/piranha_mermaid.png": "708373a5994c18a70be8b7c1b67708bc",
+  "src/main/resources/assets/harmontide/textures/entity/piranha_mermaid_black.png": "71d08221c3e877afef4474325f8f85db",
+  "src/main/resources/assets/harmontide/textures/entity/piranha_mermaid_gold.png": "c27f9d455126caaf30d349b98b102a25",
+  "src/main/resources/assets/harmontide/textures/entity/piranha_mermaid_red.png": "374eb2578a0dcff1b0f18d49d35dd19e",
+  "src/main/resources/assets/harmontide/textures/entity/piranha_mermaid_silver.png": "7189650fe36ea6a6b5d88df083d02c29",
   "src/main/resources/assets/harmontide/textures/entity/pixi_bug.png": "adc0b9ad26f3d8b6421174eeb78349e8",
   "src/main/resources/assets/harmontide/textures/entity/pixi_bug_candy.png": "6804292bc4e4577f9004dcd9fca8d84b",
   "src/main/resources/assets/harmontide/textures/entity/pixi_bug_dusk.png": "99cf8e5271fda15eea0921706f7ada60",
@@ -105515,18 +105515,18 @@
   "src/main/resources/assets/harmontide/textures/entity/rhino_minotaur_male_dust.png": "80ebc2f2a5957c8db58877f7f16ff7ff",
   "src/main/resources/assets/harmontide/textures/entity/rhino_minotaur_male_white.png": "780952afa90cbcb6a4f14bfabe7f1222",
   "src/main/resources/assets/harmontide/textures/entity/rhino_minotaur_white.png": "efd07c94d7277cfac05fe7ae85924ec8",
-  "src/main/resources/assets/harmontide/textures/entity/rhiwool_minotaur.png": "68a771592078c842f3960909a754ab26",
-  "src/main/resources/assets/harmontide/textures/entity/rhiwool_minotaur_brown.png": "5e79793fa4a02c46a24bfdddeb0e241e",
-  "src/main/resources/assets/harmontide/textures/entity/rhiwool_minotaur_grey.png": "ac169a01c8beb2113461c0f483724290",
-  "src/main/resources/assets/harmontide/textures/entity/rhiwool_minotaur_male.png": "5a84e1654f25e977109f670755d10cb3",
-  "src/main/resources/assets/harmontide/textures/entity/rhiwool_minotaur_male_brown.png": "1a3a89c63ebef77c92746507d4765caa",
-  "src/main/resources/assets/harmontide/textures/entity/rhiwool_minotaur_male_grey.png": "5220a180415914656d56ee064c58381c",
-  "src/main/resources/assets/harmontide/textures/entity/rhiwool_minotaur_male_red.png": "a9cd116edc25520d3ffd39d350b60ed6",
-  "src/main/resources/assets/harmontide/textures/entity/rhiwool_minotaur_male_white.png": "3c420b6726d9204f84c84bf8de2a1b0c",
-  "src/main/resources/assets/harmontide/textures/entity/rhiwool_minotaur_male_wool.png": "dc32dc30a4021f9f2d55c661964b59f2",
-  "src/main/resources/assets/harmontide/textures/entity/rhiwool_minotaur_red.png": "5fa5281fa3aeb04b4fb08892fbbdbe7f",
-  "src/main/resources/assets/harmontide/textures/entity/rhiwool_minotaur_white.png": "6a572e186e98c79096838184b750bc1b",
-  "src/main/resources/assets/harmontide/textures/entity/rhiwool_minotaur_wool.png": "c47324e500ef79fff4b8bed464c5ba31",
+  "src/main/resources/assets/harmontide/textures/entity/rhiwool_minotaur.png": "f75cd67b0a5431296c06d2aa5230be71",
+  "src/main/resources/assets/harmontide/textures/entity/rhiwool_minotaur_brown.png": "515f09f393ce66d43928f19c8daa4626",
+  "src/main/resources/assets/harmontide/textures/entity/rhiwool_minotaur_grey.png": "611af60b7a25e37baa956b29249adc8e",
+  "src/main/resources/assets/harmontide/textures/entity/rhiwool_minotaur_male.png": "ea3b77d83c3f732637657bd219494e7c",
+  "src/main/resources/assets/harmontide/textures/entity/rhiwool_minotaur_male_brown.png": "98f97b02169050ab6538fb3f0ab1247a",
+  "src/main/resources/assets/harmontide/textures/entity/rhiwool_minotaur_male_grey.png": "d1905748cd6b23ec11b8f61a7c0b9492",
+  "src/main/resources/assets/harmontide/textures/entity/rhiwool_minotaur_male_red.png": "e0741d2cc188970d5476559a992006ae",
+  "src/main/resources/assets/harmontide/textures/entity/rhiwool_minotaur_male_white.png": "630b219e2d35f4241a2667cd417c134b",
+  "src/main/resources/assets/harmontide/textures/entity/rhiwool_minotaur_male_wool.png": "925bdc807310d387012167a3de560d99",
+  "src/main/resources/assets/harmontide/textures/entity/rhiwool_minotaur_red.png": "8d38958d659670b18aa4c66af67ca5d0",
+  "src/main/resources/assets/harmontide/textures/entity/rhiwool_minotaur_white.png": "b1f8832887126f9804716ef4133915b2",
+  "src/main/resources/assets/harmontide/textures/entity/rhiwool_minotaur_wool.png": "637fdf0ff5c02f8c70f00be52baf65cf",
   "src/main/resources/assets/harmontide/textures/entity/riflebird_harpy.png": "95218647bedf8ac750a00494acdd193f",
   "src/main/resources/assets/harmontide/textures/entity/riflebird_harpy_hatchling.png": "73615a9ea49779189410048e1d238a69",
   "src/main/resources/assets/harmontide/textures/entity/riflebird_harpy_hen.png": "628dc8f6cadfe743bfaa248e43895af3",
@@ -105735,18 +105735,18 @@
   "src/main/resources/assets/harmontide/textures/entity/skeleton_undead_old.png": "a8a6eb7ad5235d886ccee4fbc5d6a1fb",
   "src/main/resources/assets/harmontide/textures/entity/skeleton_undead_stray.png": "af209814ffb20afac5b1b1fbec40849b",
   "src/main/resources/assets/harmontide/textures/entity/skeleton_undead_wither.png": "933c8a37f09eace6e750029a0706c569",
-  "src/main/resources/assets/harmontide/textures/entity/skjoldram_minotaur.png": "707c731775b11ef2d81e5ed265b87f2f",
-  "src/main/resources/assets/harmontide/textures/entity/skjoldram_minotaur_black.png": "9f2321b9fe335731ec68af856380fbd5",
-  "src/main/resources/assets/harmontide/textures/entity/skjoldram_minotaur_brown.png": "dd6e44bee8d6d9d0c54877618594d368",
-  "src/main/resources/assets/harmontide/textures/entity/skjoldram_minotaur_male.png": "277b31eaf64751696e11a7a21fbf81fa",
-  "src/main/resources/assets/harmontide/textures/entity/skjoldram_minotaur_male_black.png": "4c5717922f4b9f900cf728c333d6ae81",
-  "src/main/resources/assets/harmontide/textures/entity/skjoldram_minotaur_male_brown.png": "63067b9aa4c3eeb8a8274bc2b9a5e1de",
-  "src/main/resources/assets/harmontide/textures/entity/skjoldram_minotaur_male_purple.png": "138e88ca620fcd6be6b0288981264993",
-  "src/main/resources/assets/harmontide/textures/entity/skjoldram_minotaur_male_red.png": "b542f4f873bf120b05d9e314e2effcc7",
-  "src/main/resources/assets/harmontide/textures/entity/skjoldram_minotaur_male_wool.png": "1b9c44801594bb9e6f6dc4dd28e21c42",
-  "src/main/resources/assets/harmontide/textures/entity/skjoldram_minotaur_purple.png": "7456015a22857c770d3ce2b4cbbbcc0c",
-  "src/main/resources/assets/harmontide/textures/entity/skjoldram_minotaur_red.png": "7acf6177c6991e2a9cbeec8b048ce7fa",
-  "src/main/resources/assets/harmontide/textures/entity/skjoldram_minotaur_wool.png": "6a2ba18caf7f9c7bf042aa651550fcd6",
+  "src/main/resources/assets/harmontide/textures/entity/skjoldram_minotaur.png": "5e231df509ea705488fd37c7e1e4c76a",
+  "src/main/resources/assets/harmontide/textures/entity/skjoldram_minotaur_black.png": "e726bf25b9aea682bc714706a3c7b553",
+  "src/main/resources/assets/harmontide/textures/entity/skjoldram_minotaur_brown.png": "862e3d724351b4d34755867d6cf16d2c",
+  "src/main/resources/assets/harmontide/textures/entity/skjoldram_minotaur_male.png": "b4e0bd8a73a3d5a9cc712b81270f13d6",
+  "src/main/resources/assets/harmontide/textures/entity/skjoldram_minotaur_male_black.png": "fa9bf127884031924f5da3137f290fda",
+  "src/main/resources/assets/harmontide/textures/entity/skjoldram_minotaur_male_brown.png": "c23de2df1dfed38957b5eb380b42328f",
+  "src/main/resources/assets/harmontide/textures/entity/skjoldram_minotaur_male_purple.png": "e4e40fd2b84bce228b243591fc16ded5",
+  "src/main/resources/assets/harmontide/textures/entity/skjoldram_minotaur_male_red.png": "325a5f41ed4a97b9692ab7852b03be88",
+  "src/main/resources/assets/harmontide/textures/entity/skjoldram_minotaur_male_wool.png": "c859d83d565e822d7dd80d555643501a",
+  "src/main/resources/assets/harmontide/textures/entity/skjoldram_minotaur_purple.png": "39c60e5229cbdc8f52ac380f16fd8631",
+  "src/main/resources/assets/harmontide/textures/entity/skjoldram_minotaur_red.png": "226308ca3b31fa311808cf0a51de9790",
+  "src/main/resources/assets/harmontide/textures/entity/skjoldram_minotaur_wool.png": "e2ca6ca7b76cd819284e315d0fcaed23",
   "src/main/resources/assets/harmontide/textures/entity/skunk_rodent.png": "d98f0d89de4d666063970747cbcb6b78",
   "src/main/resources/assets/harmontide/textures/entity/skunk_rodent_brown.png": "840f0ece0c80aaeacee5fe664b88d4d7",
   "src/main/resources/assets/harmontide/textures/entity/skunk_rodent_cream.png": "f4abaaf7acc7777cc73f6d3526b952fe",
@@ -106035,12 +106035,12 @@
   "src/main/resources/assets/harmontide/textures/entity/turtfolk_lizardfolk_green.png": "f4e3e03e53ee851a12971f5efae8c4e3",
   "src/main/resources/assets/harmontide/textures/entity/turtfolk_lizardfolk_purple.png": "3fbbd0d52a0a8a909239a70396d6e40d",
   "src/main/resources/assets/harmontide/textures/entity/turtfolk_lizardfolk_red.png": "493fc380f36817b6ee89919e77ede533",
-  "src/main/resources/assets/harmontide/textures/entity/turtle_lizardfolk.png": "f08c4bfc2b34070dfeb232b656cf8616",
-  "src/main/resources/assets/harmontide/textures/entity/turtle_lizardfolk_hawksbill.png": "37b530f5b953400284a2ef84ba8a17ab",
-  "src/main/resources/assets/harmontide/textures/entity/turtle_lizardfolk_leatherback.png": "c76e2563754f76013fca5e15152c47a6",
-  "src/main/resources/assets/harmontide/textures/entity/turtle_lizardfolk_loggerhead.png": "239f93c78a6e8d45dbbd8eef095f6ba6",
-  "src/main/resources/assets/harmontide/textures/entity/turtle_lizardfolk_olive.png": "fb8348e1c0f80ec1843000d9dab8774b",
-  "src/main/resources/assets/harmontide/textures/entity/turtle_lizardfolk_shell_trooper.png": "5cd6bb5296ecc53c56feb4596bfef32b",
+  "src/main/resources/assets/harmontide/textures/entity/turtle_lizardfolk.png": "52b07177a81c7c94f63d0c9504fe4feb",
+  "src/main/resources/assets/harmontide/textures/entity/turtle_lizardfolk_hawksbill.png": "bfbe19b6cd1c203545a3c6f734e860fd",
+  "src/main/resources/assets/harmontide/textures/entity/turtle_lizardfolk_leatherback.png": "04e4a3c43dd0ff46e9115c53387e0eb1",
+  "src/main/resources/assets/harmontide/textures/entity/turtle_lizardfolk_loggerhead.png": "0b12298bdeb3d8622444f9c264e91d58",
+  "src/main/resources/assets/harmontide/textures/entity/turtle_lizardfolk_olive.png": "35b69c654936e1c79878b676a6c656e1",
+  "src/main/resources/assets/harmontide/textures/entity/turtle_lizardfolk_shell_trooper.png": "72be459aafa09c7a8791d96647841e30",
   "src/main/resources/assets/harmontide/textures/entity/turtworld_lizardfolk.png": "00f4427e7bfd7f9d9b4c260b64f2abbc",
   "src/main/resources/assets/harmontide/textures/entity/turtworld_lizardfolk_ember.png": "a685d4833b5175f9415bb80f6e9690f0",
   "src/main/resources/assets/harmontide/textures/entity/turtworld_lizardfolk_frost.png": "db24795bba600a8beb2d05ad81370686",
@@ -106233,11 +106233,11 @@
   "src/main/resources/assets/harmontide/textures/entity/yak_minotaur.png": "4421aa322fd05161876c56e4cad1132e",
   "src/main/resources/assets/harmontide/textures/entity/yak_minotaur_black.png": "9f774759593636ebeb497a29d3aaefae",
   "src/main/resources/assets/harmontide/textures/entity/yak_minotaur_golden.png": "46b793461a7e7e563072961aa1d2d9d0",
-  "src/main/resources/assets/harmontide/textures/entity/yak_minotaur_male.png": "eded1998c65e4142dd9eae9047a77d2b",
-  "src/main/resources/assets/harmontide/textures/entity/yak_minotaur_male_black.png": "28b34aeee4e06e7f30372fc1c4581b09",
-  "src/main/resources/assets/harmontide/textures/entity/yak_minotaur_male_golden.png": "ce2746be7a7ef4356d74fad3cc590c6d",
-  "src/main/resources/assets/harmontide/textures/entity/yak_minotaur_male_pied.png": "50bfbd65d265dd1d8e85c58d9ee20b2d",
-  "src/main/resources/assets/harmontide/textures/entity/yak_minotaur_male_white.png": "5837196790dd2a39fe2f5963932ad748",
+  "src/main/resources/assets/harmontide/textures/entity/yak_minotaur_male.png": "4a15979e5499e5ec671a0f30a3539958",
+  "src/main/resources/assets/harmontide/textures/entity/yak_minotaur_male_black.png": "dd75276d97c1ebdf7eb2f865acd82346",
+  "src/main/resources/assets/harmontide/textures/entity/yak_minotaur_male_golden.png": "776dd61da4ac6ad1e998e4eb9d747080",
+  "src/main/resources/assets/harmontide/textures/entity/yak_minotaur_male_pied.png": "186c20acecbe4d09a9fdfde4ed8bb36b",
+  "src/main/resources/assets/harmontide/textures/entity/yak_minotaur_male_white.png": "0d79cf339a1ab3199a95d29f742d29dd",
   "src/main/resources/assets/harmontide/textures/entity/yak_minotaur_pied.png": "5fc13cced70b496cb6b1a603a974d8a7",
   "src/main/resources/assets/harmontide/textures/entity/yak_minotaur_white.png": "4b1d098f441a199cc90ed60270074c22",
   "src/main/resources/assets/harmontide/textures/entity/yatagarasu_harpy.png": "dbbd62ac3f67fc028be17e33caef3a42",

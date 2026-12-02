@@ -217,7 +217,7 @@ SPECIES = {
                   "detective_croc": dict(SKIN=skin("#7ab04a"), FUR="#5a9a3a", HAIR="#2a5a1e", LIGHT="#e8e0a0", MARK="#2a5a1e", EYE="#e8c040", CLOTH="#1e1e24", TRIM="#e8c040")}),
     "turtle_lizardfolk": dict(
         build="petite", outfit=dict(top=["sports"], bottom="shorts", extras=["pearls"], colors=dict(cloth2="#3a7a8a")),
-        hair="wavy", bangs="parted", ears=None, legs="scales", foot="claw", tail=[(1.5, 1.5, 2), (1, 1, 1.5)], tail_rest=[(-50, 0, 0), (10, 0, 0)],
+        hair="pixie", bangs="parted", ears=None, legs="scales", foot="claw", tail=[(1.5, 1.5, 2), (1, 1, 1.5)], tail_rest=[(-50, 0, 0), (10, 0, 0)],
         tail_look="scale", shell=True,
         pal=dict(SKIN=skin("peach"), HAIR="#3a6a3a", FUR="#7aa85a", LIGHT="#e0e8b0", MARK="#4a6a3a", EYE="#3a2a1a", CLOTH="#e8d8a8", TRIM="#3a7a8a",
                  extra=dict(shell="#7a5a2a", shell_band="#c8a050")),
@@ -328,8 +328,8 @@ SPECIES = {
                   "black": dict(HAIR="#1e1c22", FUR="#2a2830", MARK="#0a080e", LIGHT="#a8a4b0", EYE="#e8d040", extra=dict(leaf="#3a7a2a", bell="#e8c050"))}),
     # thirtieth wave: the cave gekko: pale, huge dark eyes, sticky toes; she walks up walls
     "cave_gekko_lizardfolk": dict(
-        build="slim", outfit=dict(top=["sports"], bottom="shorts", colors=dict(cloth2="#3a3a4a")),
-        hair="ponytail", bangs="swept", ears=None, legs="scales", foot="claw", tail=[(2, 2, 3), (2.25, 2.25, 3), (1.75, 1.75, 3), (1, 1, 2.5)],
+        build="slim", outfit=dict(top=["bandeau", "capelet"], bottom="shorts", colors=dict(cloth2="#3a3a4a")),
+        hair="sidetail", bangs="wispy", ears=None, legs="scales", foot="claw", tail=[(2, 2, 3), (2.25, 2.25, 3), (1.75, 1.75, 3), (1, 1, 2.5)],
         tail_rest=[(-30, 0, 0), (10, 0, 0), (8, 0, 0), (6, 0, 0)], tail_look="scale",
         pal=dict(SKIN=skin("#e8e0d8"), HAIR="#b8b0a8", FUR="#d0c8c0", LIGHT="#f0ece8", MARK="#6a625a", EYE="#1e1a18", CLOTH="#4a4a5a", TRIM="#b8b0a8"),
         variants={"ochre": dict(HAIR="#c89a4a", FUR="#d8ac5a", MARK="#7a5a24"), "slate": dict(HAIR="#5a6270", FUR="#6a7280", MARK="#2a3038"),

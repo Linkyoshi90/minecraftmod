@@ -91,8 +91,8 @@ SPECIES = {
     # twenty-second wave: the piranha, a round little blue fish girl with darker spots, a jutting jaw full of teeth and a lure of a
     # curl on her head
     "piranha_mermaid": dict(
-        build="curvy", outfit=dict(top=["bandeau"], extras=["belt"], colors=dict(cloth2="#c83a2a")),
-        ears="fin", hair="bob", bangs="blunt", fluke=(.75, 5.5, 4), dorsal=(.75, 3, 3), size=0.95, scales=True, grin=True, pjaw=True, plure=True,
+        build="athletic", outfit=dict(top=["sports"], extras=["belt"], colors=dict(cloth2="#c83a2a")),
+        ears="fin", hair="shaggy", bangs="jagged", fluke=(.75, 5.5, 4), dorsal=(.75, 3, 3), size=0.95, scales=True, grin=True, pjaw=True, plure=True,
         pal=dict(SKIN=skin("fair"), HAIR="#3a7ab8", FUR="#5a9ad0", LIGHT="#e8f0f8", MARK="#2a5a8a", EYE="#c83a2a", CLOTH="#c83a2a", TRIM="#f4f4f0",
                  pattern="spots", extra=dict(belly_white=True)),
         variants={"red": dict(HAIR="#5a6a7a", FUR="#7a8a9a", LIGHT="#e8603a", MARK="#3a4a5a", CLOTH="#3a4a5a", EYE="#e8c040", extra=dict(belly_white=True)),

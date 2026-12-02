@@ -174,7 +174,7 @@ SPECIES = {
                   # homage (2026-10-30): Mothra: gold and orange wings, a white ruff
                   "kaiju_moth": dict(HAIR="#f4f0e0", FUR="#f8e8a0", MARK="#c8501e", CLOTH="#e8902a", TRIM="#f8f4e8", extra=dict(antenna="#7a4a2a", wing="#e8902a", wing_vein="#5a2014", wing_alpha=245, wing_pattern="bands"))}),
     "firefly_bug": dict(
-        build="petite", outfit=dict(top=["halter"], bottom="wrap_skirt", colors=dict(cloth2="#3a2a24")), hair="twintails", bangs="swept", ears="antenna",
+        build="petite", outfit=dict(top=["sweater"], bottom="shorts", colors=dict(cloth2="#3a2a24")), hair="odango", bangs="jagged", ears="antenna",
         legs="bare", foot="shoe", wings="insect", flies=True, lantern=True, glow=["lantern"],
         pal=dict(SKIN=skin("fair"), HAIR="#2a2420", FUR="#3a2a24", LIGHT="#f8e8a0", MARK="#e85a2a", EYE="#3a2a20", CLOTH="#e85a2a", TRIM="#f8d040",
                  extra=dict(wing="#4a3a30", wing_vein="#2a1e18", wing_alpha=230, antenna="#2a2420", boot="#2a2420", lantern="#f8e070")),
@@ -302,7 +302,7 @@ LARVAE = {
                   "spotted": dict(FUR="#98c860", MARK="#f0d040", pattern="spots"),
                   "orange": dict(FUR="#e8902a", HAIR="#f0a84a", MARK="#7a3a10", LIGHT="#f8d0a0", CLOTH="#f8c890")}),
     "papillon_larva_bug": dict(
-        build="petite", outfit=dict(top=["sweater"], colors=dict()), hair="bob", bangs="blunt", ears="antenna", body="larva",
+        build="petite", outfit=dict(top=["sweater"], colors=dict()), hair="sidetail", bangs="parted", ears="antenna", body="larva",
         pal=dict(SKIN=skin("fair"), HAIR="#f0e040", FUR="#f0e040", LIGHT="#ffffff", MARK="#141414", EYE="#2a2a2a", CLOTH="#f8f0a0", TRIM="#141414",
                  pattern="stripes", extra=dict(antenna="#141414")),
         variants={"green": dict(FUR="#7ac850", HAIR="#9ad870", MARK="#3a6a2a", CLOTH="#c8f0a8"),

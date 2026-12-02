@@ -89,9 +89,9 @@ SPECIES = {
                               extra=dict(tusk="#f4ecd8", tusk_band="#2a2a30", hoof="#2a1610", wool="#c85a3a"))}),
     # eighteenth wave: the skjoldram, a shaggy teal ram in a steel brow plate, her curling horns red as rust
     "skjoldram_minotaur": dict(
-        build="strong", outfit=dict(top=["sarashi"], bottom="loincloth", extras=["pauldron", "arm_wraps", "belt"], colors=dict(cloth2="#5a3a3a")),
-        hair="shaggy", bangs="messy", ears="cow", legs="fur", foot="hoof", horns="ram", tail=[(2, 2, 1.75)], tail_look="puff", tail_rest=[(-20, 0, 0)],
-        wool=True, browplate=True, male=dict(hair="braid", outfit=dict(bottom="loincloth", extras=["pauldron", "arm_wraps", "belt"])),
+        build="athletic", outfit=dict(top=["harness"], bottom="loincloth", extras=["pauldron", "arm_wraps", "belt"], colors=dict(cloth2="#5a3a3a")),
+        hair="braid", bangs="jagged", ears="cow", legs="fur", foot="hoof", horns="ram", tail=[(2, 2, 1.75)], tail_look="puff", tail_rest=[(-20, 0, 0)],
+        wool=True, browplate=True, male=dict(hair="hime", outfit=dict(top=["harness"], bottom="loincloth", extras=["pauldron", "arm_wraps", "belt"])),
         pal=dict(SKIN=skin("fair"), HAIR="#7ac8c0", FUR="#4a9a98", LIGHT="#c8f0ec", MARK="#2a6a6a", EYE="#c82a2a", CLOTH="#6a7a8a", TRIM="#a8b4c0",
                  INNER="#e0a8a8", pattern="solid", extra=dict(horn="#a83a32", hoof="#2a2a30", wool="#8ad4cc", plate="#a8b4c4")),
         variants={"black": dict(FUR="#2a2a30", HAIR="#3a3a42", LIGHT="#6a6a74", MARK="#141418", EYE="#e8c040",
@@ -106,7 +106,7 @@ SPECIES = {
     "dustbison_minotaur": dict(
         build="petite", outfit=dict(top=["bandeau", "mantle"], bottom="loincloth", extras=["bell_collar"], colors=dict(cloth2="#e8d0a8")),
         hair="mane", bangs="messy", ears="cow", legs="hoof", foot="hoof", horns="bull", tail=COW_TAIL, tail_look="tuft", tail_rest=TAIL_REST,
-        male=dict(hair="mane", horns="bull", outfit=dict(bottom="shorts", extras=["scarf", "belt"])),
+        male=dict(hair="wavy", horns="bull", outfit=dict(top=["vest"], bottom="shorts", extras=["scarf", "belt"])),
         pal=dict(SKIN=skin("fair"), HAIR="#3a5ac8", FUR="#4a6ad8", LIGHT="#f0dcb8", MARK="#e8b878", EYE="#2a5ab0", CLOTH="#3a5ac8", TRIM="#e8c070",
                  INNER="#c8a8b8", pattern="spots", extra=dict(horn="#c8ccd4", hoof="#1e2a5a")),
         variants={"plains": dict(FUR="#5a3e28", HAIR="#3a2618", LIGHT="#c8a880", MARK="#8a6a4a", EYE="#2a1a10", CLOTH="#a87a4a", extra=dict(horn="#2a2420", hoof="#1e1a18")),
@@ -132,7 +132,7 @@ SPECIES = {
     "cattle_minotaur": dict(
         build="curvy", outfit=dict(top=["halter"], bottom="wrap_skirt", extras=["bell_collar"], colors=dict(cloth2="#4a6aa8")),
         hair="wavy", bangs="swept", ears="cow", legs="hoof", foot="hoof", horns="bull", tail=COW_TAIL, tail_look="tuft", tail_rest=TAIL_REST,
-        male=dict(hair="shaggy", horns="bull_big", outfit=dict(top=["vest"], bottom="shorts", extras=["bell_collar", "belt"])),
+        male=dict(hair="ponytail", horns="bull_big", outfit=dict(top=["vest"], bottom="shorts", extras=["bell_collar", "belt"])),
         pal=dict(SKIN=skin("fair"), HAIR="#f2eee6", FUR="#f4f2ee", LIGHT="#ffffff", MARK="#1e1c1c", EYE="#4a3020", CLOTH="#e8e2d0", TRIM="#e0b040",
                  INNER="#f0b0b0", pattern="patches", extra=dict(horn="#e8e0cc", hoof="#3a3430")),
         variants={"jersey": dict(FUR="#c8925a", HAIR="#a8723a", MARK="#8a5a2a", pattern="solid", LIGHT="#ecd0a8"),
@@ -210,7 +210,7 @@ SPECIES = {
     "yak_minotaur": dict(
         build="strong", outfit=dict(top=["sweater"], bottom="hakama", extras=["satchel"], colors=dict(cloth2="#8a2a2a")),
         hair="mane", bangs="parted", ears="cow", legs="fur", foot="hoof", horns="bull", tail=COW_TAIL, tail_look="tuft", tail_rest=TAIL_REST,
-        yak=True, male=dict(hair="mane", outfit=dict(top=["mantle"], bottom="loincloth", extras=["satchel"])),
+        yak=True, male=dict(hair="sidetail", outfit=dict(top=["sweater"], bottom="hakama", extras=["satchel"])),
         pal=dict(SKIN=skin("tan"), HAIR="#2e2218", FUR="#3e2e22", LIGHT="#6a5442", MARK="#1e1610", EYE="#2a1a10", CLOTH="#d8a838", TRIM="#c83a2a",
                  INNER="#a88a7a", pattern="solid", extra=dict(horn="#e8dcc0", hoof="#1e1a18")),
         variants={"black": dict(FUR="#1e1c1c", HAIR="#141212", LIGHT="#3a3636", MARK="#0a0808", CLOTH="#3a8a9a"),
@@ -230,9 +230,9 @@ SPECIES = {
                   "blue": dict(HAIR="#2a6a8a", FUR="#3a7a9a", LIGHT="#b8d8e8", MARK="#1a3a5a", extra=dict(horn="#d8e0e8", hoof="#1a2430", wool="#4a8ab0"))}),
     # fourteenth wave: the bronzejaw ox, a blue ox in brass: a bronze guard over her jaw and a yoke across her shoulders
     "bronzejaw_minotaur": dict(
-        build="strong", outfit=dict(top=["sarashi"], bottom="hakama", extras=["armlets", "belt"], colors=dict(cloth2="#2a3a6a", leather="#8a6a2a")),
-        hair="shaggy", bangs="messy", ears="cow", legs="fur", foot="hoof", horns="bull", tail=COW_TAIL, tail_look="tuft", tail_rest=TAIL_REST,
-        bronze=True, male=dict(hair="mane", outfit=dict(bottom="loincloth", extras=["pauldron", "armlets", "belt"])),
+        build="strong", outfit=dict(top=["bandeau", "capelet"], bottom="hakama", extras=["armlets", "belt"], colors=dict(cloth2="#2a3a6a", leather="#8a6a2a")),
+        hair="hime", bangs="blunt", ears="cow", legs="fur", foot="hoof", horns="bull", tail=COW_TAIL, tail_look="tuft", tail_rest=TAIL_REST,
+        bronze=True, male=dict(hair="bob", outfit=dict(top=["harness"], bottom="loincloth", extras=["pauldron", "armlets", "belt"])),
         pal=dict(SKIN=skin("tan"), HAIR="#1e2a5a", FUR="#2a3a7a", LIGHT="#7a8ac8", MARK="#141e4a", EYE="#e8a030", CLOTH="#e8dcc0", TRIM="#c8902a",
                  INNER="#a88a7a", pattern="solid", extra=dict(horn="#e8dcc0", hoof="#1a1614", brass="#c8902a")),
         variants={"brown": dict(HAIR="#3a2416", FUR="#5a3a24", LIGHT="#8a6a50", MARK="#2a1a10", extra=dict(horn="#e8dcc0", hoof="#1a1614", brass="#c8902a")),
@@ -241,9 +241,9 @@ SPECIES = {
                   "red": dict(HAIR="#5a1e12", FUR="#7a2e1e", LIGHT="#b0604a", MARK="#3a1208", extra=dict(horn="#e8dcc0", hoof="#1a1614", brass="#c8902a"))}),
     # tenth wave: the rhiwool, a woolly rhino (the sheep's shearable fleece in dark wool, a great horn on her brow)
     "rhiwool_minotaur": dict(
-        build="strong", outfit=dict(top=["sarashi"], bottom="loincloth", extras=["arm_wraps", "belt"], colors=dict(cloth2="#5a4030")),
-        hair="shaggy", bangs="messy", ears="cow", legs="fur", foot="hoof", tail=COW_TAIL, tail_look="tuft", tail_rest=TAIL_REST,
-        wool=True, rhorn=True, male=dict(hair="braid", outfit=dict(top=["mantle"], bottom="loincloth", extras=["arm_wraps"])),
+        build="plush", outfit=dict(top=["sweater"], bottom="shorts", extras=["arm_wraps", "belt"], colors=dict(cloth2="#5a4030")),
+        hair="bun", bangs="messy", ears="cow", legs="fur", foot="hoof", tail=COW_TAIL, tail_look="tuft", tail_rest=TAIL_REST,
+        wool=True, rhorn=True, male=dict(hair="bun", outfit=dict(top=["vest"], bottom="shorts", extras=["arm_wraps"])),
         pal=dict(SKIN=skin("tan"), HAIR="#1e1a18", FUR="#2a2422", LIGHT="#5a4e48", MARK="#120e0c", EYE="#8a2a1a", CLOTH="#c8b8a0", TRIM="#a8885a",
                  INNER="#a88a7a", pattern="solid", extra=dict(horn="#d8ccb0", hoof="#1a1614", wool="#2e2826")),
         variants={"brown": dict(FUR="#5a3a24", HAIR="#3a2416", LIGHT="#8a6a50", MARK="#2a1a10", extra=dict(horn="#d8ccb0", hoof="#1a1614", wool="#6a4a30")),

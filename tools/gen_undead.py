@@ -204,7 +204,7 @@ SPECIES = {
     # thirtieth wave: the drowned, a zombie of the cold sea, blue-green, weed in her hair; the Famished, a starved cave thing, grey and gaunt, long claws and a wide mouth, who eases when fed (`sated` hides the claws)
     "drowned_undead": dict(
         build="slim", outfit=dict(top=["sports"], bottom="shorts", extras=["arm_wraps"], colors=dict(bandage="#6a8a7a")),
-        hair="wavy", bangs="parted", ears=None, legs="bare", foot="shoe", stitches=True,
+        hair="shaggy", bangs="wispy", ears=None, legs="bare", foot="shoe", stitches=True,
         pal=dict(SKIN="#7ab0b0", HAIR="#2a5a5a", FUR="#7ab0b0", LIGHT="#c8e0dc", MARK="#1e3e4a", EYE="#5af0f0", CLOTH="#4a7a6a", TRIM="#6a8a7a", extra=dict(boot="#1e3a3a")),
         variants={"frozen": dict(SKIN="#a8c8e0", HAIR="#d8ecf8", CLOTH="#5a7a9a", EYE="#c8f4ff"), "deep": dict(SKIN="#3a6a8a", HAIR="#14283e", CLOTH="#1e3a5a", EYE="#5ae0f8"),
                   "kelp": dict(SKIN="#8ab090", HAIR="#3a6a3a", CLOTH="#3a5a2a"), "pale": dict(SKIN="#c8d4d0", HAIR="#6a7a78", CLOTH="#5a6a68")}),

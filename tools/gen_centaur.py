@@ -127,8 +127,8 @@ SPECIES = {
                   "bone": dict(HAIR="#e0d8c0", FUR="#d0c4ac", LIGHT="#f0e8d4", MARK="#8a7a68", extra=dict(tusk="#f8f0dc", tusk_band="#8a7a68", wool="#8a7a68"))}),
     # twenty-eighth wave: the Ark Seraphim, a blue lion taur with feathered wings, a gold brow, a jewelled blanket and a small gold ark on her back
     "ark_seraphim_centaur": dict(
-        build="athletic", outfit=dict(top=["bandeau"], extras=["usekh", "armlets", "belt"], colors=dict(usekh2="#e8c050")),
-        hair="hime", bangs="blunt", tail=(1, 9, 1), wings=True, ears="round", brow=True, blanket=True, ark=True,
+        build="athletic", outfit=dict(top=["mantle"], extras=["pearls", "armlets", "belt"], colors=dict(usekh2="#e8c050")),
+        hair="bun", bangs="parted", tail=(1, 9, 1), wings=True, ears="round", brow=True, blanket=True, ark=True,
         pal=dict(SKIN=skin("#d8e4f4"), HAIR="#2a4a9a", FUR="#3a5ab0", LIGHT="#c8d8f0", MARK="#1e3478", EYE="#e8c050", CLOTH="#e8c050", TRIM="#2a4a9a",
                  pattern="solid", extra=dict(wing="#dce8f8", wing_tip="#3a5ab0", brow="#e8c050", blanket="#1e3478", blanket2="#e8c050", blanket3="#c8d8f0", ark="#e8c050", ark_dark="#a87a1e")),
         variants={"white": dict(HAIR="#e8ecf4", FUR="#f0f2f8", LIGHT="#ffffff", MARK="#a8b0c8", extra=dict(wing="#ffffff", wing_tip="#c8d0e0", brow="#e8c050", blanket="#2a4a9a", blanket2="#e8c050", blanket3="#ffffff", ark="#e8c050", ark_dark="#a87a1e")),
@@ -147,8 +147,8 @@ SPECIES = {
                   "dusk": dict(HAIR="#7a6aa8", FUR="#8a7ab8", LIGHT="#e4dcf4", MARK="#44386a", EYE="#4a3a8a", extra=dict(antler="#4a3a8a"))}),
     # eighteenth wave: the palmyr, a blue deer taur in white diamonds with feathery frond antlers and a fan of a tail
     "palmyr_centaur": dict(
-        build="slim", outfit=dict(top=["halter", "capelet"], extras=["pearls", "armlets"], colors=dict(cloth2="#c8d8f8")),
-        hair="flowing", bangs="wispy", tail=(4, 7, 1.25), antlers=True, fronds=True, ears="round",
+        build="slim", outfit=dict(top=["wrap"], extras=["scarf", "armlets"], colors=dict(cloth2="#c8d8f8")),
+        hair="sidetail", bangs="swept", tail=(4, 7, 1.25), antlers=True, fronds=True, ears="round",
         pal=dict(SKIN=skin("fair"), HAIR="#a8c0f0", FUR="#3a5ac8", LIGHT="#d8e4fc", MARK="#f0f4ff", EYE="#2a3a9a", CLOTH="#2a48b0", TRIM="#e8f0ff",
                  pattern="diamonds", pattern_scale=2.4, extra=dict(antler="#c8d8f8", antler2="#3a5ac8", frond="#8aa8f0", frond_edge="#f0f4ff")),
         variants={"white": dict(FUR="#eef2fa", HAIR="#ffffff", LIGHT="#ffffff", MARK="#8aa8e0", CLOTH="#8aa8e0",
