@@ -120,7 +120,7 @@ SPECIES = {
     "kasurenijimi_undead": dict(
         build="slim", outfit=dict(top=["sweater", "capelet"], bottom="wrap_skirt", extras=["satchel", "scarf"],
                                   colors=dict(cloth2="#1e2a5a", leather="#6a4228", scarf="#c82a2a")),
-        hair="flowing", bangs="blunt", ears=None, legs="stockings", foot="shoe", smudge=True,
+        hair="sidetail", bangs="blunt", ears=None, legs="stockings", foot="shoe", smudge=True,
         pal=dict(SKIN="#f4e8e4", HAIR="#1a1e3a", FUR="#f4e8e4", LIGHT="#ffffff", MARK="#c8ccd4", EYE="#3a4a8a", CLOTH="#f4f4f8", TRIM="#1e2a5a",
                  extra=dict(stocking="#141418", boot="#2a1e18")),
         variants={"black": dict(CLOTH="#1e1e24", TRIM="#e8e8ec", extra=dict(stocking="#141418", boot="#2a1e18", cloth2="#1e1e24")),
@@ -194,7 +194,7 @@ SPECIES = {
                   "music_box": dict(SKIN="#f4f4f6", HAIR="#141418", FUR="#141418", LIGHT="#f4f4f6", MARK="#141418", EYE="#7a3ac8", CLOTH="#141418", TRIM="#f4f4f6")}),
     "mummy_undead": dict(
         build="slim", outfit=dict(top=["sarashi"], bottom="loincloth", extras=["usekh"], colors=dict(bandage="#ece4cc", cloth2="#ece4cc")),
-        hair="hime", bangs="blunt", ears=None, legs="bare", foot="shoe", mummy=True,
+        hair="bob", bangs="parted", ears=None, legs="bare", foot="shoe", mummy=True,
         pal=dict(SKIN=skin("tan"), HAIR="#1a1614", FUR="#ece4cc", LIGHT="#fff8e8", MARK="#b8a888", EYE="#5ab0e8", CLOTH="#ece4cc", TRIM="#e8c050",
                  extra=dict(boot="#ece4cc", wrap="#ece4cc")),
         variants={"aged": dict(extra=dict(boot="#d8c89a", wrap="#d8c89a", bandage="#d8c89a", cloth2="#d8c89a")),

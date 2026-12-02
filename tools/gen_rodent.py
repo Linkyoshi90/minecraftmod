@@ -60,7 +60,7 @@ SPECIES = {
     # thirty-sixth wave: the ring-tailed lemur: grey, a banded tail held high, sits with her arms out to the morning sun
     "lemur_rodent": dict(
         build="slim", outfit=dict(top=["halter"], bottom="shorts", extras=["armlets"], colors=dict(cloth2="#3a3a40")),
-        hair="pixie", bangs="messy", ears="round", legs="fur", foot="paw",
+        hair="sidetail", bangs="wispy", ears="round", legs="fur", foot="paw",
         tail=[(1.5, 1.5, 4), (1.5, 1.5, 4), (1.25, 1.25, 4), (1, 1, 3)], tail_rest=[(70, 0, 0), (10, 0, 0), (8, 0, 0), (6, 0, 0)], tail_look="fur",
         pal=dict(SKIN=skin("fair"), HAIR="#6a6a70", FUR="#9a9aa0", LIGHT="#ecece8", MARK="#1e1e22", EYE="#e8902a", CLOTH="#2e2e34", TRIM="#ecece8",
                  pattern="bars", facemark="panda"),
@@ -134,7 +134,7 @@ SPECIES = {
     # carry their props by variant (`ghs_kit`): Gregory's ring of keys, James's slingshot, Gregory Mama's soul bottles
     "house_mouse_rodent": dict(
         build="petite", outfit=dict(top=["halter", "vest"], bottom="shorts", extras=["belt"], colors=dict(cloth2="#5a4a3a", leather="#5a3a22")),
-        hair="bob", bangs="wispy", ears="mouse", legs="fur", foot="paw",
+        hair="odango", bangs="wispy", ears="mouse", legs="fur", foot="paw",
         tail=[(.75, .75, 4), (.6, .6, 4), (.5, .5, 4), (.4, .4, 3)], tail_rest=[(-10, 0, 0), (15, 0, 0), (15, 0, 0), (10, 0, 0)], tail_look="fur",
         bare_tail=True, whisker_nose=True, ghs_kit=True,
         pal=dict(SKIN=skin("fair"), HAIR="#8a8a92", FUR="#9a9aa2", LIGHT="#e8e4e0", MARK="#5a5a62", EYE="#1a1418", CLOTH="#c8a878", TRIM="#7a5a3a",
@@ -270,7 +270,7 @@ SPECIES = {
     # eighteenth wave: the pineskrell, a blue squirrel with a huge frosted tail and glowing crystal pinecones in her hair
     "pineskrell_rodent": dict(
         build="petite", outfit=dict(top=["sweater"], bottom="shorts", extras=["satchel"], colors=dict(cloth2="#2a3a6a", leather="#5a3a5a")),
-        hair="ponytail", bangs="messy", ears="tuft", legs="fur", foot="paw", cones=True, glow=["pinecone"],
+        hair="sidetail", bangs="swept", ears="tuft", legs="fur", foot="paw", cones=True, glow=["pinecone"],
         tail=[(2.5, 2.5, 4), (3.25, 3.25, 4), (3, 3, 4), (2.25, 2.25, 3)], tail_rest=[(-70, 0, 0), (55, 0, 0), (45, 0, 0), (40, 0, 0)], tail_look="fur",
         pal=dict(SKIN=skin("fair"), HAIR="#3a6ac8", FUR="#3a70c8", LIGHT="#d8ecff", MARK="#1e3a8a", EYE="#a87ae8", CLOTH="#4a8ad8", TRIM="#c8a0f0",
                  pattern="solid", extra=dict(cone="#8ae8ff", cone_scale="#4a8ae8")),

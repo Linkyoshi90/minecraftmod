@@ -224,7 +224,7 @@ SPECIES = {
     # thirteenth wave: the jaglare, a blue-patterned jaguar with a lion's mane and a tufted tail
     "jaglare_nekomata": dict(tuft=True,
         build="athletic", outfit=dict(top=["bandeau"], bottom="loincloth", extras=["armlets", "pearls"], colors=dict(cloth2="#e8c040")),
-        ears="round", hair="mane", bangs="messy", tail=((1.5, 1.5, 4), (1.5, 1.5, 4), (1.75, 1.75, 3)), tail_pattern="rosettes",
+        ears="round", hair="ponytail", bangs="messy", tail=((1.5, 1.5, 4), (1.5, 1.5, 4), (1.75, 1.75, 3)), tail_pattern="rosettes",
         pal=dict(SKIN=skin("tan"), HAIR="#1e2a6a", FUR="#3a5ab8", LIGHT="#a8c0f0", MARK="#141e5a", EYE="#f8c040", CLOTH="#e8c040", TRIM="#141e5a",
                  INNER="#e8a0b0", pattern="rosettes"),
         variants={"gold": dict(HAIR="#5a3a14", FUR="#d8a040", LIGHT="#f8e4b0", MARK="#3a240e", EYE="#5ab05a", CLOTH="#2a5a3a"),

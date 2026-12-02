@@ -142,7 +142,7 @@ SPECIES = {
                   "black": dict(HAIR="#1e1c1e", FUR="#2a282a", LIGHT="#8a8488", MARK="#121012", EYE="#e8c040", CLOTH="#a83a3a")}),
     "python_lamia": dict(
         build="curvy", outfit=dict(top=["halter"], bottom="sarong", extras=["armlets"]),
-        thick=1.15, hair="wavy",
+        thick=1.15, hair="braid", bangs="swept",
         pal=dict(SKIN=skin("tan"), HAIR="#3a2a1e", FUR="#5a3e24", LIGHT="#ece0c4", MARK="#c8a060", EYE="#c89030", CLOTH="#2e5a3a", TRIM="#d8b048",
                  pattern="blotches", facemark="scales"),
         variants={"banana": dict(FUR="#a890b0", MARK="#f0d050", HAIR="#e0c058", CLOTH="#5a3a6a"),

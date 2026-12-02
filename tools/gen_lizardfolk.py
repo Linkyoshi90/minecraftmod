@@ -119,7 +119,7 @@ SPECIES = {
     # seventeenth wave: the conch mail turtle, a little sea turtle in a scaled blue shell with a conch's spire rising from it, pearls
     "conch_turtle_lizardfolk": dict(
         build="petite", outfit=dict(top=["bandeau", "capelet"], bottom="shorts", extras=["pearls"], colors=dict(cloth2="#3a8ad8", leather="#e8c060")),
-        hair="bob", bangs="jagged", ears=None, legs="scales", foot="claw", tail=[(1.25, 1.25, 1.5), (0.75, 0.75, 1)], tail_rest=[(-50, 0, 0), (10, 0, 0)],
+        hair="bun", bangs="jagged", ears=None, legs="scales", foot="claw", tail=[(1.25, 1.25, 1.5), (0.75, 0.75, 1)], tail_rest=[(-50, 0, 0), (10, 0, 0)],
         tail_look="scale", shell="dome", conch=True,
         pal=dict(SKIN=skin("fair"), HAIR="#3a7ad8", FUR="#4a8ae0", LIGHT="#c8e0f8", MARK="#1e4a9a", EYE="#a8682a", CLOTH="#2a5ab0", TRIM="#e8c060",
                  pattern="spots", extra=dict(shell="#2a5ab0", shell_band="#8ac0f0", conch="#f0e4d0", conch_band="#3a7ad8")),
@@ -134,7 +134,7 @@ SPECIES = {
     # fifteenth wave: the crocora, a round little blue crocodile in a gold collar, a cream belly
     "crocora_lizardfolk": dict(
         build="petite", outfit=dict(top=["bandeau"], bottom="wrap_skirt", extras=["usekh", "armlets"], colors=dict(cloth2="#2a4a9a")),
-        hair="bob", bangs="blunt", ears=None, legs="scales", foot="claw", tail=[(3, 2.5, 4), (2.5, 2, 4), (2, 1.5, 3.5), (1.25, 1.25, 3)],
+        hair="ponytail", bangs="blunt", ears=None, legs="scales", foot="claw", tail=[(3, 2.5, 4), (2.5, 2, 4), (2, 1.5, 3.5), (1.25, 1.25, 3)],
         tail_rest=[(-25, 0, 0), (8, 0, 0), (6, 0, 0), (4, 0, 0)], tail_look="scale", spines=True, teeth=True,
         pal=dict(SKIN=skin("fair"), HAIR="#2a5ad8", FUR="#3a7ae8", LIGHT="#f4ecd0", MARK="#1e3a8a", EYE="#e8a030", CLOTH="#e8c050", TRIM="#2a4a9a",
                  pattern="bands", pupil=(0.9, 3.4)),

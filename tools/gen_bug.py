@@ -52,7 +52,7 @@ SPECIES = {
                   "blue": dict(HAIR="#1e2a4a", FUR="#3a5a8a", MARK="#141a2a", CLOTH="#2a3a5a", extra=dict(antenna="#141a2a", wing="#dce4f0", wing_vein="#3a5a8a", wing_alpha=170, stocking="#1e2a4a", boot="#141a2a"))}),
     # thirty-fifth wave: the dragonfly: long, jewel-green, four glassy wings, very large eyes
     "dragonfly_bug": dict(
-        build="slim", outfit=dict(top=["sports"], bottom="shorts", extras=["bracers"], colors=dict(cloth2="#14503a")), hair="pixie", bangs="swept",
+        build="slim", outfit=dict(top=["sports"], bottom="shorts", extras=["bracers"], colors=dict(cloth2="#14503a")), hair="twintails", bangs="jagged",
         ears="antenna", legs="stockings", foot="shoe", wings="insect", flies=True,
         pal=dict(SKIN=skin("fair"), HAIR="#1e7a5a", FUR="#2a9a6a", LIGHT="#a8e8c8", MARK="#0e3a2a", EYE="#c83a2a", CLOTH="#14503a", TRIM="#e8d870",
                  extra=dict(antenna="#0e3a2a", wing="#d8f0f0", wing_vein="#3a7a7a", wing_alpha=170, stocking="#1e7a5a", boot="#0e3a2a")),

@@ -50,7 +50,7 @@ SPECIES = {
                   "cinnamon": dict(FUR="#b8784a", HAIR="#a8683a", MARK="#5a2e14", LIGHT="#f0dcc8", CLOTH="#2a5a7a")}),
     "koala_marsupial": dict(
         build="petite", outfit=dict(top=["sweater"], bottom="shorts", colors=dict(cloth2="#5a5a62")),
-        hair="bob", bangs="blunt", ears="big", legs="fur", foot="paw", koala=True,
+        hair="odango", bangs="blunt", ears="big", legs="fur", foot="paw", koala=True,
         pal=dict(SKIN=skin("fair"), HAIR="#8a8a90", FUR="#9a9aa2", LIGHT="#f0f0f2", MARK="#3a3a40", EYE="#2a2a30", CLOTH="#7aa86a", TRIM="#4a4a52",
                  pattern="solid"),
         variants={"brown": dict(FUR="#8a7e72", HAIR="#7a6e62", LIGHT="#e8e0d8"),
