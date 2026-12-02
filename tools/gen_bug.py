@@ -26,7 +26,7 @@ LARVA_SEGS = [("seg_1", 4, 6.5, 3.5), ("seg_2", 4.25, 3.5, 3.5), ("seg_3", 4, 3.
 SPECIES = {
     # thirty-eighth wave: the tardigrade: a round, wrinkled, eight-legged water bear of a girl who cannot be stopped
     "tardigrade_bug": dict(
-        build="curvy", outfit=dict(top=["sweater"], bottom="shorts", colors=dict(cloth2="#a89a8a")), hair="bob", bangs="blunt",
+        build="curvy", outfit=dict(top=["sweater"], bottom="shorts", colors=dict(cloth2="#a89a8a")), hair="odango", bangs="messy",
         ears="antenna", legs="stockings", foot="shoe", gaster=True,
         pal=dict(SKIN=skin("fair"), HAIR="#a89a8a", FUR="#c8bcac", LIGHT="#ece4d8", MARK="#8a7a6a", EYE="#2a2a30", CLOTH="#c8bcac", TRIM="#8a7a6a",
                  extra=dict(antenna="#8a7a6a", stocking="#a89a8a", boot="#7a6a5a")),

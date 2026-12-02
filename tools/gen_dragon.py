@@ -211,7 +211,7 @@ SPECIES = {
                   "mint": dict(HAIR="#c8f0e0", FUR="#d8f4ea", MARK="#6ab89a", EYE="#3a9a7a"),
                   "black": dict(HAIR="#2a2430", FUR="#3a3440", MARK="#8a7aa8", EYE="#e83a5a")}),
     "wyvern_dragon": dict(
-        build="slim", outfit=dict(top=["sports"], bottom="shorts", extras=["belt"]), hair="shaggy", bangs="messy", ears=None, legs="scales", foot="claw",
+        build="slim", outfit=dict(top=["sports"], bottom="shorts", extras=["belt"]), hair="pixie", bangs="messy", ears=None, legs="scales", foot="claw",
         tail=DRAGON_TAIL, tail_look="spade", tail_rest=[(-30, 0, 0), (8, 0, 0), (8, 0, 0), (6, 0, 0)], horns="dragon", wings="dragon", wing_scale=1.15,
         flies=True,
         pal=dict(SKIN=skin("tan"), HAIR="#a87a4a", FUR="#c8a06a", LIGHT="#f0dcb0", MARK="#5a3a1e", EYE="#e8d83a", CLOTH="#5a3a1e", TRIM="#c8a050",

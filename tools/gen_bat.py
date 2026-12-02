@@ -49,7 +49,7 @@ SPECIES = {
     # seventeenth wave: the frondbat, a blue bat with leafy wings and a crown of white flowers, at home in the canopy
     "frond_bat": dict(
         build="slim", outfit=dict(top=["halter"], bottom="wrap_skirt", extras=["armlets", "pearls"], colors=dict(cloth2="#3a7a5a")),
-        hair="wavy", bangs="parted", ears="big", legs="bare", foot="paw", wings="bat", wing_scale=1.0, flies=True, flowers=True,
+        hair="ponytail", bangs="swept", ears="big", legs="bare", foot="paw", wings="bat", wing_scale=1.0, flies=True, flowers=True,
         pal=dict(SKIN=skin("fair"), HAIR="#2a50b8", FUR="#3a60c8", LIGHT="#c8d8f4", MARK="#14286a", EYE="#3a7ae8", CLOTH="#3a7a5a", TRIM="#e8c060",
                  INNER="#e8c0a0", pattern="solid", extra=dict(wing="#3a8a8a", wing_bone="#1e3a6a", boot="#1e2a5a", bloom="#f8f4ec", bloom_in="#f0c040",
                                                               crown_leaf="#5a9a5a")),

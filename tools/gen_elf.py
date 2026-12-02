@@ -20,7 +20,7 @@ SPECIES = {
     # forty-first wave: the doppelganger, a changeling of the fey roads who wears other faces; her own is ash-violet and silver
     "doppelganger_elf": dict(
         build="slim", outfit=dict(top=["corset", "mantle"], bottom="wrap_skirt", extras=["bracers"], colors=dict(cloth2="#1e1a26")),
-        hair="hime", bangs="wispy", ears=None, legs="stockings", foot="shoe",
+        hair="ponytail", bangs="wispy", ears=None, legs="stockings", foot="shoe",
         pal=dict(SKIN="#8a7e98", HAIR="#dcdce8", FUR="#8a7e98", LIGHT="#b8b0c8", MARK="#3a3048", EYE="#d8e0f0", CLOTH="#24202e", TRIM="#c8ccdc",
                  extra=dict(boot="#14121a", stocking="#1e1a26", pelt="#2a2434")),
         variants={"ash": dict(SKIN="#8a8a8e", HAIR="#3a3a40", CLOTH="#2a2a30", TRIM="#9a9aa4"),
@@ -402,7 +402,7 @@ def anim_extra(an, sp, d):
 # a pale woman inside a turning ring of them; the Norn, a weaver of fate in undyed wool
 SPECIES["knocker_elf"] = dict(
     build="strong", outfit=dict(top=["sweater"], bottom="shorts", extras=["belt"], colors=dict(leather="#5a3a22", cloth2="#4a3a2a")),
-    hair="braid", bangs="messy", ears="elf", legs="bare", foot="shoe",
+    hair="bun", bangs="messy", ears="elf", legs="bare", foot="shoe",
     pal=dict(SKIN=skin("tan"), HAIR="#7a4a22", FUR="#7a4a22", LIGHT="#d8b890", MARK="#4a2a14", EYE="#3a2a1a", CLOTH="#8a6a3a", TRIM="#c8a040", extra=dict(boot="#3a2a1a")),
     variants={"copper": dict(HAIR="#c8622a", CLOTH="#5a6a3a", extra=dict(boot="#3a2a1a")), "soot": dict(SKIN=skin("fair"), HAIR="#2a2622", CLOTH="#3a3a42", extra=dict(boot="#1e1a18")),
               "tin": dict(HAIR="#a8a8b0", CLOTH="#5a6270", extra=dict(boot="#3a3a42")), "ochre": dict(HAIR="#c89a4a", CLOTH="#a87a2a", extra=dict(boot="#3a2a1a"))})

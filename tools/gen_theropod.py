@@ -51,7 +51,7 @@ SPECIES = {
     # the fernstalker: navy and white, a feathered tail, three small fern fronds at her back and a feather crest
     "fernstalker_theropod": dict(
         build="athletic", outfit=dict(top=["bandeau", "harness"], bottom="loincloth", extras=["bracers"], colors=dict(leather="#2a2a3a", cloth2="#2a3a7a")),
-        hair="shaggy", bangs="jagged", ears=None, legs="bare", foot="claw", tail=TAIL, tail_look="fur", ferns=True,
+        hair="ponytail", bangs="jagged", ears=None, legs="bare", foot="claw", tail=TAIL, tail_look="fur", ferns=True,
         pal=dict(SKIN=skin("fair"), HAIR="#1e2a5a", FUR="#2a3a7a", LIGHT="#e8eef8", MARK="#0e1630", EYE="#c83a2a", CLOTH="#2a3a7a", TRIM="#e8eef8",
                  pupil=(0.9, 3.4), extra=dict(frond="#8ab04a", frond_vein="#4a6a1e", feather="#1e2a5a", feather_tip="#e8eef8", claw="#e8eef8")),
         variants={"green": dict(HAIR="#1e4a2a", FUR="#2a6a3a", MARK="#0e2a14", CLOTH="#2a6a3a", EYE="#e8c040",

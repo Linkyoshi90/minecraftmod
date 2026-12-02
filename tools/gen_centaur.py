@@ -52,7 +52,7 @@ SPECIES = {
     # thirty-second wave: the donkey: grey with a cross on her back, long ears, a pale muzzle, and a very firm opinion
     "donkey_centaur": dict(
         build="strong", outfit=dict(top=["bandeau", "vest"], extras=["belt", "pouch", "scarf"], colors=dict(leather="#6a4a2a", scarf="#c8483a")),
-        hair="shaggy", bangs="messy", tail=(1.5, 8, 1.5),
+        hair="pixie", bangs="messy", tail=(1.5, 8, 1.5),
         pal=dict(SKIN=skin("fair"), HAIR="#3a3430", FUR="#8a8078", LIGHT="#d8d0c4", MARK="#3a3430", EYE="#3a2a1e", CLOTH="#c8b890", TRIM="#6a4a2a",
                  pattern="solid"),
         variants={"brown": dict(FUR="#7a5a3e", HAIR="#3a2818", MARK="#2a1c10", LIGHT="#c8b090"),
@@ -88,7 +88,7 @@ SPECIES = {
     # twenty-seventh wave: the shedim, a spirit of Jewish lore drawn as a soft deer-fox taur: long ears, little antlers, a thick mane and a bushy tail
     "shedim_centaur": dict(
         build="petite", outfit=dict(top=["bandeau"], colors=dict(cloth2="#5a8ad0")),
-        hair="wavy", bangs="swept", tail=(3, 3, 2), antlers=True, ears="fox",
+        hair="twintails", bangs="swept", tail=(3, 3, 2), antlers=True, ears="fox",
         pal=dict(SKIN=skin("#d8e8f8"), HAIR="#7aa8e0", FUR="#8ab4e8", LIGHT="#dceaf8", MARK="#3a6ab0", EYE="#2a5ab0", CLOTH="#5a8ad0", TRIM="#dceaf8",
                  pattern="solid", extra=dict(antler="#7aa8e0")),
         variants={"gold": dict(SKIN=skin("#fbeec0"), HAIR="#f4d040", FUR="#f8d850", LIGHT="#fff4c0", MARK="#c89a1e", EYE="#a8641e", CLOTH="#e8a830", extra=dict(antler="#f4d040")),
@@ -172,7 +172,7 @@ SPECIES = {
     # seventeenth wave: the lamassu, the winged, horned lion-bodied guardian of Assyrian gates, long grey curls down her back
     "lamassu_centaur": dict(
         build="athletic", outfit=dict(top=["bandeau"], extras=["usekh", "armlets", "belt"], colors=dict(usekh2="#3a4a6a")),
-        hair="wavy", tail=(1, 9, 1), wings=True, horns=True, ears="round",
+        hair="braid", bangs="swept", tail=(1, 9, 1), wings=True, horns=True, ears="round",
         pal=dict(SKIN=skin("fair"), HAIR="#5a6474", FUR="#7a8494", LIGHT="#c8ccd4", MARK="#3a424c", EYE="#3a6a9a", CLOTH="#c8a050", TRIM="#3a4a6a",
                  pattern="solid", extra=dict(wing="#a8acb4", wing_tip="#4a525c", horn="#5a4a3a")),
         variants={"gold": dict(FUR="#c8964e", LIGHT="#ecd2a0", MARK="#6a4422", HAIR="#3a2a1a", CLOTH="#2a4a9a",
@@ -184,7 +184,7 @@ SPECIES = {
                                  extra=dict(wing="#3a3438", wing_tip="#141214", horn="#c8a050"))}),
     "horse_centaur": dict(
         build="athletic", outfit=dict(top=["bandeau", "harness"], extras=["bracers", "belt"]),
-        hair="flowing", tail=(2, 9, 2),
+        hair="mane", bangs="parted", tail=(2, 9, 2),
         pal=dict(SKIN=skin("fair"), HAIR="#2a1c16", FUR="#7a4426", LIGHT="#a8704a", MARK="#1e1612", EYE="#5a3a22", CLOTH="#2a4a6a", TRIM="#d8b860",
                  pattern="solid", extra=dict(socks=True)),
         variants={"chestnut": dict(FUR="#a85a2a", HAIR="#8a4a22", MARK="#7a3e1a", CLOTH="#3a5a3a"),

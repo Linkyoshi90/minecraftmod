@@ -229,7 +229,7 @@ SPECIES = {
                   "shell_trooper": dict(SKIN=skin("#f0d060"), FUR="#f0d060", HAIR="#e8c040", LIGHT="#fff0b0", MARK="#c8a030", EYE="#1e1e1e", CLOTH="#f8f4ec", TRIM="#d82a2a", extra=dict(shell="#3aa83a", shell_band="#f8f8f4", cloth2="#d82a2a"))}),
     "snapping_turtle_lizardfolk": dict(
         build="strong", outfit=dict(top=["halter", "vest"], bottom="sarong", extras=["belt", "pouch"], colors=dict(cloth2="#3a4a2a", leather="#4a3a2a")),
-        hair="shaggy", bangs="messy", ears=None, legs="scales", foot="claw", tail=[(2.5, 2, 4), (2, 1.75, 4), (1.5, 1.25, 3.5), (1, 1, 3)],
+        hair="pixie", bangs="messy", ears=None, legs="scales", foot="claw", tail=[(2.5, 2, 4), (2, 1.75, 4), (1.5, 1.25, 3.5), (1, 1, 3)],
         tail_rest=DROOP, tail_look="scale", spines=True, shell=True,
         pal=dict(SKIN=skin("olive"), HAIR="#3a4a22", FUR="#6a5a42", LIGHT="#a89a7a", MARK="#3a3024", EYE="#c8a040", CLOTH="#5a6a4a", TRIM="#a8987a",
                  pattern="bands", pupil=(1.4, 1.4), extra=dict(shell="#3e3424", shell_band="#24201a")),
@@ -254,7 +254,7 @@ SPECIES = {
                   "black": dict(FUR="#141418", HAIR="#0a0a0c", MARK="#c83a3a", EYE="#c83a3a", extra=dict(shell="#0e0e10", shell_band="#3a3a40"))}),
     "red_eared_slider_lizardfolk": dict(
         build="petite", outfit=dict(top=["halter"], bottom="shorts", extras=["armlets"], colors=dict(cloth2="#c83a2a")),
-        hair="sidetail", bangs="swept", ears=None, legs="scales", foot="claw", tail=[(1.5, 1.5, 2), (1, 1, 1.5)], tail_rest=[(-50, 0, 0), (10, 0, 0)],
+        hair="bun", bangs="parted", ears=None, legs="scales", foot="claw", tail=[(1.5, 1.5, 2), (1, 1, 1.5)], tail_rest=[(-50, 0, 0), (10, 0, 0)],
         tail_look="scale", shell=True,
         pal=dict(SKIN=skin("peach"), HAIR="#3a6a2a", FUR="#5a8a3a", LIGHT="#e8e07a", MARK="#d83a2a", EYE="#c8a030", CLOTH="#e8d8a8", TRIM="#d83a2a",
                  pattern="stripes", extra=dict(shell="#4a6a2a", shell_band="#c8c050")),

@@ -250,7 +250,7 @@ SPECIES = {
     # twelfth wave: the gremlin, a little green tinkerer with huge ears and a spanner
     "gremlin_devil": dict(
         build="petite", outfit=dict(top=["halter"], bottom="wrap_skirt", extras=["belt"], colors=dict(cloth2="#3a4a2a", leather="#5a3a22")),
-        hair="wavy", bangs="parted", ears="big", legs="bare", foot="shoe", spanner=True,
+        hair="pixie", bangs="messy", ears="big", legs="bare", foot="shoe", spanner=True,
         pal=dict(SKIN="#b8c890", HAIR="#5a8ad8", FUR="#b8c890", LIGHT="#e0e8c0", MARK="#7a8a5a", EYE="#3a8a4a", CLOTH="#7a9a5a", TRIM="#c8a040",
                  INNER="#e8b0a0", extra=dict(boot="#5a3a22")),
         variants={"blue": dict(SKIN="#98b8d8", FUR="#98b8d8", LIGHT="#d0e0f0", MARK="#5a7a9a", HAIR="#2a4a8a", CLOTH="#4a6a9a"),
@@ -628,7 +628,7 @@ def build_hook(r, g, d):
 # twenty-sixth wave: Lilith of Jewish legend, night-blue hair, ram's horns, great bat wings, a blue leotard and long gloves; she flies
 SPECIES["lilith_devil"] = dict(
     build="curvy", outfit=dict(top=["corset"], bottom="shorts", extras=["armlets"], colors=dict(cloth2="#2a4a9a")),
-    hair="wavy", bangs="swept", ears="elf", legs="stockings", foot="shoe", tail=SPADE, tail_look="spade", tail_rest=SPADE_REST, horns="ram", wings="bat", wing_scale=1.5, flies=True,
+    hair="ponytail", bangs="parted", ears="elf", legs="stockings", foot="shoe", tail=SPADE, tail_look="spade", tail_rest=SPADE_REST, horns="ram", wings="bat", wing_scale=1.5, flies=True,
     pal=dict(SKIN=skin("#cfe0f4"), HAIR="#5a8ad0", FUR="#5a8ad0", LIGHT="#d8e8f8", MARK="#1e3468", EYE="#2a5ac8", CLOTH="#2a4a9a", TRIM="#1e3468",
              pupil=(1.6, 2.4), extra=dict(horn="#1e2a58", wing="#2a3a78", wing_bone="#141e48", tail_col="#1e2a58", stocking="#1e3468", boot="#1e3468")),
     variants={"black": dict(SKIN=skin("pale"), HAIR="#1a1820", FUR="#1a1820", CLOTH="#1a1820", TRIM="#a81e2a", EYE="#c81e2a", extra=dict(horn="#141218", wing="#26222a", wing_bone="#0e0c10", tail_col="#141218", stocking="#141218", boot="#141218")),

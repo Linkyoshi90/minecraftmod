@@ -130,7 +130,7 @@ SPECIES = {
     # nineteenth wave: the draugr, the barrow-dweller of the sagas, corpse grey with pale glowing eyes, in a tattered dress
     "draugr_undead": dict(
         build="slim", outfit=dict(top=["sweater"], bottom="wrap_skirt", extras=["belt", "arm_wraps"], colors=dict(cloth2="#4a5a7a", bandage="#8a8478")),
-        hair="shaggy", bangs="messy", ears=None, legs="bare", foot="shoe", tattered=True,
+        hair="braid", bangs="messy", ears=None, legs="bare", foot="shoe", tattered=True,
         pal=dict(SKIN="#a8aca0", HAIR="#8a7e70", FUR="#a8aca0", LIGHT="#d0d4c8", MARK="#5a5e54", EYE="#a8e8f8", CLOTH="#5a6a8a", TRIM="#3a4a6a",
                  extra=dict(boot="#3a3430")),
         variants={"blue": dict(SKIN="#7a8aa8", FUR="#7a8aa8", HAIR="#3a3e4a", EYE="#e8f8ff", CLOTH="#4a4a5a"),

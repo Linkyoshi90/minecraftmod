@@ -74,7 +74,7 @@ SPECIES = {
     # nineteenth wave: the tuskin, a shaggy blue mammoth girl, white cheeks, great tusks bound with iron
     "tuskin_minotaur": dict(
         build="strong", outfit=dict(top=["sarashi"], bottom="loincloth", extras=["arm_wraps", "belt", "bracers"], colors=dict(cloth2="#3a3a4a")),
-        hair="shaggy", bangs="messy", ears="cow", legs="fur", foot="hoof", tail=[(1, 1, 3), (1.5, 1.5, 1.5)], tail_look="tuft",
+        hair="bun", bangs="jagged", ears="cow", legs="fur", foot="hoof", tail=[(1, 1, 3), (1.5, 1.5, 1.5)], tail_look="tuft",
         tail_rest=[(-15, 0, 0), (10, 0, 0)], wool=True, tusks=True,
         male=dict(hair="shaggy", outfit=dict(bottom="loincloth", extras=["arm_wraps", "belt", "bracers"], colors=dict(cloth2="#3a3a4a"))),
         pal=dict(SKIN=skin("fair"), HAIR="#2a4ab8", FUR="#2a48b0", LIGHT="#8aa8f0", MARK="#14246a", EYE="#c83a5a", CLOTH="#3a3a4a", TRIM="#8a8a9a",
@@ -165,7 +165,7 @@ SPECIES = {
     "aurochs_minotaur": dict(
         build="strong", outfit=dict(top=["sarashi"], bottom="loincloth", extras=["arm_wraps", "belt"]),
         hair="ponytail", bangs="parted", ears="cow", legs="hoof", foot="hoof", horns="bull_big", tail=COW_TAIL, tail_look="tuft", tail_rest=TAIL_REST,
-        male=dict(hair="mane", outfit=dict(top=["harness"], bottom="loincloth", extras=["arm_wraps"])),
+        male=dict(hair="ponytail", outfit=dict(top=["harness"], bottom="loincloth", extras=["arm_wraps"])),
         pal=dict(SKIN=skin("peach"), HAIR="#1a1614", FUR="#1e1a18", LIGHT="#c8b8a0", MARK="#0e0c0a", EYE="#3a2a1a", CLOTH="#d8cfbc", TRIM="#a88a5a",
                  INNER="#a88a7a", pattern="solid", extra=dict(horn="#f0e6d0", horn_tip="#2a2420", hoof="#1a1614")),
         variants={"red": dict(FUR="#6a2e1a", HAIR="#4a1e10", LIGHT="#c8987a"),
@@ -175,7 +175,7 @@ SPECIES = {
     "water_buffalo_minotaur": dict(
         build="athletic", outfit=dict(top=["bandeau"], bottom="sarong", extras=["satchel"], colors=dict(cloth2="#3a7a6a")),
         hair="sidetail", bangs="wispy", ears="cow", legs="hoof", foot="hoof", horns="buffalo", tail=COW_TAIL, tail_look="tuft", tail_rest=TAIL_REST,
-        male=dict(hair="flowing", outfit=dict(top=["sarashi"], bottom="hakama", extras=["satchel"], colors=dict(cloth2="#3a7a6a"))),
+        male=dict(hair="hime", outfit=dict(top=["sarashi"], bottom="hakama", extras=["satchel"], colors=dict(cloth2="#3a7a6a"))),
         pal=dict(SKIN=skin("tan"), HAIR="#2a2a2e", FUR="#4a4a50", LIGHT="#8a8a90", MARK="#2a2a2e", EYE="#2a2018", CLOTH="#e8b040", TRIM="#c87a2a",
                  INNER="#a88a8a", extra=dict(horn="#3a3632", hoof="#2a2624")),
         variants={"black": dict(FUR="#1e1e22", HAIR="#141418", LIGHT="#4a4a50"),
@@ -209,7 +209,7 @@ SPECIES = {
                   "brindle": dict(FUR="#6a4428", HAIR="#8a5a34", LIGHT="#a87a54", MARK="#3a2414", pattern="stripes", CLOTH="#4a7a3a")}),
     "yak_minotaur": dict(
         build="strong", outfit=dict(top=["sweater"], bottom="hakama", extras=["satchel"], colors=dict(cloth2="#8a2a2a")),
-        hair="mane", bangs="parted", ears="cow", legs="fur", foot="hoof", horns="bull", tail=COW_TAIL, tail_look="tuft", tail_rest=TAIL_REST,
+        hair="twintails", bangs="parted", ears="cow", legs="fur", foot="hoof", horns="bull", tail=COW_TAIL, tail_look="tuft", tail_rest=TAIL_REST,
         yak=True, male=dict(hair="sidetail", outfit=dict(top=["sweater"], bottom="hakama", extras=["satchel"])),
         pal=dict(SKIN=skin("tan"), HAIR="#2e2218", FUR="#3e2e22", LIGHT="#6a5442", MARK="#1e1610", EYE="#2a1a10", CLOTH="#d8a838", TRIM="#c83a2a",
                  INNER="#a88a7a", pattern="solid", extra=dict(horn="#e8dcc0", hoof="#1e1a18")),

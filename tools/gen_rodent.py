@@ -156,7 +156,7 @@ SPECIES = {
     # twentieth wave: the sobolnik, a blue sable: big dark eyes, a white face and chest, frosty swirls, a bushy tail, a little gem
     "sobolnik_rodent": dict(
         build="slim", outfit=dict(top=["halter", "capelet"], bottom="shorts", extras=["scarf"], colors=dict(cloth2="#2a3a6a", scarf="#e8f0f8")),
-        hair="sidetail", bangs="messy", ears="round", legs="fur", foot="paw",
+        hair="twintails", bangs="messy", ears="round", legs="fur", foot="paw",
         tail=[(2, 2, 4), (2.5, 2.5, 4), (2.25, 2.25, 3.5)], tail_rest=[(-25, 0, 0), (15, 0, 0), (12, 0, 0)], tail_look="fur", pendant=True,
         pal=dict(SKIN=skin("fair"), HAIR="#3a5a9a", FUR="#4a6aa8", LIGHT="#eef4fc", MARK="#1e2e5a", EYE="#1a1e2e", CLOTH="#5a7ac8", TRIM="#e8f0f8",
                  pattern="dapple", extra=dict(amber="#5ac8f0")),

@@ -223,7 +223,7 @@ SPECIES = {
                   "blush": dict(FUR="#f4dce0", HAIR="#f8e8ec", MARK="#d8a8b0", CLOTH="#e8a8b8"), "ice": dict(FUR="#c8ecf8", HAIR="#d8f4fc", MARK="#8ac0d8", CLOTH="#5a9ad0")}),
     "olm_mermaid": dict(
         build="slim", outfit=dict(top=["halter"], colors=dict()),
-        ears="fin", hair="wavy", bangs="blunt", fluke=(6, .75, 3), eyeless=True,
+        ears="fin", hair="bob", bangs="wispy", fluke=(6, .75, 3), eyeless=True,
         pal=dict(SKIN=skin("#f4d8d0"), HAIR="#f0c8c0", FUR="#f0d0c8", LIGHT="#fcecE8", MARK="#d89a94", EYE="#f4d8d0", CLOTH="#d89a94", TRIM="#f0c8c0", pattern="solid", extra=dict(belly_white=True)),
         variants={"white": dict(FUR="#f4f0ec", HAIR="#f8f4f0", MARK="#c8c0b8", CLOTH="#c8c0b8"), "black": dict(FUR="#3a3440", HAIR="#2a2630", MARK="#14121a", LIGHT="#6a6470", CLOTH="#14121a"),
                   "peach": dict(FUR="#f8d8b8", HAIR="#f8c8a0", MARK="#d89a6a", CLOTH="#d89a6a"), "lilac": dict(FUR="#e0d0f0", HAIR="#d8c0ec", MARK="#a890c8", CLOTH="#a890c8")}),
