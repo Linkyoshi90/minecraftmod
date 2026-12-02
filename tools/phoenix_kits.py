@@ -132,9 +132,10 @@ def build_model():
         side += [C("braid", [-6.0, 25.3 - 1.75 * j, -0.75 + 0.15 * j], pivot=[-5.25, 26.2, 0], rotation=[0, 0, -4]) for j in range(5)]
         side.append(C("bead", [-5.625, 16.0, -0.15]))
         back = [HG("strand_m1" if i % 2 else "strand_m2", -4.8 + 0.96 * i, 26.8, 4.9 + 0.3 * (i % 3), (-4.8 + 0.96 * i) * 1.6, 6) for i in range(11)]
-    elif k == "zhuque":                                 # hair up in two buns; a few long locks behind
+    elif k == "zhuque":                                 # hair up in two buns, the nape short; two longer locks behind
         side = [HG("strand_m1", -6.1, 26.2, -3.2, -6, 0)]
-        back = [HG("strand_m1" if i % 2 else "strand_m2", -3.8 + 0.95 * i, 26.0, 4.8, (-3.8 + 0.95 * i) * 1.2, 5) for i in range(9)]
+        back = [HG("strand_s1" if i % 2 else "strand_s2", -3.8 + 0.95 * i, 26.6, 4.8, (-3.8 + 0.95 * i) * 1.8, 12) for i in range(9)]
+        back += [HG("strand_m1", -1.2, 26.0, 5.2, -4, 4), HG("strand_m2", 1.2, 26.0, 5.2, 4, 4)]
     else:                                               # ziz: long hair streaming back in the high wind
         side = [HG(*s_) for s_ in (("strand_m1", -6.1, 26.2, -3.4, -14, 0), ("strand_l1", -6.4, 25.8, -1.6, -18, 6),
                                    ("strand_l2", -6.3, 26.2, 0.6, -20, 12), ("strand_l1", -6.0, 26.2, 2.4, -22, 16))]

@@ -294,14 +294,14 @@ def build_model():
     bone("eyelids", "head", [0, 23.5 + L, -3.8], [C("eyelids", [-3.25, 21.75, -3.9])])
     bone("mouth", "head", [0, 21 + L, -3.8], [C("mouth", [-0.875, 20.25, -3.9])])
 
-    side = [("strand_m1", -6.1, 26.2, -3.4, -6, 0), ("strand_m2", -6.3, 25.2, -2.0, -9, 0),
-            ("strand_m1", -6.2, 26.2, 0.8, -7, 3), ("strand_m2", -6.0, 26.2, 2.4, -10, 4)]
+    # a round chin-length bob, flaring out like an owl's facial disc (the sparrow keeps the long hair)
+    side = [("strand_s1", -6.1, 26.2, -3.4, -8, 0), ("strand_m1", -6.4, 26.0, -1.6, -12, 2), ("strand_s2", -6.2, 26.2, 0.6, -14, 6),
+            ("strand_s1", -5.9, 26.2, 2.4, -16, 10)]
     bone("hair_side_r", "head", [-4.7, 27 + L, 0], [HG(*s) for s in side], mirror=True)
     back = []
-    names = ["strand_m1", "strand_l1", "strand_m2", "strand_l2", "strand_m1"]
-    for i in range(11):
-        x = -4.8 + 0.96 * i
-        back.append(HG(names[i % 5], x, 26.8, 4.9 + 0.3 * (i % 3), x * 1.6, 5 + 2 * (i % 3)))
+    for i in range(10):
+        x = -4.6 + 1.02 * i
+        back.append(HG("strand_s1" if i % 2 else "strand_s2", x, 27.0, 4.9 + 0.3 * (i % 3), x * 2.4, 16 + 2 * (i % 2)))
     bone("hair_back", "head", [0, 27 + L, 4.5], back)
 
     bone("arm_r", "body", [-3.25, 19.5 + L, 0], [C("arm_up", [-4.0, 16, -0.75])], mirror=True)
