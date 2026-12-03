@@ -9,6 +9,9 @@
 Variants are her three shades, from her diet (FlamingoHarpy): pink (the default, flamingo_harpy.png), pale and white.
 Keep in sync with FlamingoHarpy.Variant.
 
+The shipped adult geo and the three shade textures were adjusted by hand after this generator
+(a rounder body, and a neck and bill with their own paint). Running this script overwrites those files.
+
 Field guide: she stands on one leg in warm shallows with her flock, and her pink comes from the fish she eats.
 Design: pink hair and feathers with black flight feathers, a pale pink bib, a pale beak with a bent black tip worn as
 a headpiece over her brow, a skirt of pink feathers, and very long pink legs. Extra animations: "stand1" (on one leg)

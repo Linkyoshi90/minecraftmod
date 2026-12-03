@@ -225,13 +225,19 @@ SPECIES = {
                                leg=R((50, 54, 64), (74, 78, 90), (100, 104, 118)),
                                iris=R((120, 80, 10), (180, 130, 20), (230, 184, 50), (250, 222, 130)), skin=SKIN,
                                deco="plain", tufts=2),
-    "flamingo_harpy": dict(k=0.9, legh=4.0, eye=1.0,
-                           down=R((214, 150, 166), (232, 176, 190), (244, 200, 210), (250, 220, 228), (255, 238, 242)),
-                           belly=R((240, 210, 218), (248, 226, 232), (254, 240, 244), (255, 250, 252)),
-                           wing=R((200, 120, 140), (226, 150, 168), (242, 180, 194), (250, 206, 216)),
-                           leg=R((190, 120, 130), (220, 150, 160), (240, 180, 188)),
-                           iris=R((150, 110, 10), (200, 160, 20), (236, 200, 50), (250, 230, 120)), skin=SKIN,
-                           deco="plain", tufts=2),
+    # a flamingo chick: grey down with her mother's pink only in the crest and the legs, a short thick neck,
+    # and a straight pale bill. The hook and the black tip come in when she grows up.
+    "flamingo_harpy": dict(k=0.92, legh=3.2, legw=2.15, eye=1.12, bigfeet=True, chick="flamingo", tufts=4,
+                           head_size=(8.6, 7.6, 7.4), body_size=(7.4, 5.6, 6.6),
+                           down=R((148, 144, 146), (176, 170, 172), (204, 196, 198), (226, 216, 218), (244, 234, 236)),
+                           belly=R((196, 190, 190), (214, 208, 208), (228, 222, 222), (240, 234, 234)),
+                           wing=R((128, 122, 126), (160, 152, 156), (190, 180, 184), (214, 202, 206)),
+                           leg=R((196, 128, 142), (224, 158, 170), (242, 188, 196), (250, 214, 218)),
+                           iris=R((140, 100, 12), (190, 148, 22), (228, 188, 48), (248, 222, 116)), skin=SKIN_PALE,
+                           crest=R((206, 132, 150), (228, 162, 178), (244, 192, 204), (252, 218, 226)),
+                           bill=R((236, 214, 212), (246, 226, 222), (252, 236, 232), (255, 246, 242)),
+                           bill_tip=R((168, 142, 146), (190, 164, 168), (210, 186, 190)),
+                           deco="plain"),
     "toucan_harpy": dict(k=0.86, legh=2.6, eye=1.0,
                          down=R((14, 14, 18), (28, 28, 34), (46, 46, 54), (70, 70, 80), (104, 104, 116)),
                          belly=R((214, 214, 208), (236, 236, 230), (248, 248, 244), (255, 255, 255)),
@@ -251,14 +257,28 @@ SPECIES = {
 
 def sizes(sp):
     e = sp["eye"]
+    hw, hh, hd = sp.get("head_size", (8, 7, 7))
+    bw, bh, bd = sp.get("body_size", (6, 5, 5))
+    legw = sp.get("legw", 1.5)
     s = {
-        "head": (8, 7, 7), "cap": (8, 2.25, 7, ("down",)), "tuft": (1.5, 2, 1.5), "tuft_tall": (1.5, 3, 1.5), "ear": (1.5, 3, 1.5),
+        "head": (hw, hh, hd), "cap": (hw, 2.25, hd, ("down",)), "tuft": (1.5, 2, 1.5), "tuft_tall": (1.5, 3, 1.5), "ear": (1.5, 3, 1.5),
         "eyelids": (6.4 * e if e < 1.2 else 7.4, 2.5 * e, .25),
-        "body": (6, 5, 5), "belly": (4, 3.5, .5), "bellyfluff": (4.5, 1.5, 1),
+        "body": (bw, bh, bd), "belly": (4, 3.5, .5), "bellyfluff": (4.5, 1.5, 1),
         "wing": (1.25, 4, 3.5), "wingtip": (1, 2.25, 3),
         "tail": (3, 1.5, 2), "tailf": (1, 2.5, .5),
-        "leg": (1.5, sp["legh"], 1.5), "foot": (3 if sp.get("bigfeet") else 2.5, .5, 3 if sp.get("bigfeet") else 2.5), "toe": (.5, .5, 1),
+        "leg": (legw, sp["legh"], legw), "foot": (3 if sp.get("bigfeet") else 2.5, .5, 3 if sp.get("bigfeet") else 2.5), "toe": (.5, .5, 1),
     }
+    if sp.get("chick") == "flamingo":
+        s["cap"] = (hw * 0.55, 1.35, hd * 0.55, ("down",))
+        s["tuft"] = (1.8, 2.8, 1.8)
+        s["neck"] = (2.05, 2.85, 2.05)
+        s["beak"] = (1.45, 1.05, 2.9)
+        s["beak_tip"] = (0.95, 0.7, 1.15)
+        s["beak_lo"] = (1.2, 0.5, 2.35)
+        s["puff"] = (2.05, 2.15, 2.05)
+        s["belly"] = (3.0, 2.2, 0.4)
+        s["wing"] = (1.15, 2.9, 2.5)
+        s["wingtip"] = (0.9, 1.5, 2.0)
     return s
 
 
@@ -360,6 +380,47 @@ def paint(sp, name):
             for xx in range(pw):
                 T[py0 + yy][px0 + xx] = pick(skin, 0.55, xx, yy)
 
+    if sp.get("chick") == "flamingo":
+        crest = sp["crest"]
+        bill, tipc = sp["bill"], sp["bill_tip"]
+        pt("cap", "all", C.surface(crest, 5, 0.72, 0.16))
+        pt("tuft", "all", C.surface(crest, 8, 0.78, 0.2))
+        pt("tuft_tall", "all", C.surface(crest, 8, 0.82, 0.2))
+        pt("neck", "all", C.surface(down, 4, 0.58, 0.16))
+        pt("puff", "all", C.surface(down, 6, 0.7, 0.22))
+
+        def along(f, x, y, w, h):
+            if f == "north":
+                return 1.0
+            if f == "south":
+                return 0.0
+            if f == "east":
+                return x / max(1, w - 1)
+            if f == "west":
+                return 1 - x / max(1, w - 1)
+            if f == "up":
+                return y / max(1, h - 1)
+            return 1 - y / max(1, h - 1)
+
+        def beak_fn(f, x, y, w, h):
+            # the end facing the camera stays pale; only the length fades to a dusky tip
+            if f == "north":
+                return pick(bill, 0.78, x, y)
+            t = along(f, x, y, w, h)
+            if t > 0.84:
+                return pick(tipc, 0.55, x, y)
+            return pick(bill, 0.55 + (noise(x, y, 9) - 0.5) * 0.08, x, y)
+
+        def tip_fn(f, x, y, w, h):
+            t = along(f, x, y, w, h)
+            if t > 0.45:
+                return pick(tipc, 0.25 + 0.35 * t, x, y)
+            return pick(bill, 0.62, x, y)
+
+        pt("beak", "all", beak_fn)
+        pt("beak_lo", "all", lambda f, x, y, w, h: pick(bill, 0.48, x, y))
+        pt("beak_tip", "all", tip_fn)
+
     # ---- glow mask for the phoenix: flames on the head, wings and tail glow
     gmask = None
     if glow is not None:
@@ -390,26 +451,63 @@ def build(sp, name):
     y_body = fh + legh
     y_neck = y_body + bh - 0.25
     lx = bw * 0.26
+    flamingo = sp.get("chick") == "flamingo"
 
     m.bone("root", None, [0, 0, 0])
     belly = [cube("belly", [-sz("belly")[0] / 2, y_body + 0.5 * k, -bd / 2 - sz("belly")[2] + 0.1]),
              cube("bellyfluff", [-sz("bellyfluff")[0] / 2, y_body - 0.25, -bd / 2 - 0.35])]
-    m.bone("body", "root", [0, y_body, 0], [cube("body", [-bw / 2, y_body, -bd / 2])] + belly)
+    body_cubes = [cube("body", [-bw / 2, y_body, -bd / 2])] + belly
+    if flamingo:
+        pw, ph, pd = sz("puff")
+        for x, yf, z, rz in ((-0.58, 0.32, 0.02, -16), (0.58, 0.28, 0.06, 16), (0.0, 0.02, -0.08, 0),
+                             (0.0, 0.18, 1.08, 0), (-0.36, 0.72, 0.42, -8), (0.36, 0.68, 0.46, 8)):
+            px, py, pz = x * bw, y_body + yf * bh, (z - 0.5) * bd
+            body_cubes.append(cube("puff", [px - pw / 2, py, pz - pd / 2], pivot=[px, py + ph / 2, pz], rotation=[0, 0, rz]))
+    m.bone("body", "root", [0, y_body, 0], body_cubes)
 
-    head = [cube("head", [-hw / 2, y_neck, -hd / 2]), cube("cap", [-hw / 2, y_neck + hh - sz("cap")[1], -hd / 2], inflate=0.25 * k)]
-    top = y_neck + hh
+    head_y = y_neck
+    head_parent = "body"
+    if flamingo:
+        nw, nh, nd = sz("neck")
+        neck_y = y_body + bh - 0.15
+        m.bone("neck", "body", [0, neck_y, 0.1], [cube("neck", [-nw / 2, neck_y, -nd / 2 + 0.1])])
+        head_y = neck_y + nh - 0.2
+        head_parent = "neck"
+
+    head = [cube("head", [-hw / 2, head_y, -hd / 2]), cube("cap", [-hw / 2, head_y + hh - sz("cap")[1], -hd / 2], inflate=0.25 * k)]
+    top = head_y + hh
     tw = sz("tuft")[0]
     n = sp["tufts"]
     spots = [(0, -1.0, 0), (-1.8, 0.4, -14), (1.8, 0.4, 14), (-0.9, 1.6, -6), (0.9, 1.6, 6)][:max(n, 0)]
+    spread = 2.4 if flamingo else 1.0
     for i, (x, z, rz) in enumerate(spots):
         part = "tuft_tall" if (sp.get("glow") and i == 0) else "tuft"
-        head.append(cube(part, [x * k - tw / 2, top - 0.25, z * k - tw / 2], pivot=[x * k, top - 0.25, z * k], rotation=[0, 0, rz]))
+        sx, sz_ = x * k * spread, z * k * spread
+        head.append(cube(part, [sx - tw / 2, top - 0.15, sz_ - tw / 2], pivot=[sx, top - 0.15, sz_], rotation=[0, 0, rz]))
     if sp.get("ears"):
         ew = sz("ear")[0]
         for sx in (-1, 1):
             head.append(cube("ear", [sx * hw * 0.34 - ew / 2, top - 0.25, -ew / 2], pivot=[sx * hw * 0.34, top - 0.25, 0], rotation=[0, 0, sx * 12]))
-    m.bone("head", "body", [0, y_neck, 0], head)
-    ey_c = y_neck + hh - (hh * 0.50)
+    if flamingo:
+        # a straight chick bill at the mouth, with only a gentle droop. The adult hook is not here yet.
+        bxw, bxh, bxd = sz("beak")
+        face_z = -hd / 2 + 0.08
+        bill_y = head_y + hh * 0.14
+        head.append(cube("beak", [-bxw / 2, bill_y, face_z - bxd], pivot=[0, bill_y + bxh * 0.5, face_z], rotation=[10, 0, 0]))
+        tw, th, td = sz("beak_tip")
+        tip_z = face_z - bxd + 0.12
+        head.append(cube("beak_tip", [-tw / 2, bill_y - 0.05, tip_z - td], pivot=[0, bill_y + th * 0.7, tip_z], rotation=[24, 0, 0]))
+        lw, lh_, ld = sz("beak_lo")
+        head.append(cube("beak_lo", [-lw / 2, bill_y - lh_ + 0.08, face_z - ld + 0.05], pivot=[0, bill_y, face_z], rotation=[4, 0, 0]))
+        # down on the cheeks, so the head is not a bare cube
+        cw, ch, cd = sz("puff")
+        for sx in (-1, 1):
+            cx = sx * hw * 0.42
+            cy = head_y + hh * 0.28
+            cz = -hd * 0.08
+            head.append(cube("puff", [cx - cw / 2, cy, cz - cd / 2], pivot=[cx, cy + ch / 2, cz], rotation=[0, 0, sx * 18]))
+    m.bone("head", head_parent, [0, head_y, 0], head)
+    ey_c = head_y + hh - (hh * 0.50)
     m.bone("eyelids", "head", [0, ey_c, -hd / 2 + 0.2], [cube("eyelids", [-sz("eyelids")[0] / 2, ey_c - sz("eyelids")[1] / 2, -hd / 2 + 0.1])])
 
     wy = y_body + bh * 0.88
@@ -429,7 +527,7 @@ def build(sp, name):
     for dx in (-fw * 0.3, 0.0, fw * 0.3):
         toes.append(cube("toe", [-lx + dx - sz("toe")[0] / 2, 0, -fd / 2 - sz("toe")[2] + 0.3]))
     m.bone("foot_r", "leg_r", [-lx, fh, 0], [cube("foot", [-lx - fw / 2, 0, -fd / 2 + 0.25 * k])] + toes, mirror=True)
-    return m, y_neck + hh
+    return m, head_y + hh
 
 
 def animations(an):
@@ -458,9 +556,33 @@ def animations(an):
     }, sym("wing", flap), sym("wing_tip", track((0, (0, 0, 14)), (0.2, (0, 0, -10)), (0.4, (0, 0, 14))))))
 
 
+def wanted():
+    """Species named on the command line, or every species when none are named."""
+    names = []
+    args = sys.argv[1:]
+    i = 0
+    while i < len(args):
+        a = args[i]
+        if a == "--preview":
+            i += 2
+            continue
+        if a.startswith("--"):
+            i += 1
+            continue
+        names.append(a)
+        i += 1
+    if not names:
+        return list(SPECIES.items())
+    chosen = [(s, sp) for s, sp in SPECIES.items() if s in names or s + "_hatchling" in names]
+    missing = [n for n in names if n not in SPECIES and n.removesuffix("_hatchling") not in SPECIES]
+    if missing:
+        raise SystemExit("unknown hatchling: " + ", ".join(missing))
+    return chosen
+
+
 def main():
     entries = []
-    for species, sp in SPECIES.items():
+    for species, sp in wanted():
         name = species + "_hatchling"
         C.declare(sizes(sp), sp["k"])
         tex, glow = paint(sp, name)

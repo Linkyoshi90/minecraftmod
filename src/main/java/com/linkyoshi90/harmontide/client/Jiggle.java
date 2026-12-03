@@ -37,15 +37,19 @@ final class Jiggle {
         }
         List<Cube> breasts = breasts(cubes);
         if (breasts.size() < 2) return;
+        // The swing point stays on the inner cubes when she already had some, so the old motion does not shift.
+        List<Cube> pivotFrom = new ArrayList<>();
+        for (Cube c : breasts) if (c.inflate < 0.05) pivotFrom.add(c);
+        if (pivotFrom.size() < 2) pivotFrom = breasts;
         double cy = 0, oz = 0, sz = 0;
-        for (Cube c : breasts) {
+        for (Cube c : pivotFrom) {
             cy += c.cy;
             oz += c.oz;
             sz += c.sz;
         }
-        cy /= breasts.size();
-        oz /= breasts.size();
-        sz /= breasts.size();
+        cy /= pivotFrom.size();
+        oz /= pivotFrom.size();
+        sz /= pivotFrom.size();
         GeoBone bust = new GeoBone(body, "bust", null, null, null, null);
         bust.updatePivot(0, (float) cy, (float) (oz + sz * 0.85));
         for (Cube c : breasts) {
@@ -84,15 +88,41 @@ final class Jiggle {
     }
 
     private static List<Cube> breasts(List<Cube> body) {
+        Cube[] pair = bestPair(body, false);
+        if (pair == null) pair = bestPair(body, true);
+        List<Cube> out = new ArrayList<>();
+        if (pair == null) return out;
+        double y = (pair[0].cy + pair[1].cy) * 0.5;
+        double front = Math.min(pair[0].oz, pair[1].oz);
+        for (Cube c : body) {
+            if (!c.soft()) continue;
+            if (Math.abs(c.cy - y) > 1.15) continue;
+            if (c.oz > front + 0.35) continue;
+            if (c.sx < 0.7 || c.sx > 5.2 || c.sy < 0.45 || c.sy > 3.8 || c.sz > 3.2) continue;
+            out.add(c);
+        }
+        // The rounded breast is an inflated shell on those inner cubes, a little higher on the long-necked harpies.
+        // The torso is deeper than 2.8, so it stays on the body.
+        for (Cube c : body) {
+            if (c.inflate < 0.05 || !c.shell()) continue;
+            if (Math.abs(c.cy - y) > 1.35) continue;
+            if (c.oz > front + 0.35) continue;
+            out.add(c);
+        }
+        return out;
+    }
+
+    /** The frontmost mirrored pair. Shells count only when the inner cubes have no pair of their own. */
+    private static Cube[] bestPair(List<Cube> body, boolean shells) {
         Cube bestA = null, bestB = null;
         double bestZ = Double.POSITIVE_INFINITY;
         double bestVol = -1;
         for (int i = 0; i < body.size(); i++) {
             Cube a = body.get(i);
-            if (!a.soft()) continue;
+            if (!(shells ? a.shell() : a.soft())) continue;
             for (int j = i + 1; j < body.size(); j++) {
                 Cube b = body.get(j);
-                if (!b.soft() || !a.mirrors(b)) continue;
+                if (!(shells ? b.shell() : b.soft()) || !a.mirrors(b)) continue;
                 double z = Math.min(a.oz, b.oz);
                 double vol = a.volume() + b.volume();
                 if (z < bestZ - 0.05 || z <= bestZ + 0.05 && vol > bestVol) {
@@ -103,18 +133,7 @@ final class Jiggle {
                 }
             }
         }
-        List<Cube> out = new ArrayList<>();
-        if (bestA == null) return out;
-        double y = (bestA.cy + bestB.cy) * 0.5;
-        double front = Math.min(bestA.oz, bestB.oz);
-        for (Cube c : body) {
-            if (!c.soft()) continue;
-            if (Math.abs(c.cy - y) > 1.15) continue;
-            if (c.oz > front + 0.35) continue;
-            if (c.sx < 0.7 || c.sx > 5.2 || c.sy < 0.45 || c.sy > 3.8 || c.sz > 3.2) continue;
-            out.add(c);
-        }
-        return out;
+        return bestA == null ? null : new Cube[] { bestA, bestB };
     }
 
     private static Cube measure(GeoCube cube) {
@@ -166,7 +185,16 @@ final class Jiggle {
         }
 
         boolean soft() {
-            return this.inflate < 0.05 && this.sx >= 1.0 && this.sx <= 4.8 && this.sy >= 0.7 && this.sy <= 3.6 && this.sz <= 2.8 && this.sz > 0.2;
+            return this.inflate < 0.05 && breastSized();
+        }
+
+        /** A breast-sized cube, including the inflated shell. Deeper than 2.8 is the torso. */
+        boolean shell() {
+            return this.inflate <= 0.35 && breastSized();
+        }
+
+        private boolean breastSized() {
+            return this.sx >= 1.0 && this.sx <= 4.8 && this.sy >= 0.7 && this.sy <= 3.6 && this.sz <= 2.8 && this.sz > 0.2;
         }
 
         boolean mirrors(Cube other) {
