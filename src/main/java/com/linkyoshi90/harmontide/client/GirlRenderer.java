@@ -56,6 +56,7 @@ public class GirlRenderer extends GeoEntityRenderer<AbstractMonsterGirl> {
         this.addRenderLayer(new VeilLayer(this));
         this.addRenderLayer(new OutfitLayer(this));
         this.addRenderLayer(new MilkingHarnessLayer(this));
+        this.addRenderLayer(new StrapLayer(this));
         this.addRenderLayer(new MoonEyesLayer<>(this));
         this.addRenderLayer(new HeldItemLayer(this));
         this.addRenderLayer(new PaintGlowLayer<>(this, AbstractMonsterGirl::getPaintName));
