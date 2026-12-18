@@ -39,3 +39,6 @@ repo/
 # Python caches
 __pycache__/
 *.pyc
+
+#
+/reference materials/*
