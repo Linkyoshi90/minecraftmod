@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/orientable",
+  "textures": {
+    "front": "harmontide:block/post_box_front",
+    "side": "harmontide:block/post_box_side",
+    "top": "harmontide:block/post_box_top"
+  }
+}

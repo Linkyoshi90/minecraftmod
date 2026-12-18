@@ -29,10 +29,17 @@ import java.util.UUID;
  * Fills the empty buckets in its store from a creature standing by it. She has to be a grown friend of whoever placed
  * it (fond, the same as taking orders) and full size, and either expecting or a minotaur cow. Each one gives a bucket
  * every five minutes, or sooner for a cow whose bell has rung. Those with milk come to it on their own (SeekMilkingMachineGoal), and hoppers
- * can feed it empty buckets and carry off the milk (MilkingMachineBlockEntity.hopperHandler).
+ * on any side can feed it empty buckets and carry off the milk (MilkingMachineBlockEntity.hopperHandler).
+ * Vanilla cows, goats and sheep standing by it are milked too, each once every five minutes (FARM_INTERVAL); that wait is the machine's
+ * alone, and a bucket by hand still works any time. The last slot (OUTPUT) never holds buckets, so a store packed with buckets still
+ * has somewhere to put the milk.
  */
 public class MilkingMachineBlockEntity extends BlockEntity {
     public static final int SLOTS = 5;
+    /** Kept for milk: buckets never go here, from a hopper or (moved out on the next tick) by hand. */
+    public static final int OUTPUT = SLOTS - 1;
+    /** Ticks between buckets from one cow, goat or sheep: five minutes. */
+    public static final int FARM_INTERVAL = 6000;
     public static final int RADIUS = 2;
     public static final int INTERVAL = 40;
     /** Small grown species stay out of it, as the young do. */
@@ -64,7 +71,12 @@ public class MilkingMachineBlockEntity extends BlockEntity {
         return new net.neoforged.neoforge.items.wrapper.InvWrapper(this.store) {
             @Override
             public ItemStack insertItem(int slot, ItemStack stack, boolean simulate) {
-                return stack.is(Items.BUCKET) ? super.insertItem(slot, stack, simulate) : stack;
+                return stack.is(Items.BUCKET) && slot != OUTPUT ? super.insertItem(slot, stack, simulate) : stack;
+            }
+
+            @Override
+            public boolean isItemValid(int slot, ItemStack stack) {
+                return stack.is(Items.BUCKET) && slot != OUTPUT;
             }
 
             @Override
@@ -110,6 +122,7 @@ public class MilkingMachineBlockEntity extends BlockEntity {
         if (level.getGameTime() % INTERVAL == 0 && level instanceof ServerLevel server) {
             boolean harness = com.linkyoshi90.harmontide.HarmontideConfig.milkHarness();
             if (state.getValue(MilkingMachineBlock.HARNESS) != harness) level.setBlock(pos, state.setValue(MilkingMachineBlock.HARNESS, harness), 2);
+            machine.clearOutput();
             machine.work(server, pos);
         }
         if (machine.pumpTicks > 0 && level instanceof ServerLevel) machine.pump(level, pos, level.getBlockState(pos));
@@ -132,6 +145,15 @@ public class MilkingMachineBlockEntity extends BlockEntity {
         int bucket = this.freeBucketSlot();
         if (bucket < 0) return;
         for (LivingEntity creature : level.getEntitiesOfClass(LivingEntity.class, new AABB(pos).inflate(RADIUS), e -> this.canMilk(e, level))) {
+            com.linkyoshi90.harmontide.item.FarmMilk farm = com.linkyoshi90.harmontide.item.FarmMilk.of(creature);
+            if (farm != null || com.linkyoshi90.harmontide.entity.Lactation.inducedAnimal(creature)) {
+                this.store.getItem(bucket).shrink(1);
+                this.put(com.linkyoshi90.harmontide.item.FarmMilk.bucketOf(creature));
+                creature.setData(ModAttachments.NEXT_MILK, level.getGameTime() + FARM_INTERVAL);
+                this.pumpTicks = PUMP_TICKS;
+                level.playSound(null, pos, farm == com.linkyoshi90.harmontide.item.FarmMilk.GOAT ? SoundEvents.GOAT_MILK : SoundEvents.COW_MILK, SoundSource.BLOCKS, 1.0F, 1.0F);
+                return;
+            }
             FamilyMilk milk = FamilyMilk.of(creature);
             net.minecraft.world.entity.player.Player friend = level.getPlayerByUUID(this.owner);
             com.linkyoshi90.harmontide.entity.Lactation.relieve(level, creature, friend);
@@ -163,6 +185,24 @@ public class MilkingMachineBlockEntity extends BlockEntity {
         return room ? bucket : -1;
     }
 
+    /** Buckets set in the milk slot by hand go back among the others, if there's room. */
+    private void clearOutput() {
+        ItemStack out = this.store.getItem(OUTPUT);
+        if (!out.is(Items.BUCKET)) return;
+        for (int i = 0; i < OUTPUT && !out.isEmpty(); i++) {
+            ItemStack held = this.store.getItem(i);
+            if (held.isEmpty()) {
+                this.store.setItem(i, out.split(out.getCount()));
+            } else if (held.is(Items.BUCKET)) {
+                int move = Math.min(out.getCount(), held.getMaxStackSize() - held.getCount());
+                held.grow(move);
+                out.shrink(move);
+            }
+        }
+        this.store.setChanged();
+    }
+
+    /** Onto a stack of the same milk, else the milk slot, else any empty one. */
     private void put(ItemStack milk) {
         for (int i = 0; i < SLOTS; i++) {
             ItemStack held = this.store.getItem(i);
@@ -171,6 +211,10 @@ public class MilkingMachineBlockEntity extends BlockEntity {
                 this.store.setChanged();
                 return;
             }
+        }
+        if (this.store.getItem(OUTPUT).isEmpty()) {
+            this.store.setItem(OUTPUT, milk);
+            return;
         }
         for (int i = 0; i < SLOTS; i++) {
             if (this.store.getItem(i).isEmpty()) {
@@ -181,11 +225,15 @@ public class MilkingMachineBlockEntity extends BlockEntity {
     }
 
     private boolean canMilk(LivingEntity creature, ServerLevel level) {
+        if (com.linkyoshi90.harmontide.item.FarmMilk.of(creature) != null || com.linkyoshi90.harmontide.entity.Lactation.inducedAnimal(creature)) {
+            return !creature.isBaby() && level.getGameTime() >= creature.getData(ModAttachments.NEXT_MILK);
+        }
         if (!(creature instanceof Bonded bonded) || creature.isBaby() || creature.getBbHeight() < MIN_HEIGHT) return false;
         if (FamilyMilk.of(creature) == null || !isReady(creature, level.getGameTime())) return false;
         net.minecraft.world.entity.player.Player friend = level.getPlayerByUUID(this.owner);
         if (friend == null || bonded.getAffection(friend) < Orders.AFFECTION) return false;
-        return bonded.getGestation().isCarrying() || com.linkyoshi90.harmontide.entity.Nursing.isNursing(creature) || creature instanceof Minotaur cow && !cow.isMale();
+        return bonded.getGestation().isCarrying() || com.linkyoshi90.harmontide.entity.Nursing.isNursing(creature) || creature instanceof Minotaur cow && !cow.isMale()
+                || com.linkyoshi90.harmontide.entity.Lactation.induced(creature);
     }
 
     public static boolean isReady(LivingEntity creature, long now) {

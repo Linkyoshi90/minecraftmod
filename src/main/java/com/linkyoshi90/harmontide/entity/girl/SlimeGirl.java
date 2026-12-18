@@ -58,6 +58,14 @@ public class SlimeGirl extends AbstractMonsterGirl {
     /** One unopened loot chest in this many is a mimic. */
     public static final int MIMIC_ODDS = 8;
     private long lastSplit = -SPLIT_COOLDOWN;
+    /** The loot table of the chest a mimic was (her spawn place's loot): null for a mimic that never was one, or once she has apologised. */
+    @Nullable
+    private net.minecraft.resources.ResourceKey<net.minecraft.world.level.storage.loot.LootTable> mimicLoot;
+    /** A found-out mimic who was hit: ticks she can't be hurt (bowing, sorry), and ticks she spends running from whoever hit her. */
+    private int sorryTicks, fleeTicks;
+    @Nullable
+    private UUID fleeFrom;
+    public static final int SORRY_TICKS = 100, BOW_TICKS = 40, FLEE_TICKS = 600, SORRY_GIFTS = 4;
     @Nullable
     private UUID partner;
     private int halfAge;
@@ -297,6 +305,7 @@ public class SlimeGirl extends AbstractMonsterGirl {
     public static SlimeGirl springMimic(ServerLevel level, BlockPos pos, Player player) {
         if (!(level.getBlockEntity(pos) instanceof net.minecraft.world.level.block.entity.ChestBlockEntity chest) || chest.getLootTable() == null) return null;
         if (!(com.linkyoshi90.harmontide.registry.ModGirls.type(GirlSpecies.MIMIC_SLIME).create(level) instanceof SlimeGirl mimic)) return null;
+        mimic.mimicLoot = chest.getLootTable();
         chest.unpackLootTable(player);
         for (int i = 0; i < chest.getContainerSize(); i++) mimic.hoard.addItem(chest.removeItemNoUpdate(i));
         level.removeBlock(pos, false);
@@ -317,6 +326,13 @@ public class SlimeGirl extends AbstractMonsterGirl {
     /** A killing blow splits her in two small halves (once a day) that find each other again and merge. */
     @Override
     public boolean hurt(DamageSource source, float amount) {
+        if (this.level() instanceof ServerLevel server && this.species == GirlSpecies.MIMIC_SLIME && !source.is(net.minecraft.tags.DamageTypeTags.BYPASSES_INVULNERABILITY)) {
+            if (this.sorryTicks > 0) return false;                             // bowing and sorry: she can't be hurt for a bit
+            if (this.mimicLoot != null && source.getEntity() instanceof Player p && this.getAffection(p) < com.linkyoshi90.harmontide.entity.Orders.AFFECTION) {
+                this.apologise(server, p);
+                return false;
+            }
+        }
         if (!this.level().isClientSide && amount >= this.getHealth() && this.isMixed() && !this.parts.isEmpty()
                 && !source.is(net.minecraft.tags.DamageTypeTags.BYPASSES_INVULNERABILITY)) {
             this.separate((ServerLevel) this.level());                       // never lost: she comes apart into the two again
@@ -331,6 +347,62 @@ public class SlimeGirl extends AbstractMonsterGirl {
         boolean hurt = super.hurt(source, amount);
         if (hurt && this.species == GirlSpecies.ENDER_SLIME && this.isAlive() && this.level() instanceof ServerLevel server) this.blink(server);
         return hurt;
+    }
+
+    /**
+     * A mimic found out and hit: she can't be hurt for a bit, bows, says sorry in chat, leaves a few things from the loot of the chest
+     * she was (a jungle temple's, a dungeon's) and runs off. Once.
+     */
+    public void apologise(ServerLevel level, Player by) {
+        net.minecraft.resources.ResourceKey<net.minecraft.world.level.storage.loot.LootTable> loot = this.mimicLoot;
+        this.mimicLoot = null;
+        this.sorryTicks = SORRY_TICKS;
+        this.fleeTicks = BOW_TICKS + FLEE_TICKS;
+        this.fleeFrom = by.getUUID();
+        this.setTarget(null);
+        this.getNavigation().stop();
+        this.getLookControl().setLookAt(by);
+        this.setAction(Action.NONE);
+        this.startTimedAction(Action.BOW, BOW_TICKS);
+        by.sendSystemMessage(net.minecraft.network.chat.Component.translatable("message.harmontide.mimic_sorry", this.getDisplayName()));
+        this.playSound(SoundEvents.CHEST_CLOSE, 0.8F, 1.4F);
+        if (loot == null) return;
+        var table = level.getServer().reloadableRegistries().getLootTable(loot);
+        var params = new net.minecraft.world.level.storage.loot.LootParams.Builder(level)
+                .withParameter(net.minecraft.world.level.storage.loot.parameters.LootContextParams.ORIGIN, this.position())
+                .withParameter(net.minecraft.world.level.storage.loot.parameters.LootContextParams.THIS_ENTITY, by)
+                .withLuck(by.getLuck()).create(net.minecraft.world.level.storage.loot.parameters.LootContextParamSets.CHEST);
+        java.util.List<ItemStack> rolled = new java.util.ArrayList<>(table.getRandomItems(params));
+        java.util.Collections.shuffle(rolled, new java.util.Random(this.random.nextLong()));
+        int gifts = 2 + this.random.nextInt(SORRY_GIFTS - 1);                // a few of what such a chest holds
+        com.linkyoshi90.harmontide.entity.Stash.loose(() -> {
+            for (int i = 0; i < Math.min(gifts, rolled.size()); i++) this.spawnAtLocation(rolled.get(i));
+        });
+    }
+
+    public boolean isSorry() {
+        return this.sorryTicks > 0;
+    }
+
+    public boolean isFleeing() {
+        return this.fleeTicks > 0;
+    }
+
+    /** Bow first, then run from whoever hit her; out of their sight at the end, she's gone. */
+    private void flee(ServerLevel level) {
+        if (this.sorryTicks > 0) this.sorryTicks--;
+        if (this.fleeTicks <= 0) return;
+        this.setTarget(null);
+        Player from = this.fleeFrom == null ? null : level.getPlayerByUUID(this.fleeFrom);
+        if (--this.fleeTicks <= 0) {
+            if (from == null || from.distanceToSqr(this) > 16 * 16) this.discard();   // ran off for good, her hoard with her
+            else this.fleeTicks = 100;
+            return;
+        }
+        if (this.fleeTicks <= FLEE_TICKS && this.tickCount % 10 == 0 && from != null) {
+            net.minecraft.world.phys.Vec3 away = net.minecraft.world.entity.ai.util.DefaultRandomPos.getPosAway(this, 16, 7, from.position());
+            if (away != null) this.getNavigation().moveTo(away.x, away.y, away.z, 1.5);
+        }
     }
 
     /** The ender slime flickers away: somewhere within 16 blocks she can stand. */
@@ -393,7 +465,7 @@ public class SlimeGirl extends AbstractMonsterGirl {
 
     private void split(ServerLevel level) {
         this.lastSplit = level.getGameTime();
-        for (ItemStack s : this.belly.removeAllItems()) this.spawnAtLocation(s);   // the blow knocks everything out of her
+        com.linkyoshi90.harmontide.entity.Stash.loose(() -> { for (ItemStack s : this.belly.removeAllItems()) this.spawnAtLocation(s); });   // the blow knocks everything out of her, onto the ground
         this.setHealth(this.getMaxHealth() * 0.25F);
         this.startTimedAction(Action.SPLIT, 20);
         this.playSound(SoundEvents.SLIME_SQUISH, 1.0F, 0.8F);
@@ -468,6 +540,7 @@ public class SlimeGirl extends AbstractMonsterGirl {
         }
         if (this.species == GirlSpecies.KLABUSTER_SLIME && this.level() instanceof ServerLevel field && !this.isBaby() && this.tickCount % 600 == 0) this.manure(field);
         if (!(this.level() instanceof ServerLevel server)) return;
+        if (this.species == GirlSpecies.MIMIC_SLIME) this.flee(server);
         if (this.isHalf()) {                                             // find the other half and merge
             this.halfAge++;
             LivingEntity other = this.partnerEntity();
@@ -661,6 +734,10 @@ public class SlimeGirl extends AbstractMonsterGirl {
         super.addAdditionalSaveData(tag);
         if (this.hasCustomColour()) tag.putInt("Colour", this.colour());
         tag.put("Hoard", this.hoard.createTag(this.registryAccess()));
+        if (this.mimicLoot != null) tag.putString("MimicLoot", this.mimicLoot.location().toString());
+        if (this.sorryTicks > 0) tag.putInt("Sorry", this.sorryTicks);
+        if (this.fleeTicks > 0) tag.putInt("Flee", this.fleeTicks);
+        if (this.fleeFrom != null) tag.putUUID("FleeFrom", this.fleeFrom);
         if (!this.parts.isEmpty()) {
             net.minecraft.nbt.ListTag list = new net.minecraft.nbt.ListTag();
             list.addAll(this.parts);
@@ -680,6 +757,11 @@ public class SlimeGirl extends AbstractMonsterGirl {
         for (var t : tag.getList("Parts", net.minecraft.nbt.Tag.TAG_COMPOUND)) this.parts.add((CompoundTag) t);
         this.belly.fromTag(tag.getList("Belly", 10), this.registryAccess());
         this.hoard.fromTag(tag.getList("Hoard", 10), this.registryAccess());
+        this.mimicLoot = tag.contains("MimicLoot") ? net.minecraft.resources.ResourceKey.create(net.minecraft.core.registries.Registries.LOOT_TABLE,
+                net.minecraft.resources.ResourceLocation.parse(tag.getString("MimicLoot"))) : null;
+        this.sorryTicks = tag.getInt("Sorry");
+        this.fleeTicks = tag.getInt("Flee");
+        this.fleeFrom = tag.hasUUID("FleeFrom") ? tag.getUUID("FleeFrom") : null;
         if (tag.contains("LastSplit")) this.lastSplit = tag.getLong("LastSplit");
         if (tag.contains("Carried")) this.setCarried(net.minecraft.nbt.NbtUtils.readBlockState(this.level().holderLookup(net.minecraft.core.registries.Registries.BLOCK),
                 tag.getCompound("Carried")));
@@ -755,7 +837,7 @@ public class SlimeGirl extends AbstractMonsterGirl {
             level.addFreshEntity(girl);
         }
         this.parts.clear();
-        for (ItemStack s : this.belly.removeAllItems()) this.spawnAtLocation(s);
+        com.linkyoshi90.harmontide.entity.Stash.loose(() -> { for (ItemStack s : this.belly.removeAllItems()) this.spawnAtLocation(s); });
         level.sendParticles(ParticleTypes.ITEM_SLIME, this.getX(), this.getY() + 1, this.getZ(), 30, 0.5, 0.5, 0.5, 0.1);
         this.playSound(SoundEvents.SLIME_SQUISH, 1.0F, 1.3F);
         this.discard();

@@ -277,9 +277,12 @@ public final class Hobbies {
         if (friend == null) return putAwayAtHome(level, girl);
         ItemStack made = make(level, girl, level.random);
         if (!made.isEmpty()) {
-            ItemEntity drop = new ItemEntity(level, girl.getX(), girl.getY() + 0.5, girl.getZ(), made.copy());
-            drop.setDefaultPickUpDelay();
-            level.addFreshEntity(drop);
+            ItemStack rest = Stash.store(girl, made.copy());
+            if (!rest.isEmpty()) {
+                ItemEntity drop = new ItemEntity(level, girl.getX(), girl.getY() + 0.5, girl.getZ(), rest);
+                drop.setDefaultPickUpDelay();
+                level.addFreshEntity(drop);
+            }
         }
         extras(level, girl, null);
         level.playSound(null, girl.blockPosition(), SoundEvents.VILLAGER_WORK_CARTOGRAPHER, SoundSource.NEUTRAL, 0.6F, 1.3F);

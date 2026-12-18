@@ -60,6 +60,9 @@ public final class ModBlockEntities {
             BLOCK_ENTITIES.register("figurine", () -> BlockEntityType.Builder.of(com.linkyoshi90.harmontide.block.FigurineBlockEntity::new,
                     ModBlocks.FIGURINE.get()).build(null));
 
+    public static final DeferredHolder<BlockEntityType<?>, BlockEntityType<com.linkyoshi90.harmontide.block.PostBoxBlockEntity>> POST_BOX =
+            BLOCK_ENTITIES.register("post_box", () -> BlockEntityType.Builder.of(com.linkyoshi90.harmontide.block.PostBoxBlockEntity::new,
+                    ModBlocks.POST_BOX.get()).build(null));
     public static final DeferredHolder<BlockEntityType<?>, BlockEntityType<com.linkyoshi90.harmontide.block.MailboxBlockEntity>> MAILBOX =
             BLOCK_ENTITIES.register("mailbox", () -> BlockEntityType.Builder.of(com.linkyoshi90.harmontide.block.MailboxBlockEntity::new,
                     ModBlocks.MAILBOX.get()).build(null));

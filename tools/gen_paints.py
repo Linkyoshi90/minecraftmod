@@ -64,7 +64,7 @@ from girl_lib import blob as G_blob  # noqa: E402
 
 REPO = H.REPO
 ENT = os.path.join(REPO, "src", "main", "resources", "assets", "harmontide", "textures", "entity")
-PAINT_ENT = os.path.join(REPO, "src", "paints", "resources", "assets", "harmontide", "textures", "entity")   # the optional paints jar
+PAINT_ENT = os.path.join(REPO, "build", "paint_reference")   # --png only: the game paints at runtime (client/PaintBaker)
 GEO = os.path.join(REPO, "src", "main", "resources", "assets", "harmontide", "geo", "entity")
 JAVA = os.path.join(REPO, "src", "main", "java", "com", "linkyoshi90", "harmontide", "entity", "girl", "GirlSpecies.java")
 HUES = {"blue": 0.58, "red": 0.0, "green": 0.33, "yellow": 0.14, "purple": 0.77}
@@ -1037,7 +1037,43 @@ def models():
     return out
 
 
+FACES_OUT = os.path.join(REPO, "src", "main", "resources", "assets", "harmontide", "paints", "faces")
+DIRS = ("north", "east", "south", "west", "up", "down")
+
+
+def export_faces(ms):
+    """what the game needs to paint a model itself (client/PaintBaker, since 2026-12-18): its faces in texture pixels,
+    one per line as `hair face dir x y w h` (dir indexes DIRS), the texture width on the first line"""
+    from PIL import Image
+    os.makedirs(FACES_OUT, exist_ok=True)
+    keep = set()
+    for m in ms:
+        w = Image.open(os.path.join(ENT, m + ".png")).size[0]
+        fs = faces(m, w)
+        if not fs:
+            continue
+        lines = [str(w)] + [f"{int(h)} {int(f)} {DIRS.index(n)} {x} {y} {fw} {fh}" for h, f, n, x, y, fw, fh in fs]
+        with open(os.path.join(FACES_OUT, m + ".txt"), "w", encoding="ascii", newline="\n") as out:
+            out.write("\n".join(lines) + "\n")
+        keep.add(m + ".txt")
+    if len(ms) == len(models()):                              # a full run: drop the files of models that are gone
+        for f in os.listdir(FACES_OUT):
+            if f not in keep:
+                os.remove(os.path.join(FACES_OUT, f))
+    print(f"{len(keep)} face lists in {FACES_OUT}")
+
+
 def main():
+    """By default writes the face lists the game paints from. With --png also the old textures, into
+    build/paint_reference (to compare paint/PaintGen, the game's port, against)."""
+    if "--png" not in sys.argv:
+        names = [a for a in sys.argv[1:] if not a.startswith("-")]
+        export_faces([m for m in models() if not names or m in names])
+        return
+    sys.argv = [a for a in sys.argv if a != "--png"]
+    global PAINT_ENT
+    PAINT_ENT = os.path.join(REPO, "build", "paint_reference")
+    os.makedirs(PAINT_ENT, exist_ok=True)
     import shutil
     every = ["blue", "red", "green", "yellow", "purple", "black", "inverted"] + TREATS
     only = [a for a in sys.argv[1:] if a in every]                   # optional: just these paints

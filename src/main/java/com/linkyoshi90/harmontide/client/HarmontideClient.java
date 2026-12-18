@@ -99,6 +99,12 @@ public final class HarmontideClient {
     }
 
     /** The fridge opens in vanilla's chest screen. */
+    /** Paints are baked from the textures in use (PaintBaker): after a reload, bake again. */
+    @SubscribeEvent
+    public static void reloadListeners(net.neoforged.neoforge.client.event.RegisterClientReloadListenersEvent event) {
+        event.registerReloadListener((net.minecraft.server.packs.resources.ResourceManagerReloadListener) resources -> PaintBaker.clear());
+    }
+
     @SubscribeEvent
     public static void registerScreens(net.neoforged.neoforge.client.event.RegisterMenuScreensEvent event) {
         event.register(com.linkyoshi90.harmontide.registry.ModMenus.FRIDGE.get(), net.minecraft.client.gui.screens.inventory.ContainerScreen::new);

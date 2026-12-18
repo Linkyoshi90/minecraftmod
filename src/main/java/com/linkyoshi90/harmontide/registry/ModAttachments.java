@@ -23,6 +23,9 @@ public final class ModAttachments {
     /** The game time she can next be milked by a machine (minotaur cows keep their own clock). */
     public static final Supplier<AttachmentType<Long>> NEXT_MILK = ATTACHMENT_TYPES.register("next_milk",
             () -> AttachmentType.builder(() -> 0L).serialize(com.mojang.serialization.Codec.LONG).build());
+    /** Until when an induced lactation pill has her (any mob, vanilla too) giving milk (item/InducedLactationPillItem). Kept through death. */
+    public static final Supplier<AttachmentType<Long>> INDUCED_UNTIL = ATTACHMENT_TYPES.register("induced_until",
+            () -> AttachmentType.builder(() -> 0L).serialize(com.mojang.serialization.Codec.LONG).copyOnDeath().build());
 
     /** How much the Order has heard of a player's ties to the Demon Realm (entity/order/Order); kept through death. */
     public static final Supplier<AttachmentType<Integer>> ORDER_NOTORIETY = ATTACHMENT_TYPES.register("order_notoriety",

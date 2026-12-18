@@ -90,7 +90,7 @@ public final class Signs {
     public static String sign(ServerLevel level, AbstractMonsterGirl g) {
         Clade c = Clade.of(g);
         if (c == Clade.AVES) {
-            level.addFreshEntity(new ItemEntity(level, g.getX(), g.getY() + 0.5, g.getZ(), new ItemStack(Items.FEATHER)));
+            g.spawnAtLocation(new ItemStack(Items.FEATHER), 0.5F);
             return "feather";
         }
         if (c == Clade.RODENTIA || c == Clade.CERVIDAE || g.getSpecies().family() == GirlSpecies.Family.RODENT) {

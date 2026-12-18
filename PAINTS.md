@@ -1,9 +1,8 @@
 # Paints
 
-The textures are in an optional second jar, `harmontide-paints-<version>.jar` (`src/paints`, built by `./gradlew paintsJar` or `build`), because there are far too many for the main jar. It is only needed on clients. Without it a painted creature keeps her paint, in saves and for her young, but is drawn unpainted.
+The game bakes each paint itself the first time a creature in it is drawn (`client/PaintBaker`, rules in `paint/PaintGen`, a line-by-line Java port of `tools/gen_paints.py` that gives the same pixels), on a worker thread; until it's ready she is drawn unpainted for a moment. Nothing is shipped but a small face list per model (`assets/harmontide/paints/faces/<model>.txt`), which `python tools/gen_paints.py` writes: **rerun it after changing a model's geo or texture size.** `python tools/gen_paints.py --png [paint ...] [model ...]` still writes the old textures into `build/paint_reference`, to compare against. A new paint goes into both the Python script and `PaintGen`. (Until 0.4.6 the textures were 90,000 files in an optional 3.5 GB `harmontide-paints` jar.)
 
-Every Harmontide paint, 119 in all. A paint is a full texture for a model: `textures/entity/<model>_paint_<paint>.png`, made by
-`tools/gen_paints.py` for every model. One wild girl, harpy or anuran in 64 is painted (`PAINT_RARITY`), like a shiny, and a
+Every Harmontide paint, 123 in all. A paint is a full texture for a model, registered in the game as `textures/entity/<model>_paint_<paint>.png`. One wild girl, harpy or anuran in 64 is painted (`PAINT_RARITY`), like a shiny, and a
 painted mother has painted young. The list lives in `AbstractMonsterGirl.PAINTS`. It is synced by index, so **only ever append
 to it**.
 

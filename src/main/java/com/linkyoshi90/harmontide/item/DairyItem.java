@@ -35,8 +35,10 @@ public class DairyItem extends Item {
         boolean cheese = stack.is(ModItems.CHEESE.get());
         if (cheese && stack.has(ModComponents.CHEESE_AGE.get())) {
             String hard = HARDNESS[Dairy.hardness(stack)];
-            return family == null ? Component.translatable("item.harmontide.cheese." + hard)
-                    : Component.translatable("item.harmontide.cheese." + hard + ".family", familyName(family));
+            if (family != null) return Component.translatable("item.harmontide.cheese." + hard + ".family", familyName(family));
+            FarmMilk farm = stack.get(ModComponents.MILK_SOURCE.get());
+            return farm == null || farm == FarmMilk.ANIMAL ? Component.translatable("item.harmontide.cheese." + hard)
+                    : Component.translatable("item.harmontide.cheese." + hard + ".family", farm.animal());
         }
         if (family != null) return Component.translatable(this.getDescriptionId() + ".family", familyName(family));
         return super.getName(stack);

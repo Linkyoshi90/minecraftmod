@@ -31,6 +31,10 @@ public final class ModComponents {
     /** Ticks a cheese has aged underground on a cheese shelf. */
     public static final DeferredHolder<DataComponentType<?>, DataComponentType<Integer>> CHEESE_AGE = COMPONENTS.registerComponentType("cheese_age",
             b -> b.persistent(Codec.INT).networkSynchronized(ByteBufCodecs.VAR_INT));
+    /** A goat's or sheep's milk bucket, and the cheese made from it (item.FarmMilk); a plain bucket without it is a cow's. */
+    public static final DeferredHolder<DataComponentType<?>, DataComponentType<com.linkyoshi90.harmontide.item.FarmMilk>> MILK_SOURCE = COMPONENTS.registerComponentType("milk_source",
+            b -> b.persistent(Codec.STRING.xmap(com.linkyoshi90.harmontide.item.FarmMilk::byName, com.linkyoshi90.harmontide.item.FarmMilk::name))
+                    .networkSynchronized(NeoForgeStreamCodecs.enumCodec(com.linkyoshi90.harmontide.item.FarmMilk.class)));
 
     private ModComponents() {}
 }

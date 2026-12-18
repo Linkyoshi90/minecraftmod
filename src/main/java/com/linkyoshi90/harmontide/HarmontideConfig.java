@@ -101,6 +101,11 @@ public final class HarmontideConfig {
                     "She can't faint twice within a minute, and /kill or the void still kill her.")
             .define("friendsFaint", false);
 
+    public static final ModConfigSpec.BooleanValue FRIENDS_RESPAWN = BUILDER
+            .comment("A friend who dies anyway comes back at the bed (or respawn anchor) of the friend she likes best who is online, as you do:",
+                    "with everything she carried, and dropping nothing. She waits until that spot is loaded. /kill still kills her.")
+            .define("friendsRespawn", true);
+
     public static final ModConfigSpec.BooleanValue MINERS_DIG_SHAFTS = BUILDER
             .comment("A friend sent mining digs a real laddered shaft beside her spot, deeper the longer she's down (natural ground only: never through",
                     "anything built, never into water, lava or a cave). Off: she goes underground without touching the world.")
@@ -201,6 +206,7 @@ public final class HarmontideConfig {
     public static final ModConfigSpec.BooleanValue MILK_HARNESS;
     public static final ModConfigSpec.BooleanValue MILK_DISCOMFORT;
     public static final ModConfigSpec.BooleanValue RECIPE_FLAVOURS;
+    public static final ModConfigSpec.BooleanValue STASH_DROPS;
 
     static {
         BUILDER.comment("Natural spawns of one family, as a percent of normal, on top of spawnRate.").push("familySpawnRates");
@@ -490,6 +496,9 @@ public final class HarmontideConfig {
         RECIPE_FLAVOURS = BUILDER
                 .comment("A dish made from a flavouring food (any mod's recipe: a berry pie, a honey cake) flavours her milk as that food does, one flavour per dish.")
                 .define("recipeFlavours", true);
+        STASH_DROPS = BUILDER
+                .comment("Whatever a girl drops (eggs, gifts, things she made) goes into the nearest chest or barrel within 16 blocks instead of onto the ground, unless a player is right beside her to take it.")
+                .define("stashDrops", true);
         BUILDER.pop();
     }
 
@@ -541,6 +550,10 @@ public final class HarmontideConfig {
 
     public static boolean friendNotices() {
         return SPEC.isLoaded() ? FRIEND_NOTICES.get() : FRIEND_NOTICES.getDefault();
+    }
+
+    public static boolean friendsRespawn() {
+        return SPEC.isLoaded() ? FRIENDS_RESPAWN.get() : FRIENDS_RESPAWN.getDefault();
     }
 
     public static boolean friendsFaint() {
@@ -895,6 +908,10 @@ public final class HarmontideConfig {
 
     public static boolean recipeFlavours() {
         return SPEC.isLoaded() ? RECIPE_FLAVOURS.get() : RECIPE_FLAVOURS.getDefault();
+    }
+
+    public static boolean stashDrops() {
+        return SPEC.isLoaded() ? STASH_DROPS.get() : STASH_DROPS.getDefault();
     }
 
     public static boolean milkHarness() {

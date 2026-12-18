@@ -11,8 +11,8 @@ import software.bernie.geckolib.renderer.GeoRenderer;
 import java.util.function.Function;
 
 /**
- * The glowing paints (glow, magma, thunder, neon) light up in the dark: textures/entity/&lt;texture&gt;_paint_&lt;paint&gt;_glowmask.png
- * (tools/gen_paints.py), drawn full-bright. Every other creature skips this layer.
+ * The glowing paints (glow, magma, thunder, neon) light up in the dark: the glow mask PaintBaker registers beside each painted
+ * texture (&lt;texture&gt;_paint_&lt;paint&gt;_glowmask.png), drawn full-bright. Every other creature skips this layer.
  */
 public class PaintGlowLayer<T extends GeoAnimatable> extends SafeGlowLayer<T> {
     private final Function<T, String> paint;

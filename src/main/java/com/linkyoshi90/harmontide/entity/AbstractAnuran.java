@@ -956,4 +956,12 @@ public abstract class AbstractAnuran extends PathfinderMob implements GeoEntity,
             this.setPaint(Painted.roll(this.random));
         }
     }
+
+    /** Into a chest near her if there is one (entity.Stash). */
+    @Override
+    @javax.annotation.Nullable
+    public net.minecraft.world.entity.item.ItemEntity spawnAtLocation(net.minecraft.world.item.ItemStack stack, float offsetY) {
+        net.minecraft.world.item.ItemStack rest = com.linkyoshi90.harmontide.entity.Stash.store(this, stack);
+        return rest.isEmpty() ? null : super.spawnAtLocation(rest, offsetY);
+    }
 }

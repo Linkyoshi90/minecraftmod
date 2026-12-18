@@ -39,8 +39,17 @@ public final class Topless {
         if (mc == null) return texture;
         NativeImage image = null;
         try {
-            try (InputStream in = mc.getResourceManager().open(texture)) {
-                image = NativeImage.read(in);
+            com.linkyoshi90.harmontide.paint.PaintGen.Img painted = PaintBaker.pixels(texture);   // a baked paint has no file
+            if (painted != null) {
+                image = new NativeImage(painted.w(), painted.h(), false);
+                for (int y = 0; y < painted.h(); y++) for (int x = 0; x < painted.w(); x++) {
+                    int p = painted.px()[y * painted.w() + x];
+                    image.setPixelRGBA(x, y, p & 0xFF00FF00 | (p & 0xFF) << 16 | (p >> 16) & 0xFF);
+                }
+            } else {
+                try (InputStream in = mc.getResourceManager().open(texture)) {
+                    image = NativeImage.read(in);
+                }
             }
             String json;
             try (InputStream in = mc.getResourceManager().open(model)) {

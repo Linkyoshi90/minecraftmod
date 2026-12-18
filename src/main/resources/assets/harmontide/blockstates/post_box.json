@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "harmontide:block/post_box"
+    },
+    "facing=east": {
+      "model": "harmontide:block/post_box",
+      "y": 90
+    },
+    "facing=south": {
+      "model": "harmontide:block/post_box",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "harmontide:block/post_box",
+      "y": 270
+    }
+  }
+}

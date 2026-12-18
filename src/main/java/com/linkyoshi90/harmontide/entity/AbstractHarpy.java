@@ -1409,4 +1409,12 @@ public abstract class AbstractHarpy extends PathfinderMob implements GeoEntity, 
         if (!this.hasVariantFromData() && spawnType != MobSpawnType.BREEDING && !com.linkyoshi90.harmontide.HarmontideConfig.keepsBiomeVariant(this.random)) this.plainVariant();
         return super.finalizeSpawn(level, difficulty, spawnType, group);
     }
+
+    /** Into a chest near her if there is one (entity.Stash). */
+    @Override
+    @javax.annotation.Nullable
+    public net.minecraft.world.entity.item.ItemEntity spawnAtLocation(net.minecraft.world.item.ItemStack stack, float offsetY) {
+        net.minecraft.world.item.ItemStack rest = com.linkyoshi90.harmontide.entity.Stash.store(this, stack);
+        return rest.isEmpty() ? null : super.spawnAtLocation(rest, offsetY);
+    }
 }

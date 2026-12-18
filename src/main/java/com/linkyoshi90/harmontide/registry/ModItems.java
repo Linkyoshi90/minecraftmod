@@ -255,6 +255,15 @@ public final class ModItems {
     public static final DeferredItem<BlockItem> HARPY_PERCH = ITEMS.registerSimpleBlockItem(ModBlocks.HARPY_PERCH);
     public static final DeferredItem<BlockItem> MARKET_STALL = ITEMS.registerSimpleBlockItem(ModBlocks.MARKET_STALL);
     public static final DeferredItem<BlockItem> MAILBOX = ITEMS.registerSimpleBlockItem(ModBlocks.MAILBOX);
+    public static final DeferredItem<BlockItem> POST_BOX = ITEMS.registerSimpleBlockItem(ModBlocks.POST_BOX);
+    /** Sends a friend off for good (entity/Wanderers); becomes her comeback letter. */
+    public static final DeferredItem<com.linkyoshi90.harmontide.item.ForeverScoutPackItem> FOREVER_SCOUT_PACK = ITEMS.register("forever_scout_pack",
+            () -> new com.linkyoshi90.harmontide.item.ForeverScoutPackItem(new Item.Properties().stacksTo(16)));
+    /** Any grown mob, vanilla too, gives milk for three days (item/InducedLactationPillItem). */
+    public static final DeferredItem<com.linkyoshi90.harmontide.item.InducedLactationPillItem> INDUCED_LACTATION_PILL = ITEMS.register("induced_lactation_pill",
+            () -> new com.linkyoshi90.harmontide.item.InducedLactationPillItem(new Item.Properties()));
+    public static final DeferredItem<com.linkyoshi90.harmontide.item.ComebackLetterItem> COMEBACK_LETTER = ITEMS.register("comeback_letter",
+            () -> new com.linkyoshi90.harmontide.item.ComebackLetterItem(new Item.Properties().stacksTo(1)));
     public static final DeferredItem<BlockItem> OFFERING_BOX = ITEMS.registerSimpleBlockItem(ModBlocks.OFFERING_BOX);
     public static final DeferredItem<BlockItem> REALM_FROST = ITEMS.registerSimpleBlockItem(ModBlocks.REALM_FROST);
     public static final DeferredItem<BlockItem> GRAVE_GRASS = ITEMS.registerSimpleBlockItem(ModBlocks.GRAVE_GRASS);

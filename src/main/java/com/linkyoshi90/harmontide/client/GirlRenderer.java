@@ -235,7 +235,7 @@ public class GirlRenderer extends GeoEntityRenderer<AbstractMonsterGirl> {
                 return this.textures.computeIfAbsent(name + "_tint", s -> HarmontideMod.id("textures/entity/" + s + ".png"));
             }
             String paint = Paints.shown(girl.getPaintName());
-            if (paint != null) return this.textures.computeIfAbsent(name + "_paint_" + paint, s -> HarmontideMod.id("textures/entity/" + s + ".png"));
+            if (paint != null) return Paints.of(this.textures.computeIfAbsent(name, s -> HarmontideMod.id("textures/entity/" + s + ".png")), paint);
             String suffix = ownModel(girl) ? "" : girl.getVariantSuffix();         // an own model's texture is its own name
             return this.textures.computeIfAbsent(name + suffix, s -> HarmontideMod.id("textures/entity/" + s + ".png"));
         }

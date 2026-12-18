@@ -184,6 +184,10 @@ public final class Dairy {
         ItemStack out = new ItemStack(food, count);
         FamilyMilk family = familyOf(source);
         if (family != null) out.set(ModComponents.MILK_FAMILY.get(), family);
+        else if (out.is(ModItems.CHEESE.get())) {                            // a cow's, goat's or sheep's cheese, named for her
+            com.linkyoshi90.harmontide.item.FarmMilk farm = com.linkyoshi90.harmontide.item.FarmMilk.ofStack(source);
+            if (farm != null) out.set(ModComponents.MILK_SOURCE.get(), farm);
+        }
         List<Holder<MobEffect>> diet = source.get(ModComponents.MILK_DIET.get());
         if (diet != null && !diet.isEmpty()) out.set(ModComponents.MILK_DIET.get(), diet);
         return out;

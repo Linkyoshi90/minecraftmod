@@ -192,7 +192,9 @@ public abstract class AbstractMonsterGirl extends PathfinderMob implements GeoEn
         /** Behind her, with a strap. Idle underneath; the pose is client/MountPose. */
         STRAP(null, false),
         /** Taken from behind. Idle underneath; the pose is client/MountPose. */
-        TAKEN(null, false);
+        TAKEN(null, false),
+        /** A bow, sorry (the found-out mimic, SlimeGirl.apologise). Append only: synced by ordinal. */
+        BOW("bow", true);
 
         public final String animation;
         public final boolean once;
@@ -1724,5 +1726,13 @@ public abstract class AbstractMonsterGirl extends PathfinderMob implements GeoEn
     /** Whether she has her own "death" animation (the golem breaks apart); the renderer then does not tip her over. */
     public boolean hasDeathAnimation() {
         return false;
+    }
+
+    /** Into a chest near her if there is one (entity.Stash). */
+    @Override
+    @javax.annotation.Nullable
+    public net.minecraft.world.entity.item.ItemEntity spawnAtLocation(net.minecraft.world.item.ItemStack stack, float offsetY) {
+        net.minecraft.world.item.ItemStack rest = com.linkyoshi90.harmontide.entity.Stash.store(this, stack);
+        return rest.isEmpty() ? null : super.spawnAtLocation(rest, offsetY);
     }
 }

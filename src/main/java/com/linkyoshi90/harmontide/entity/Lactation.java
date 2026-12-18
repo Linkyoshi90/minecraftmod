@@ -45,7 +45,17 @@ public final class Lactation {
     public static boolean isLactating(LivingEntity creature) {
         if (!(creature instanceof Bonded bonded) || creature.isBaby() || creature.getBbHeight() < MilkingMachineBlockEntity.MIN_HEIGHT) return false;
         if (FamilyMilk.of(creature) == null || !MilkingMachineBlockEntity.isReady(creature, creature.level().getGameTime())) return false;
-        return lastStage(bonded) || Nursing.isNursing(creature) || creature instanceof Minotaur cow && !cow.isMale();
+        return lastStage(bonded) || Nursing.isNursing(creature) || creature instanceof Minotaur cow && !cow.isMale() || induced(creature);
+    }
+
+    /** An induced lactation pill is working on her (any mob). */
+    public static boolean induced(LivingEntity creature) {
+        return creature.getData(com.linkyoshi90.harmontide.registry.ModAttachments.INDUCED_UNTIL) > creature.level().getGameTime();
+    }
+
+    /** A mob that isn't one of ours (a pig, a wolf, a villager) and that a pill has giving milk: the machine and a bucket take it. */
+    public static boolean inducedAnimal(LivingEntity creature) {
+        return !(creature instanceof Bonded) && !(creature instanceof Player) && !creature.isBaby() && induced(creature);
     }
 
     /** Late in expecting, unmilked, and the option is on. A cow's own bell is on top of this (Minotaur.isDripping). */
