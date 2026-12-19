@@ -57,7 +57,8 @@ public final class Wanderers extends SavedData {
     /** Retried this often while none of her friend's post boxes is loaded or has room. */
     public static final long RETRY = 1200L;
 
-    private record Away(CompoundTag girl, UUID owner, String name, String biome, int affection, long nextPost) {}
+    /** {@code dest}: the scout board's place her pack was set to, or "" for her home biome. */
+    private record Away(CompoundTag girl, UUID owner, String name, String biome, int affection, long nextPost, String dest) {}
 
     private final Map<UUID, Away> away = new LinkedHashMap<>();
     /** Every post box, by owner: dimension and position. */
@@ -96,8 +97,9 @@ public final class Wanderers extends SavedData {
         String name = mob.getDisplayName().getString();
         Wanderers data = get(level.getServer());
         long now = level.getServer().overworld().getGameTime();
+        ScoutBoard.Destination dest = ScoutBoard.of(level.getServer(), pack);
         data.away.put(mob.getUUID(), new Away(saved, player.getUUID(), name, Scouting.homeBiome(level, mob).location().toString(), affection,
-                now + gap(mob.getRandom())));
+                now + gap(mob.getRandom()), dest == null ? "" : dest.id()));
         data.setDirty();
         ItemStack letter = ComebackLetterItem.of(mob.getUUID(), name);
         pack.shrink(1);
@@ -145,15 +147,25 @@ public final class Wanderers extends SavedData {
             if (box != null) {
                 RandomSource random = server.overworld().getRandom();
                 ResourceKey<Biome> biome = ResourceKey.create(Registries.BIOME, ResourceLocation.parse(a.biome()));
-                List<ItemStack> finds = Scouting.finds(biome, Math.max(2, Scouting.baseRolls(a.affection()) / 2), a.affection(), random);
+                int rolls = Math.max(2, Scouting.baseRolls(a.affection()) / 2);
+                ScoutBoard.Destination dest = ScoutBoard.get(server, a.dest());
+                boolean poor = false;
+                List<ItemStack> finds;
+                if (dest != null) {
+                    ScoutBoard.Trip trip = ScoutBoard.trip(server.overworld(), dest, rolls, a.affection(), random, server.getPlayerList().getPlayer(a.owner()));
+                    finds = trip.loot();
+                    poor = trip.failed();
+                } else {
+                    finds = Scouting.finds(biome, rolls, a.affection(), random);
+                }
                 for (ItemStack s : finds) box.post(s);                            // what doesn't fit is lost on the way
                 box.getLevel().playSound(null, box.getBlockPos(), SoundEvents.BUNDLE_INSERT, SoundSource.BLOCKS, 0.8F, 1.0F);
                 ServerPlayer owner = server.getPlayerList().getPlayer(a.owner());
-                if (owner != null) owner.displayClientMessage(Component.translatable("message.harmontide.wanderer_posted", a.name()), true);
+                if (owner != null) owner.displayClientMessage(Component.translatable(poor ? "message.harmontide.wanderer_posted_poor" : "message.harmontide.wanderer_posted", a.name()), true);
                 next = time + gap(random);
                 posted++;
             }
-            e.setValue(new Away(a.girl(), a.owner(), a.name(), a.biome(), a.affection(), next));
+            e.setValue(new Away(a.girl(), a.owner(), a.name(), a.biome(), a.affection(), next, a.dest()));
             this.setDirty();
         }
         return posted;
@@ -233,6 +245,7 @@ public final class Wanderers extends SavedData {
             e.putString("Biome", a.biome());
             e.putInt("Affection", a.affection());
             e.putLong("Next", a.nextPost());
+            if (!a.dest().isEmpty()) e.putString("Dest", a.dest());
             list.add(e);
         });
         tag.put("Away", list);
@@ -252,7 +265,7 @@ public final class Wanderers extends SavedData {
         for (Tag t : tag.getList("Away", Tag.TAG_COMPOUND)) {
             CompoundTag e = (CompoundTag) t;
             data.away.put(e.getUUID("Id"), new Away(e.getCompound("Girl"), e.getUUID("Owner"), e.getString("Name"), e.getString("Biome"),
-                    e.getInt("Affection"), e.getLong("Next")));
+                    e.getInt("Affection"), e.getLong("Next"), e.getString("Dest")));
         }
         for (Tag t : tag.getList("Boxes", Tag.TAG_COMPOUND)) {
             CompoundTag e = (CompoundTag) t;

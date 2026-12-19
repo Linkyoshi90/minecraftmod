@@ -6939,5 +6939,22 @@
   "message.harmontide.respawned": "%s is back at your bed",
   "message.harmontide.pill_taken": "%s will give milk for a while",
   "farm_milk.harmontide.animal": "Animal",
-  "harmontide.configuration.friendsRespawn": "Friends Respawn at Your Bed"
+  "harmontide.configuration.friendsRespawn": "Friends Respawn at Your Bed",
+  "block.harmontide.scout_board": "Scout Board",
+  "gui.harmontide.scout_board.title": "Where should she scout?",
+  "gui.harmontide.scout_board.group.biomes": "Biomes (%s)",
+  "gui.harmontide.scout_board.group.vanilla": "Structures (%s)",
+  "gui.harmontide.scout_board.group.harmontide": "Harmontide (%s)",
+  "gui.harmontide.scout_board.group.modded": "Other mods (%s)",
+  "gui.harmontide.scout_board.search": "Search every place...",
+  "gui.harmontide.scout_board.home": "Her own home",
+  "gui.harmontide.scout_board.fail": "%s fail",
+  "gui.harmontide.scout_board.none": "Nothing matches",
+  "item.harmontide.scout_pack.target": "Scouting: %s",
+  "message.harmontide.scout_board_set": "The pack is set for %s (%s%% chance it goes badly)",
+  "message.harmontide.scout_board_home": "The pack is set for her own home again",
+  "message.harmontide.scout_board_full": "Unpack it first",
+  "message.harmontide.scout_board_hint": "Right-click it with an empty scout pack to pick where she scouts",
+  "message.harmontide.scout_back_failed": "%s is back from %s, but it went badly: she only brought a little",
+  "message.harmontide.wanderer_posted_poor": "A thin parcel from %s arrived in your post box: it went badly out there"
 }

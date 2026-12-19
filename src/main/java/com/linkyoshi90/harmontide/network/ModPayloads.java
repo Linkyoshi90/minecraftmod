@@ -163,6 +163,31 @@ public final class ModPayloads {
         }
     }
 
+    /** Server to client: the scout board's places, for the pack in that hand (and where it's set to now, or ""). */
+    public record OpenScoutBoard(java.util.List<com.linkyoshi90.harmontide.entity.ScoutBoard.Entry> entries, int hand, String current) implements CustomPacketPayload {
+        public static final Type<OpenScoutBoard> TYPE = new Type<>(HarmontideMod.id("open_scout_board"));
+        public static final StreamCodec<ByteBuf, OpenScoutBoard> CODEC = StreamCodec.composite(
+                com.linkyoshi90.harmontide.entity.ScoutBoard.Entry.STREAM.apply(ByteBufCodecs.list()), OpenScoutBoard::entries,
+                ByteBufCodecs.VAR_INT, OpenScoutBoard::hand, ByteBufCodecs.STRING_UTF8, OpenScoutBoard::current, OpenScoutBoard::new);
+
+        @Override
+        public Type<OpenScoutBoard> type() {
+            return TYPE;
+        }
+    }
+
+    /** Client to server: the place picked on the scout board ("" for her own home). */
+    public record ChooseScout(int hand, String id) implements CustomPacketPayload {
+        public static final Type<ChooseScout> TYPE = new Type<>(HarmontideMod.id("choose_scout"));
+        public static final StreamCodec<ByteBuf, ChooseScout> CODEC = StreamCodec.composite(ByteBufCodecs.VAR_INT, ChooseScout::hand,
+                ByteBufCodecs.STRING_UTF8, ChooseScout::id, ChooseScout::new);
+
+        @Override
+        public Type<ChooseScout> type() {
+            return TYPE;
+        }
+    }
+
     public static void register(RegisterPayloadHandlersEvent event) {
         PayloadRegistrar registrar = event.registrar("1");
         registrar.playToClient(BedCallStage.TYPE, BedCallStage.CODEC, (payload, context) -> BedCallScreen.setStage(payload.stage()));
@@ -177,6 +202,11 @@ public final class ModPayloads {
                 com.linkyoshi90.harmontide.client.FeedOfferScreen.open(payload.entityId())));
         registrar.playToClient(OpenStand.TYPE, OpenStand.CODEC, (payload, context) -> context.enqueueWork(() ->
                 com.linkyoshi90.harmontide.client.StandOfferScreen.open(payload.entityId())));
+        registrar.playToClient(OpenScoutBoard.TYPE, OpenScoutBoard.CODEC, (payload, context) -> context.enqueueWork(() ->
+                com.linkyoshi90.harmontide.client.ScoutBoardScreen.open(payload.entries(), payload.hand(), payload.current())));
+        registrar.playToServer(ChooseScout.TYPE, ChooseScout.CODEC, (payload, context) -> context.enqueueWork(() -> {
+            if (context.player() instanceof ServerPlayer player) com.linkyoshi90.harmontide.entity.ScoutBoard.choose(player, payload.hand(), payload.id());
+        }));
         registrar.playToServer(AirStep.TYPE, AirStep.CODEC, (payload, context) -> context.enqueueWork(() -> {
             if (context.player() instanceof ServerPlayer player) com.linkyoshi90.harmontide.entity.Traversal.airStep(player);
         }));

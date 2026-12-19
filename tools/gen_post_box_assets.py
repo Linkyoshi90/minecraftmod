@@ -170,3 +170,63 @@ def main():
 
 if __name__ == "__main__":
     main()
+
+
+# --- the scout board (2026-12-19, block/ScoutBoardBlock): a notice board on two spruce posts, a note and a map pinned on it ------------
+
+def _box(frm, to, tex, faces=("north", "south", "east", "west", "up", "down"), uv=None):
+    f = {}
+    for d in faces:
+        f[d] = {"texture": tex}
+        if uv:
+            f[d]["uv"] = uv
+    return {"from": frm, "to": to, "faces": f}
+
+
+def scout_board():
+    m = os.path.join(ASSETS, "models")
+    pinned = ("north",)
+    dump(os.path.join(m, "block", "scout_board.json"), {
+        "parent": "minecraft:block/block", "ambientocclusion": False,
+        "textures": {"particle": "minecraft:block/spruce_planks", "post": "minecraft:block/stripped_spruce_log", "board": "minecraft:block/spruce_planks",
+                     "roof": "minecraft:block/dark_oak_planks", "paper": "minecraft:item/paper", "map": "minecraft:item/map"},
+        "elements": [_box([1, 0, 7], [3, 16, 9], "#post"), _box([13, 0, 7], [15, 16, 9], "#post"),
+                     _box([0.5, 4, 7.5], [15.5, 14.5, 8.5], "#board"), _box([0, 14.5, 6.5], [16, 16, 9.5], "#roof"),
+                     _box([3, 8.5, 7.3], [7.5, 13, 7.5], "#paper", pinned, [0, 0, 16, 16]),
+                     _box([8.5, 5.5, 7.3], [13, 10, 7.5], "#map", pinned, [0, 0, 16, 16]),
+                     _box([3.5, 5, 7.3], [7, 8, 7.5], "#paper", pinned, [0, 0, 16, 16])]})
+    dump(os.path.join(ASSETS, "blockstates", "scout_board.json"), {"variants": {
+        f"facing={d}": ({"model": "harmontide:block/scout_board", "y": y} if y else {"model": "harmontide:block/scout_board"})
+        for d, y in (("north", 0), ("east", 90), ("south", 180), ("west", 270))}})
+    dump(os.path.join(m, "item", "scout_board.json"), {"parent": "harmontide:block/scout_board"})
+    dump(os.path.join(DATA, "loot_table", "blocks", "scout_board.json"), {"type": "minecraft:block", "pools": [{"rolls": 1, "bonus_rolls": 0,
+        "entries": [{"type": "minecraft:item", "name": "harmontide:scout_board"}], "conditions": [{"condition": "minecraft:survives_explosion"}]}]})
+    add_to_tag(os.path.join(RES, "data", "minecraft", "tags", "block", "mineable", "axe.json"), "harmontide:scout_board")
+    dump(os.path.join(DATA, "recipe", "scout_board.json"), {
+        "type": "minecraft:crafting_shaped", "category": "decorations",
+        "pattern": ["SSS", "PMP", "L L"],
+        "key": {"S": {"item": "minecraft:spruce_slab"}, "P": {"item": "minecraft:paper"}, "M": {"item": "minecraft:map"}, "L": {"item": "minecraft:stripped_spruce_log"}},
+        "result": {"id": "harmontide:scout_board", "count": 1}})
+    add_lang({
+        "block.harmontide.scout_board": "Scout Board",
+        "gui.harmontide.scout_board.title": "Where should she scout?",
+        "gui.harmontide.scout_board.group.biomes": "Biomes (%s)",
+        "gui.harmontide.scout_board.group.vanilla": "Structures (%s)",
+        "gui.harmontide.scout_board.group.harmontide": "Harmontide (%s)",
+        "gui.harmontide.scout_board.group.modded": "Other mods (%s)",
+        "gui.harmontide.scout_board.search": "Search every place...",
+        "gui.harmontide.scout_board.home": "Her own home",
+        "gui.harmontide.scout_board.fail": "%s fail",
+        "gui.harmontide.scout_board.none": "Nothing matches",
+        "item.harmontide.scout_pack.target": "Scouting: %s",
+        "message.harmontide.scout_board_set": "The pack is set for %s (%s%% chance it goes badly)",
+        "message.harmontide.scout_board_home": "The pack is set for her own home again",
+        "message.harmontide.scout_board_full": "Unpack it first",
+        "message.harmontide.scout_board_hint": "Right-click it with an empty scout pack to pick where she scouts",
+        "message.harmontide.scout_back_failed": "%s is back from %s, but it went badly: she only brought a little",
+        "message.harmontide.wanderer_posted_poor": "A thin parcel from %s arrived in your post box: it went badly out there",
+    })
+
+
+if __name__ == "__main__":
+    scout_board()

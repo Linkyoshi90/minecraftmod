@@ -36,5 +36,9 @@ public final class ModComponents {
             b -> b.persistent(Codec.STRING.xmap(com.linkyoshi90.harmontide.item.FarmMilk::byName, com.linkyoshi90.harmontide.item.FarmMilk::name))
                     .networkSynchronized(NeoForgeStreamCodecs.enumCodec(com.linkyoshi90.harmontide.item.FarmMilk.class)));
 
+    /** Where a scout pack (or forever scout pack) sends its scout, set on the scout board (entity/ScoutBoard). */
+    public static final DeferredHolder<DataComponentType<?>, DataComponentType<com.linkyoshi90.harmontide.entity.ScoutBoard.Target>> SCOUT_TARGET = COMPONENTS.registerComponentType("scout_target",
+            b -> b.persistent(com.linkyoshi90.harmontide.entity.ScoutBoard.Target.CODEC).networkSynchronized(com.linkyoshi90.harmontide.entity.ScoutBoard.Target.STREAM));
+
     private ModComponents() {}
 }

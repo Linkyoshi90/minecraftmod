@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "harmontide:block/scout_board"
+    },
+    "facing=east": {
+      "model": "harmontide:block/scout_board",
+      "y": 90
+    },
+    "facing=south": {
+      "model": "harmontide:block/scout_board",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "harmontide:block/scout_board",
+      "y": 270
+    }
+  }
+}

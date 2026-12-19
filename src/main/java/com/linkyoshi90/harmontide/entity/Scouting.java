@@ -157,6 +157,11 @@ public final class Scouting {
         e.putInt("Rolls", rolls(affection, Missing.activeStage(mob, player)));
         e.putInt("Affection", affection);
         e.putString("Biome", homeBiome(level, mob).location().toString());
+        ScoutBoard.Destination dest = ScoutBoard.of(level.getServer(), pack);     // a place picked on the scout board
+        if (dest != null) {
+            e.putString("Dest", dest.id());
+            e.putString("DestName", dest.name());
+        }
         if (party) {
             ListTag members = new ListTag();
             java.util.Set<String> families = new java.util.HashSet<>(List.of(family(mob)));
@@ -181,7 +186,7 @@ public final class Scouting {
         player.setData(ModAttachments.EXPEDITIONS, data);
         pack.consume(1, player);
         level.playSound(null, mob.blockPosition(), SoundEvents.ARMOR_EQUIP_LEATHER.value(), SoundSource.NEUTRAL, 1.0F, 1.0F);
-        player.displayClientMessage(Component.translatable("message.harmontide.scout_set_off", mob.getDisplayName(), biomeName(e.getString("Biome"))), true);
+        player.displayClientMessage(Component.translatable("message.harmontide.scout_set_off", mob.getDisplayName(), placeName(e)), true);
         mob.discard();
         return true;
     }
@@ -190,6 +195,11 @@ public final class Scouting {
     private static String family(Mob mob) {
         Clade clade = Clade.of(mob);
         return clade != null ? clade.name() : mob.getClass().getSuperclass().getSimpleName();
+    }
+
+    /** Where she went: the scout board's place, or her home biome. */
+    private static Component placeName(CompoundTag e) {
+        return e.contains("DestName") ? Component.literal(e.getString("DestName")) : biomeName(e.getString("Biome"));
     }
 
     private static Component biomeName(String id) {
@@ -231,7 +241,9 @@ public final class Scouting {
         Missing.forgive(mob, player);
         ResourceKey<Biome> biome = ResourceKey.create(Registries.BIOME, ResourceLocation.parse(e.getString("Biome")));
         ItemStack pack = new ItemStack(ModItems.SCOUT_PACK.get());
-        List<ItemStack> all = new ArrayList<>(finds(biome, e.getInt("Rolls"), e.getInt("Affection"), mob.getRandom()));
+        ScoutBoard.Destination dest = ScoutBoard.get(level.getServer(), e.getString("Dest"));
+        List<ItemStack> all = dest != null ? new ArrayList<>() : new ArrayList<>(finds(biome, e.getInt("Rolls"), e.getInt("Affection"), mob.getRandom()));
+        int rolls = e.getInt("Rolls");
         for (Tag t : e.getList("Party", Tag.TAG_COMPOUND)) {                // whoever went with her comes back with her
             CompoundTag m = (CompoundTag) t;
             Entity other = EntityType.loadEntityRecursive(m.getCompound("Girl"), level, x -> x);
@@ -240,12 +252,21 @@ public final class Scouting {
             member.moveTo(near.getX() + 0.5, near.getY(), near.getZ() + 0.5, member.getRandom().nextFloat() * 360F, 0);
             member.setDeltaMovement(net.minecraft.world.phys.Vec3.ZERO);
             if (level.addFreshEntity(member)) Missing.forgive(member, player);
-            all.addAll(finds(ResourceKey.create(Registries.BIOME, ResourceLocation.parse(m.getString("Biome"))), m.getInt("Rolls"), m.getInt("Affection"), member.getRandom()));
+            if (dest != null) rolls += m.getInt("Rolls");                    // the party scouts the board's place with her
+            else all.addAll(finds(ResourceKey.create(Registries.BIOME, ResourceLocation.parse(m.getString("Biome"))), m.getInt("Rolls"), m.getInt("Affection"), member.getRandom()));
+        }
+        boolean failed = false;
+        if (dest != null) {
+            ScoutBoard.Trip trip = ScoutBoard.trip(level, dest, rolls, e.getInt("Affection"), mob.getRandom(), player);
+            all.addAll(trip.loot());
+            failed = trip.failed();
+            pack.set(com.linkyoshi90.harmontide.registry.ModComponents.SCOUT_TARGET.get(), new ScoutBoard.Target(dest.id(), dest.name()));   // set to go there again
         }
         pack.set(DataComponents.CONTAINER, ItemContainerContents.fromItems(all.size() > CAPACITY ? all.subList(0, CAPACITY) : all));
         mob.spawnAtLocation(pack);
         level.playSound(null, at, SoundEvents.PLAYER_LEVELUP, SoundSource.NEUTRAL, 0.6F, 1.4F);
-        player.displayClientMessage(Component.translatable("message.harmontide.scout_back", mob.getDisplayName(), biomeName(e.getString("Biome"))), false);
+        player.displayClientMessage(Component.translatable(failed ? "message.harmontide.scout_back_failed" : "message.harmontide.scout_back",
+                mob.getDisplayName(), placeName(e)), false);
         return mob;
     }
 

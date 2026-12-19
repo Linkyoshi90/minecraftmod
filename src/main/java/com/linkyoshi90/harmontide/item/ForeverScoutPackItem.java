@@ -16,6 +16,8 @@ public class ForeverScoutPackItem extends Item {
 
     @Override
     public void appendHoverText(ItemStack stack, TooltipContext context, List<Component> tooltip, TooltipFlag flag) {
+        com.linkyoshi90.harmontide.entity.ScoutBoard.Target target = stack.get(com.linkyoshi90.harmontide.registry.ModComponents.SCOUT_TARGET.get());
+        if (target != null) tooltip.add(Component.translatable("item.harmontide.scout_pack.target", target.name()).withStyle(ChatFormatting.GOLD));
         tooltip.add(Component.translatable("item.harmontide.forever_scout_pack.hint").withStyle(ChatFormatting.GRAY));
     }
 }

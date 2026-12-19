@@ -1,0 +1,533 @@
+{
+  "friendship_bonus": 0.25,
+  "modded_fail": 0.3,
+  "destinations": [
+    {
+      "id": "biomes/plains_fallback",
+      "group": "biomes",
+      "name": "Plains (fallback)",
+      "fail": 0.05,
+      "biome": "minecraft:plains"
+    },
+    {
+      "id": "biomes/forest",
+      "group": "biomes",
+      "name": "Forest",
+      "fail": 0.05,
+      "biome": "minecraft:forest"
+    },
+    {
+      "id": "biomes/cherry_meadow",
+      "group": "biomes",
+      "name": "Cherry & meadow",
+      "fail": 0.05,
+      "biome": "minecraft:cherry_grove"
+    },
+    {
+      "id": "biomes/river_beach",
+      "group": "biomes",
+      "name": "River & beach",
+      "fail": 0.05,
+      "biome": "minecraft:river"
+    },
+    {
+      "id": "biomes/savanna",
+      "group": "biomes",
+      "name": "Savanna",
+      "fail": 0.1,
+      "biome": "minecraft:savanna"
+    },
+    {
+      "id": "biomes/taiga",
+      "group": "biomes",
+      "name": "Taiga",
+      "fail": 0.1,
+      "biome": "minecraft:taiga"
+    },
+    {
+      "id": "biomes/desert",
+      "group": "biomes",
+      "name": "Desert",
+      "fail": 0.15,
+      "biome": "minecraft:desert"
+    },
+    {
+      "id": "biomes/hills",
+      "group": "biomes",
+      "name": "Hills",
+      "fail": 0.15,
+      "biome": "minecraft:windswept_hills"
+    },
+    {
+      "id": "biomes/mushroom",
+      "group": "biomes",
+      "name": "Mushroom",
+      "fail": 0.1,
+      "biome": "minecraft:mushroom_fields"
+    },
+    {
+      "id": "biomes/swamp",
+      "group": "biomes",
+      "name": "Swamp",
+      "fail": 0.15,
+      "biome": "minecraft:swamp"
+    },
+    {
+      "id": "biomes/jungle",
+      "group": "biomes",
+      "name": "Jungle",
+      "fail": 0.15,
+      "biome": "minecraft:jungle"
+    },
+    {
+      "id": "biomes/dark_forest",
+      "group": "biomes",
+      "name": "Dark forest",
+      "fail": 0.2,
+      "biome": "minecraft:dark_forest"
+    },
+    {
+      "id": "biomes/badlands",
+      "group": "biomes",
+      "name": "Badlands",
+      "fail": 0.15,
+      "biome": "minecraft:badlands"
+    },
+    {
+      "id": "biomes/snow_ice",
+      "group": "biomes",
+      "name": "Snow & ice",
+      "fail": 0.2,
+      "biome": "minecraft:snowy_plains"
+    },
+    {
+      "id": "biomes/ocean",
+      "group": "biomes",
+      "name": "Ocean",
+      "fail": 0.2,
+      "biome": "minecraft:ocean"
+    },
+    {
+      "id": "biomes/lush_caves",
+      "group": "biomes",
+      "name": "Lush caves",
+      "fail": 0.15,
+      "biome": "minecraft:lush_caves"
+    },
+    {
+      "id": "biomes/dripstone",
+      "group": "biomes",
+      "name": "Dripstone",
+      "fail": 0.25,
+      "biome": "minecraft:dripstone_caves"
+    },
+    {
+      "id": "biomes/deep_dark",
+      "group": "biomes",
+      "name": "Deep dark",
+      "fail": 0.5,
+      "biome": "minecraft:deep_dark"
+    },
+    {
+      "id": "biomes/nether",
+      "group": "biomes",
+      "name": "Nether",
+      "fail": 0.4,
+      "biome": "minecraft:nether_wastes"
+    },
+    {
+      "id": "biomes/nether_forests",
+      "group": "biomes",
+      "name": "Nether forests",
+      "fail": 0.35,
+      "biome": "minecraft:crimson_forest"
+    },
+    {
+      "id": "biomes/the_end",
+      "group": "biomes",
+      "name": "The End",
+      "fail": 0.45,
+      "biome": "minecraft:the_end"
+    },
+    {
+      "id": "vanilla/village_plains_desert_savanna_snowy_taiga_house",
+      "group": "vanilla",
+      "name": "Village (plains/desert/savanna/snowy/taiga house)",
+      "fail": 0.05,
+      "tables": [
+        "minecraft:chests/village/village_plains_house",
+        "minecraft:chests/village/village_desert_house",
+        "minecraft:chests/village/village_savanna_house",
+        "minecraft:chests/village/village_snowy_house",
+        "minecraft:chests/village/village_taiga_house"
+      ]
+    },
+    {
+      "id": "vanilla/village_workshops",
+      "group": "vanilla",
+      "name": "Village workshops",
+      "fail": 0.05,
+      "tables": [
+        "minecraft:chests/village/village_weaponsmith",
+        "minecraft:chests/village/village_toolsmith",
+        "minecraft:chests/village/village_armorer",
+        "minecraft:chests/village/village_cartographer",
+        "minecraft:chests/village/village_mason",
+        "minecraft:chests/village/village_fisher",
+        "minecraft:chests/village/village_fletcher",
+        "minecraft:chests/village/village_butcher",
+        "minecraft:chests/village/village_tannery",
+        "minecraft:chests/village/village_shepherd",
+        "minecraft:chests/village/village_temple"
+      ]
+    },
+    {
+      "id": "vanilla/igloo",
+      "group": "vanilla",
+      "name": "Igloo",
+      "fail": 0.1,
+      "tables": [
+        "minecraft:chests/igloo_chest"
+      ]
+    },
+    {
+      "id": "vanilla/ruined_portal",
+      "group": "vanilla",
+      "name": "Ruined portal",
+      "fail": 0.15,
+      "tables": [
+        "minecraft:chests/ruined_portal"
+      ]
+    },
+    {
+      "id": "vanilla/shipwreck_map",
+      "group": "vanilla",
+      "name": "Shipwreck (map)",
+      "fail": 0.1,
+      "tables": [
+        "minecraft:chests/shipwreck_map"
+      ]
+    },
+    {
+      "id": "vanilla/shipwreck_supplies",
+      "group": "vanilla",
+      "name": "Shipwreck (supplies)",
+      "fail": 0.1,
+      "tables": [
+        "minecraft:chests/shipwreck_supply"
+      ]
+    },
+    {
+      "id": "vanilla/shipwreck_treasure",
+      "group": "vanilla",
+      "name": "Shipwreck (treasure)",
+      "fail": 0.2,
+      "tables": [
+        "minecraft:chests/shipwreck_treasure"
+      ]
+    },
+    {
+      "id": "vanilla/buried_treasure",
+      "group": "vanilla",
+      "name": "Buried treasure",
+      "fail": 0.25,
+      "tables": [
+        "minecraft:chests/buried_treasure"
+      ]
+    },
+    {
+      "id": "vanilla/ocean_ruins_small",
+      "group": "vanilla",
+      "name": "Ocean ruins (small)",
+      "fail": 0.15,
+      "tables": [
+        "minecraft:chests/underwater_ruin_small"
+      ]
+    },
+    {
+      "id": "vanilla/ocean_ruins_big",
+      "group": "vanilla",
+      "name": "Ocean ruins (big)",
+      "fail": 0.25,
+      "tables": [
+        "minecraft:chests/underwater_ruin_big"
+      ]
+    },
+    {
+      "id": "vanilla/desert_pyramid",
+      "group": "vanilla",
+      "name": "Desert pyramid",
+      "fail": 0.3,
+      "tables": [
+        "minecraft:chests/desert_pyramid"
+      ]
+    },
+    {
+      "id": "vanilla/jungle_temple",
+      "group": "vanilla",
+      "name": "Jungle temple",
+      "fail": 0.3,
+      "tables": [
+        "minecraft:chests/jungle_temple"
+      ]
+    },
+    {
+      "id": "vanilla/pillager_outpost",
+      "group": "vanilla",
+      "name": "Pillager outpost",
+      "fail": 0.35,
+      "tables": [
+        "minecraft:chests/pillager_outpost"
+      ]
+    },
+    {
+      "id": "vanilla/dungeon_spawner_room",
+      "group": "vanilla",
+      "name": "Dungeon (spawner room)",
+      "fail": 0.25,
+      "tables": [
+        "minecraft:chests/simple_dungeon"
+      ]
+    },
+    {
+      "id": "vanilla/mineshaft",
+      "group": "vanilla",
+      "name": "Mineshaft",
+      "fail": 0.25,
+      "tables": [
+        "minecraft:chests/abandoned_mineshaft"
+      ]
+    },
+    {
+      "id": "vanilla/stronghold_corridor_crossing",
+      "group": "vanilla",
+      "name": "Stronghold (corridor/crossing)",
+      "fail": 0.4,
+      "tables": [
+        "minecraft:chests/stronghold_corridor",
+        "minecraft:chests/stronghold_crossing"
+      ]
+    },
+    {
+      "id": "vanilla/stronghold_library",
+      "group": "vanilla",
+      "name": "Stronghold library",
+      "fail": 0.4,
+      "tables": [
+        "minecraft:chests/stronghold_library"
+      ]
+    },
+    {
+      "id": "vanilla/woodland_mansion",
+      "group": "vanilla",
+      "name": "Woodland mansion",
+      "fail": 0.5,
+      "tables": [
+        "minecraft:chests/woodland_mansion"
+      ]
+    },
+    {
+      "id": "vanilla/trial_chambers_supplies",
+      "group": "vanilla",
+      "name": "Trial chambers (supplies)",
+      "fail": 0.3,
+      "tables": [
+        "minecraft:chests/trial_chambers/supply",
+        "minecraft:chests/trial_chambers/corridor",
+        "minecraft:chests/trial_chambers/entrance",
+        "minecraft:chests/trial_chambers/intersection_barrel"
+      ]
+    },
+    {
+      "id": "vanilla/trial_chambers_vault_rewards",
+      "group": "vanilla",
+      "name": "Trial chambers (vault rewards)",
+      "fail": 0.5,
+      "tables": [
+        "minecraft:chests/trial_chambers/reward",
+        "minecraft:chests/trial_chambers/intersection"
+      ]
+    },
+    {
+      "id": "vanilla/ancient_city",
+      "group": "vanilla",
+      "name": "Ancient city",
+      "fail": 0.65,
+      "tables": [
+        "minecraft:chests/ancient_city",
+        "minecraft:chests/ancient_city_ice_box"
+      ]
+    },
+    {
+      "id": "vanilla/nether_fortress",
+      "group": "vanilla",
+      "name": "Nether fortress",
+      "fail": 0.45,
+      "tables": [
+        "minecraft:chests/nether_bridge"
+      ]
+    },
+    {
+      "id": "vanilla/bastion_bridge",
+      "group": "vanilla",
+      "name": "Bastion (bridge)",
+      "fail": 0.5,
+      "tables": [
+        "minecraft:chests/bastion_bridge"
+      ]
+    },
+    {
+      "id": "vanilla/bastion_hoglin_stable",
+      "group": "vanilla",
+      "name": "Bastion (hoglin stable)",
+      "fail": 0.5,
+      "tables": [
+        "minecraft:chests/bastion_hoglin_stable"
+      ]
+    },
+    {
+      "id": "vanilla/bastion_other",
+      "group": "vanilla",
+      "name": "Bastion (other)",
+      "fail": 0.5,
+      "tables": [
+        "minecraft:chests/bastion_other"
+      ]
+    },
+    {
+      "id": "vanilla/bastion_treasure_room",
+      "group": "vanilla",
+      "name": "Bastion treasure room",
+      "fail": 0.65,
+      "tables": [
+        "minecraft:chests/bastion_treasure"
+      ]
+    },
+    {
+      "id": "vanilla/end_city",
+      "group": "vanilla",
+      "name": "End city",
+      "fail": 0.6,
+      "tables": [
+        "minecraft:chests/end_city_treasure"
+      ]
+    },
+    {
+      "id": "harmontide/wayside_inn",
+      "group": "harmontide",
+      "name": "Wayside inn",
+      "fail": 0.05,
+      "tables": [
+        "harmontide:chests/wayside_inn"
+      ]
+    },
+    {
+      "id": "harmontide/centaur_camp",
+      "group": "harmontide",
+      "name": "Centaur camp",
+      "fail": 0.15,
+      "tables": [
+        "harmontide:chests/centaur_camp"
+      ]
+    },
+    {
+      "id": "harmontide/oasis",
+      "group": "harmontide",
+      "name": "Oasis",
+      "fail": 0.2,
+      "tables": [
+        "harmontide:chests/oasis"
+      ]
+    },
+    {
+      "id": "harmontide/order_chapel",
+      "group": "harmontide",
+      "name": "Order chapel",
+      "fail": 0.3,
+      "tables": [
+        "harmontide:chests/order_chapel"
+      ]
+    },
+    {
+      "id": "harmontide/graveyard",
+      "group": "harmontide",
+      "name": "Graveyard",
+      "fail": 0.3,
+      "tables": [
+        "harmontide:chests/graveyard"
+      ]
+    },
+    {
+      "id": "harmontide/merfolk_grotto",
+      "group": "harmontide",
+      "name": "Merfolk grotto",
+      "fail": 0.3,
+      "tables": [
+        "harmontide:chests/merfolk_grotto"
+      ]
+    },
+    {
+      "id": "harmontide/labyrinth",
+      "group": "harmontide",
+      "name": "Labyrinth",
+      "fail": 0.4,
+      "tables": [
+        "harmontide:chests/labyrinth"
+      ]
+    },
+    {
+      "id": "harmontide/sky_island",
+      "group": "harmontide",
+      "name": "Sky island",
+      "fail": 0.45,
+      "tables": [
+        "harmontide:chests/sky_island"
+      ]
+    },
+    {
+      "id": "harmontide/realm_shrine",
+      "group": "harmontide",
+      "name": "Realm shrine",
+      "fail": 0.35,
+      "tables": [
+        "harmontide:chests/realm_shrine"
+      ]
+    },
+    {
+      "id": "harmontide/realm_manor",
+      "group": "harmontide",
+      "name": "Realm manor",
+      "fail": 0.45,
+      "tables": [
+        "harmontide:chests/realm_manor"
+      ]
+    },
+    {
+      "id": "harmontide/demon_spire_library",
+      "group": "harmontide",
+      "name": "Demon spire (library)",
+      "fail": 0.45,
+      "tables": [
+        "harmontide:chests/demon_spire_library"
+      ]
+    },
+    {
+      "id": "harmontide/demon_spire_treasury",
+      "group": "harmontide",
+      "name": "Demon spire (treasury)",
+      "fail": 0.6,
+      "tables": [
+        "harmontide:chests/demon_spire_treasury"
+      ]
+    },
+    {
+      "id": "harmontide/dragon_lair",
+      "group": "harmontide",
+      "name": "Dragon lair",
+      "fail": 0.6,
+      "tables": [
+        "harmontide:chests/dragon_lair"
+      ]
+    }
+  ]
+}

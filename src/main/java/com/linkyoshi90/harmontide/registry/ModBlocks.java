@@ -166,6 +166,10 @@ public final class ModBlocks {
     public static final DeferredBlock<com.linkyoshi90.harmontide.block.PostBoxBlock> POST_BOX = BLOCKS.registerBlock("post_box",
             com.linkyoshi90.harmontide.block.PostBoxBlock::new,
             BlockBehaviour.Properties.of().mapColor(MapColor.COLOR_RED).strength(2.5F).sound(SoundType.METAL).requiresCorrectToolForDrops());
+    /** A notice board of places to scout (block/ScoutBoardBlock). */
+    public static final DeferredBlock<com.linkyoshi90.harmontide.block.ScoutBoardBlock> SCOUT_BOARD = BLOCKS.registerBlock("scout_board",
+            com.linkyoshi90.harmontide.block.ScoutBoardBlock::new,
+            BlockBehaviour.Properties.of().mapColor(MapColor.WOOD).strength(1.5F).sound(SoundType.WOOD).noOcclusion().ignitedByLava());
     /** A village's market stall (block/MarketStallBlock). */
     public static final DeferredBlock<com.linkyoshi90.harmontide.block.MarketStallBlock> MARKET_STALL = BLOCKS.registerBlock("market_stall",
             com.linkyoshi90.harmontide.block.MarketStallBlock::new,

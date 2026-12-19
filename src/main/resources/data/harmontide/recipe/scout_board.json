@@ -1,0 +1,27 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "decorations",
+  "pattern": [
+    "SSS",
+    "PMP",
+    "L L"
+  ],
+  "key": {
+    "S": {
+      "item": "minecraft:spruce_slab"
+    },
+    "P": {
+      "item": "minecraft:paper"
+    },
+    "M": {
+      "item": "minecraft:map"
+    },
+    "L": {
+      "item": "minecraft:stripped_spruce_log"
+    }
+  },
+  "result": {
+    "id": "harmontide:scout_board",
+    "count": 1
+  }
+}
