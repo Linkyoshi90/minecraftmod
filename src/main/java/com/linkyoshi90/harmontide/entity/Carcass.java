@@ -48,6 +48,9 @@ import java.util.Map;
  * an axe on it to butcher it: a random share of what is left ({@link #butcher}), the hide, wool or feathers that are left, and a bone.
  * It goes off with time: fresh for a day, then {@link Stage#ROTTING} (flies, and some of the meat comes away rotten), then only
  * {@link Stage#BONES}, and after {@link #GONE} ticks nothing at all. Off with the config option {@code foodWeb}.
+ * <p>
+ * Mob farms (2026-12-20): an animal that dies over a hopper ({@link #hopperBelow}) leaves no carcass, just its drops; a carcass that comes
+ * to lie over one empties everything still on it into the hopper and is gone.
  */
 @EventBusSubscriber(modid = HarmontideMod.MODID)
 public class Carcass extends Entity {
@@ -161,6 +164,7 @@ public class Carcass extends Entity {
         if (!(dead.level() instanceof ServerLevel level) || !HarmontideConfig.foodWeb() || !KINDS.containsKey(dead.getType()) || dead.isOnFire()) return;
         DamageSource src = event.getSource();
         if (src.getEntity() instanceof Player || event.isRecentlyHit() || dead.hasCustomName()) return;   // players get their loot as ever
+        if (hopperBelow(level, dead.blockPosition()) != null) return;                               // a mob farm: its drops go down the hopper as ever
         if (of(level, dead) != null) event.setCanceled(true);
     }
 
@@ -182,11 +186,16 @@ public class Carcass extends Entity {
      * still on it (none once only bones are left), and a bone. The carcass is gone. What it gave.
      */
     public List<ItemStack> butcher(RandomSource r) {
+        return this.butcher(r, false);
+    }
+
+    /** With {@code whole}, all the meat that's left rather than a share of it (a hopper takes everything). */
+    public List<ItemStack> butcher(RandomSource r, boolean whole) {
         Kind k = this.kind();
         List<ItemStack> out = new java.util.ArrayList<>();
         if (k != null) {
             int left = this.meat();
-            int meat = left <= 0 ? 0 : (left + 1) / 2 + r.nextInt(left - (left + 1) / 2 + 1);
+            int meat = left <= 0 ? 0 : whole ? left : (left + 1) / 2 + r.nextInt(left - (left + 1) / 2 + 1);
             int rotten = this.stage() == Stage.ROTTING ? (meat + 1) / 2 : 0;
             if (meat - rotten > 0) out.add(new ItemStack(k.meat(), meat - rotten));
             if (rotten > 0) out.add(new ItemStack(Items.ROTTEN_FLESH, rotten));
@@ -247,7 +256,35 @@ public class Carcass extends Entity {
             }
             return;
         }
+        if (this.tickCount % 20 == 0 && level instanceof ServerLevel server && this.intoHopper(server)) return;
         if (this.tickCount % 100 == 0) this.goOff();
+    }
+
+    /**
+     * The hopper this spot drains into: the block itself or one of the three below it, the first that isn't air (or another see-through,
+     * collision-free block, like a carpet-less gap). Null when there is none, or something solid is in the way.
+     */
+    @Nullable
+    public static net.minecraft.world.level.block.entity.HopperBlockEntity hopperBelow(Level level, net.minecraft.core.BlockPos pos) {
+        for (int dy = 0; dy <= 3; dy++) {
+            net.minecraft.core.BlockPos p = pos.below(dy);
+            if (level.getBlockEntity(p) instanceof net.minecraft.world.level.block.entity.HopperBlockEntity hopper) return hopper;
+            if (!level.getBlockState(p).getCollisionShape(level, p).isEmpty()) return null;   // a floor between: nothing falls through
+        }
+        return null;
+    }
+
+    /** Over a hopper: everything still on it goes in (what doesn't fit drops onto it), and it's gone. Whether it did. */
+    public boolean intoHopper(ServerLevel level) {
+        var hopper = hopperBelow(level, this.blockPosition());
+        if (hopper == null) return false;
+        net.minecraft.core.BlockPos at = hopper.getBlockPos();
+        for (ItemStack s : this.butcher(level.getRandom(), true)) {
+            ItemStack rest = net.minecraft.world.level.block.entity.HopperBlockEntity.addItem(null, hopper, s, null);
+            if (!rest.isEmpty()) level.addFreshEntity(new ItemEntity(level, at.getX() + 0.5, at.getY() + 1.1, at.getZ() + 0.5, rest, 0, 0, 0));
+        }
+        this.discard();
+        return true;
     }
 
     /** It goes off with time: rotting after a day, bones after two (or once picked clean), gone after three. */
