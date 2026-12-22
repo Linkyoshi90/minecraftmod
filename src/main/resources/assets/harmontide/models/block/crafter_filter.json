@@ -1,0 +1,95 @@
+{
+  "parent": "minecraft:block/block",
+  "render_type": "minecraft:cutout",
+  "textures": {
+    "particle": "minecraft:block/copper_grate",
+    "grate": "minecraft:block/copper_grate",
+    "base": "minecraft:block/crafter_bottom",
+    "funnel": "minecraft:block/hopper_inside"
+  },
+  "elements": [
+    {
+      "from": [
+        0,
+        0,
+        0
+      ],
+      "to": [
+        16,
+        4,
+        16
+      ],
+      "faces": {
+        "north": {
+          "texture": "#base"
+        },
+        "south": {
+          "texture": "#base"
+        },
+        "east": {
+          "texture": "#base"
+        },
+        "west": {
+          "texture": "#base"
+        },
+        "up": {
+          "texture": "#base"
+        },
+        "down": {
+          "texture": "#base"
+        }
+      }
+    },
+    {
+      "from": [
+        0,
+        4,
+        0
+      ],
+      "to": [
+        16,
+        16,
+        16
+      ],
+      "faces": {
+        "north": {
+          "texture": "#grate",
+          "cullface": "north"
+        },
+        "south": {
+          "texture": "#grate",
+          "cullface": "south"
+        },
+        "east": {
+          "texture": "#grate",
+          "cullface": "east"
+        },
+        "west": {
+          "texture": "#grate",
+          "cullface": "west"
+        },
+        "up": {
+          "texture": "#grate",
+          "cullface": "up"
+        }
+      }
+    },
+    {
+      "from": [
+        3,
+        4,
+        3
+      ],
+      "to": [
+        13,
+        5,
+        13
+      ],
+      "faces": {
+        "up": {
+          "texture": "#funnel"
+        }
+      }
+    }
+  ]
+}

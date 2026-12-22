@@ -228,5 +228,46 @@ def scout_board():
     })
 
 
+
+# --- the crafter filter (2026-12-22, block/CrafterFilterBlock): a copper grate box on a crafter, routing items by query ---------------
+
+def crafter_filter():
+    m = os.path.join(ASSETS, "models")
+    dump(os.path.join(m, "block", "crafter_filter.json"), {
+        "parent": "minecraft:block/block", "render_type": "minecraft:cutout",
+        "textures": {"particle": "minecraft:block/copper_grate", "grate": "minecraft:block/copper_grate", "base": "minecraft:block/crafter_bottom",
+                     "funnel": "minecraft:block/hopper_inside"},
+        "elements": [_box([0, 0, 0], [16, 4, 16], "#base"),
+                     {"from": [0, 4, 0], "to": [16, 16, 16], "faces": {d: {"texture": "#grate", "cullface": d} for d in ("north", "south", "east", "west", "up")}},
+                     _box([3, 4, 3], [13, 5, 13], "#funnel", ("up",))]})
+    dump(os.path.join(ASSETS, "blockstates", "crafter_filter.json"), {"variants": {"": {"model": "harmontide:block/crafter_filter"}}})
+    dump(os.path.join(m, "item", "crafter_filter.json"), {"parent": "harmontide:block/crafter_filter"})
+    dump(os.path.join(DATA, "loot_table", "blocks", "crafter_filter.json"), {"type": "minecraft:block", "pools": [{"rolls": 1, "bonus_rolls": 0,
+        "entries": [{"type": "minecraft:item", "name": "harmontide:crafter_filter"}], "conditions": [{"condition": "minecraft:survives_explosion"}]}]})
+    add_to_tag(os.path.join(RES, "data", "minecraft", "tags", "block", "mineable", "pickaxe.json"), "harmontide:crafter_filter")
+    dump(os.path.join(DATA, "recipe", "crafter_filter.json"), {
+        "type": "minecraft:crafting_shaped", "category": "redstone",
+        "pattern": ["GPG", "GHG"],
+        "key": {"G": {"item": "minecraft:copper_grate"}, "P": {"item": "minecraft:paper"}, "H": {"item": "minecraft:hopper"}},
+        "result": {"id": "harmontide:crafter_filter", "count": 1}})
+    add_lang({
+        "block.harmontide.crafter_filter": "Crafter Filter",
+        "gui.harmontide.crafter_filter.title": "Crafter Filter: which items go into which square",
+        "gui.harmontide.crafter_filter.query": "Query",
+        "gui.harmontide.crafter_filter.hint": "name like '%cheese%' and mod = pamhc2foodcore",
+        "gui.harmontide.crafter_filter.clear": "Clear square",
+        "gui.harmontide.crafter_filter.square": "Square %s",
+        "gui.harmontide.crafter_filter.pick": "Click a square to give it a query",
+        "gui.harmontide.crafter_filter.empty": "No query: nothing goes into this square",
+        "gui.harmontide.crafter_filter.ok": "Reads fine (hold an item to test it)",
+        "gui.harmontide.crafter_filter.takes": "Reads fine: %s would go here",
+        "gui.harmontide.crafter_filter.refuses": "Reads fine: %s would not go here",
+        "gui.harmontide.crafter_filter.error": "Can't read it: %s (at character %s)",
+        "gui.harmontide.crafter_filter.help": "Fields: name, id, mod (or source), tag, type. Operators: = != like (% any, _ one) matches (regex) in (a, b). Join with and, or, not, brackets. 'any' takes everything. Example: tag = c:foods and not id = minecraft:cake",
+        "message.harmontide.crafter_filter.no_crafter": "Put it on top of a crafter",
+    })
+
+
 if __name__ == "__main__":
     scout_board()
+    crafter_filter()

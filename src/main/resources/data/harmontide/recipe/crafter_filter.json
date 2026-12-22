@@ -1,0 +1,23 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "redstone",
+  "pattern": [
+    "GPG",
+    "GHG"
+  ],
+  "key": {
+    "G": {
+      "item": "minecraft:copper_grate"
+    },
+    "P": {
+      "item": "minecraft:paper"
+    },
+    "H": {
+      "item": "minecraft:hopper"
+    }
+  },
+  "result": {
+    "id": "harmontide:crafter_filter",
+    "count": 1
+  }
+}

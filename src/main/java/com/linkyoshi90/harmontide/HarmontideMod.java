@@ -71,6 +71,8 @@ public final class HarmontideMod {
         event.registerBlockEntity(net.neoforged.neoforge.capabilities.Capabilities.ItemHandler.BLOCK, ModBlockEntities.CHEESE_SHELF.get(), (shelf, side) -> shelf.hopperHandler());
         event.registerBlockEntity(net.neoforged.neoforge.capabilities.Capabilities.ItemHandler.BLOCK, ModBlockEntities.MILK_TANK.get(), (tank, side) -> tank.hopperHandler(side));
         event.registerBlockEntity(net.neoforged.neoforge.capabilities.Capabilities.ItemHandler.BLOCK, ModBlockEntities.FRIDGE.get(), (fridge, side) -> fridge.hopperHandler());
+        event.registerBlockEntity(net.neoforged.neoforge.capabilities.Capabilities.ItemHandler.BLOCK, ModBlockEntities.CRAFTER_FILTER.get(),   // into the crafter below, by square
+                (filter, side) -> filter.handler());
         event.registerBlockEntity(net.neoforged.neoforge.capabilities.Capabilities.ItemHandler.BLOCK, ModBlockEntities.POST_BOX.get(),   // comeback letters stay in
                 (box, side) -> side == null ? new net.neoforged.neoforge.items.wrapper.InvWrapper(box) : new net.neoforged.neoforge.items.wrapper.SidedInvWrapper(box, side));
         event.registerBlockEntity(net.neoforged.neoforge.capabilities.Capabilities.ItemHandler.BLOCK, ModBlockEntities.NESTING_BOX.get(), (box, side) -> box.hopperHandler());

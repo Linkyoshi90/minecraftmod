@@ -6956,5 +6956,19 @@
   "message.harmontide.scout_board_full": "Unpack it first",
   "message.harmontide.scout_board_hint": "Right-click it with an empty scout pack to pick where she scouts",
   "message.harmontide.scout_back_failed": "%s is back from %s, but it went badly: she only brought a little",
-  "message.harmontide.wanderer_posted_poor": "A thin parcel from %s arrived in your post box: it went badly out there"
+  "message.harmontide.wanderer_posted_poor": "A thin parcel from %s arrived in your post box: it went badly out there",
+  "block.harmontide.crafter_filter": "Crafter Filter",
+  "gui.harmontide.crafter_filter.title": "Crafter Filter: which items go into which square",
+  "gui.harmontide.crafter_filter.query": "Query",
+  "gui.harmontide.crafter_filter.hint": "name like '%cheese%' and mod = pamhc2foodcore",
+  "gui.harmontide.crafter_filter.clear": "Clear square",
+  "gui.harmontide.crafter_filter.square": "Square %s",
+  "gui.harmontide.crafter_filter.pick": "Click a square to give it a query",
+  "gui.harmontide.crafter_filter.empty": "No query: nothing goes into this square",
+  "gui.harmontide.crafter_filter.ok": "Reads fine (hold an item to test it)",
+  "gui.harmontide.crafter_filter.takes": "Reads fine: %s would go here",
+  "gui.harmontide.crafter_filter.refuses": "Reads fine: %s would not go here",
+  "gui.harmontide.crafter_filter.error": "Can't read it: %s (at character %s)",
+  "gui.harmontide.crafter_filter.help": "Fields: name, id, mod (or source), tag, type. Operators: = != like (% any, _ one) matches (regex) in (a, b). Join with and, or, not, brackets. 'any' takes everything. Example: tag = c:foods and not id = minecraft:cake",
+  "message.harmontide.crafter_filter.no_crafter": "Put it on top of a crafter"
 }

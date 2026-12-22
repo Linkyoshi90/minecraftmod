@@ -188,6 +188,31 @@ public final class ModPayloads {
         }
     }
 
+    /** Server to client: a crafter filter's nine queries, to edit. */
+    public record OpenCrafterFilter(net.minecraft.core.BlockPos pos, java.util.List<String> queries) implements CustomPacketPayload {
+        public static final Type<OpenCrafterFilter> TYPE = new Type<>(HarmontideMod.id("open_crafter_filter"));
+        public static final StreamCodec<ByteBuf, OpenCrafterFilter> CODEC = StreamCodec.composite(net.minecraft.core.BlockPos.STREAM_CODEC, OpenCrafterFilter::pos,
+                ByteBufCodecs.STRING_UTF8.apply(ByteBufCodecs.list(9)), OpenCrafterFilter::queries, OpenCrafterFilter::new);
+
+        @Override
+        public Type<OpenCrafterFilter> type() {
+            return TYPE;
+        }
+    }
+
+    /** Client to server: one square's query on a crafter filter. */
+    public record SetCrafterFilter(net.minecraft.core.BlockPos pos, int square, String query) implements CustomPacketPayload {
+        public static final Type<SetCrafterFilter> TYPE = new Type<>(HarmontideMod.id("set_crafter_filter"));
+        public static final StreamCodec<ByteBuf, SetCrafterFilter> CODEC = StreamCodec.composite(net.minecraft.core.BlockPos.STREAM_CODEC, SetCrafterFilter::pos,
+                ByteBufCodecs.VAR_INT, SetCrafterFilter::square, ByteBufCodecs.stringUtf8(com.linkyoshi90.harmontide.block.CrafterFilterBlockEntity.MAX_LENGTH),
+                SetCrafterFilter::query, SetCrafterFilter::new);
+
+        @Override
+        public Type<SetCrafterFilter> type() {
+            return TYPE;
+        }
+    }
+
     public static void register(RegisterPayloadHandlersEvent event) {
         PayloadRegistrar registrar = event.registrar("1");
         registrar.playToClient(BedCallStage.TYPE, BedCallStage.CODEC, (payload, context) -> BedCallScreen.setStage(payload.stage()));
@@ -206,6 +231,12 @@ public final class ModPayloads {
                 com.linkyoshi90.harmontide.client.ScoutBoardScreen.open(payload.entries(), payload.hand(), payload.current())));
         registrar.playToServer(ChooseScout.TYPE, ChooseScout.CODEC, (payload, context) -> context.enqueueWork(() -> {
             if (context.player() instanceof ServerPlayer player) com.linkyoshi90.harmontide.entity.ScoutBoard.choose(player, payload.hand(), payload.id());
+        }));
+        registrar.playToClient(OpenCrafterFilter.TYPE, OpenCrafterFilter.CODEC, (payload, context) -> context.enqueueWork(() ->
+                com.linkyoshi90.harmontide.client.CrafterFilterScreen.open(payload.pos(), payload.queries())));
+        registrar.playToServer(SetCrafterFilter.TYPE, SetCrafterFilter.CODEC, (payload, context) -> context.enqueueWork(() -> {
+            if (context.player() instanceof ServerPlayer player)
+                com.linkyoshi90.harmontide.block.CrafterFilterBlock.setQuery(player, payload.pos(), payload.square(), payload.query());
         }));
         registrar.playToServer(AirStep.TYPE, AirStep.CODEC, (payload, context) -> context.enqueueWork(() -> {
             if (context.player() instanceof ServerPlayer player) com.linkyoshi90.harmontide.entity.Traversal.airStep(player);

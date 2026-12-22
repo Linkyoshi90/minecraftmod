@@ -1,0 +1,7 @@
+{
+  "replace": false,
+  "values": [
+    "#c:buckets/milk",
+    "harmontide:holstaur_milk"
+  ]
+}

@@ -170,6 +170,12 @@ public final class ModBlocks {
     public static final DeferredBlock<com.linkyoshi90.harmontide.block.ScoutBoardBlock> SCOUT_BOARD = BLOCKS.registerBlock("scout_board",
             com.linkyoshi90.harmontide.block.ScoutBoardBlock::new,
             BlockBehaviour.Properties.of().mapColor(MapColor.WOOD).strength(1.5F).sound(SoundType.WOOD).noOcclusion().ignitedByLava());
+    /** Sits on a crafter, routing each item into the square whose query it matches (block/CrafterFilterBlock). */
+    public static final DeferredBlock<com.linkyoshi90.harmontide.block.CrafterFilterBlock> CRAFTER_FILTER = BLOCKS.registerBlock("crafter_filter",
+            com.linkyoshi90.harmontide.block.CrafterFilterBlock::new,
+            BlockBehaviour.Properties.of().mapColor(MapColor.COLOR_ORANGE).strength(3.0F, 6.0F).sound(SoundType.COPPER_GRATE).noOcclusion()
+                    .requiresCorrectToolForDrops().isValidSpawn((s, l, p, e) -> false).isRedstoneConductor((s, l, p) -> false)
+                    .isSuffocating((s, l, p) -> false).isViewBlocking((s, l, p) -> false));
     /** A village's market stall (block/MarketStallBlock). */
     public static final DeferredBlock<com.linkyoshi90.harmontide.block.MarketStallBlock> MARKET_STALL = BLOCKS.registerBlock("market_stall",
             com.linkyoshi90.harmontide.block.MarketStallBlock::new,

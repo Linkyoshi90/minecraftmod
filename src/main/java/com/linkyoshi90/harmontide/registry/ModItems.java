@@ -257,6 +257,7 @@ public final class ModItems {
     public static final DeferredItem<BlockItem> MAILBOX = ITEMS.registerSimpleBlockItem(ModBlocks.MAILBOX);
     public static final DeferredItem<BlockItem> POST_BOX = ITEMS.registerSimpleBlockItem(ModBlocks.POST_BOX);
     public static final DeferredItem<BlockItem> SCOUT_BOARD = ITEMS.registerSimpleBlockItem(ModBlocks.SCOUT_BOARD);
+    public static final DeferredItem<BlockItem> CRAFTER_FILTER = ITEMS.registerSimpleBlockItem(ModBlocks.CRAFTER_FILTER);
     /** Sends a friend off for good (entity/Wanderers); becomes her comeback letter. */
     public static final DeferredItem<com.linkyoshi90.harmontide.item.ForeverScoutPackItem> FOREVER_SCOUT_PACK = ITEMS.register("forever_scout_pack",
             () -> new com.linkyoshi90.harmontide.item.ForeverScoutPackItem(new Item.Properties().stacksTo(16)));
