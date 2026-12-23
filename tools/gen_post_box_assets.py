@@ -268,6 +268,41 @@ def crafter_filter():
     })
 
 
+def uncrafter():
+    """The uncrafter (2026-12-23): a crafter's body with a stonecutter's saw on top."""
+    m = os.path.join(ASSETS, "models")
+    for lit in ("", "_triggered"):
+        dump(os.path.join(m, "block", "uncrafter" + lit + ".json"), {
+            "parent": "minecraft:block/block",
+            "textures": {"particle": "minecraft:block/crafter_east", "side": "minecraft:block/crafter_east", "back": "minecraft:block/crafter_west",
+                         "front": "minecraft:block/crafter_north" + ("_crafting" if lit else ""), "bottom": "minecraft:block/crafter_bottom",
+                         "top": "minecraft:block/stonecutter_top", "saw": "minecraft:block/stonecutter_saw"},
+            "elements": [{"from": [0, 0, 0], "to": [16, 14, 16], "faces": {
+                              "north": {"texture": "#front", "uv": [0, 2, 16, 16], "cullface": "north"}, "south": {"texture": "#back", "uv": [0, 2, 16, 16], "cullface": "south"},
+                              "east": {"texture": "#side", "uv": [0, 2, 16, 16], "cullface": "east"}, "west": {"texture": "#side", "uv": [0, 2, 16, 16], "cullface": "west"},
+                              "down": {"texture": "#bottom", "cullface": "down"}, "up": {"texture": "#top"}}},
+                         {"from": [1, 9, 8], "to": [15, 16, 8], "shade": False,
+                          "faces": {"north": {"texture": "#saw", "uv": [1, 9, 15, 16]}, "south": {"texture": "#saw", "uv": [15, 9, 1, 16]}}}]})
+    dump(os.path.join(ASSETS, "blockstates", "uncrafter.json"), {"variants": {
+        f"facing={f},triggered={t}": {"model": "harmontide:block/uncrafter" + ("_triggered" if t == "true" else ""), **({"y": r} if r else {})}
+        for f, r in (("north", 0), ("east", 90), ("south", 180), ("west", 270)) for t in ("false", "true")}})
+    dump(os.path.join(m, "item", "uncrafter.json"), {"parent": "harmontide:block/uncrafter"})
+    dump(os.path.join(DATA, "loot_table", "blocks", "uncrafter.json"), {"type": "minecraft:block", "pools": [{"rolls": 1, "bonus_rolls": 0,
+        "entries": [{"type": "minecraft:item", "name": "harmontide:uncrafter"}], "conditions": [{"condition": "minecraft:survives_explosion"}]}]})
+    add_to_tag(os.path.join(RES, "data", "minecraft", "tags", "block", "mineable", "pickaxe.json"), "harmontide:uncrafter")
+    dump(os.path.join(DATA, "recipe", "uncrafter.json"), {
+        "type": "minecraft:crafting_shaped", "category": "redstone",
+        "pattern": ["ISI", "ICI", "IRI"],
+        "key": {"I": {"item": "minecraft:iron_ingot"}, "S": {"item": "minecraft:stonecutter"}, "C": {"item": "minecraft:crafting_table"},
+                "R": {"item": "minecraft:redstone"}},
+        "result": {"id": "harmontide:uncrafter", "count": 1}})
+    add_lang({
+        "block.harmontide.uncrafter": "Uncrafter",
+        "gui.harmontide.uncrafter.redstone": "Runs on redstone",
+    })
+
+
 if __name__ == "__main__":
     scout_board()
     crafter_filter()
+    uncrafter()

@@ -6970,5 +6970,11 @@
   "gui.harmontide.crafter_filter.refuses": "Reads fine: %s would not go here",
   "gui.harmontide.crafter_filter.error": "Can't read it: %s (at character %s)",
   "gui.harmontide.crafter_filter.help": "Fields: name, id, mod (or source), tag, type. Operators: = != like (% any, _ one) matches (regex) in (a, b). Join with and, or, not, brackets. 'any' takes everything. Example: tag = c:foods and not id = minecraft:cake",
-  "message.harmontide.crafter_filter.no_crafter": "Put it on top of a crafter"
+  "message.harmontide.crafter_filter.no_crafter": "Put it on top of a crafter",
+  "item.harmontide.cream": "Cream",
+  "item.harmontide.cream.family": "%s Cream",
+  "item.harmontide.yogurt": "Yogurt",
+  "item.harmontide.yogurt.family": "%s Yogurt",
+  "block.harmontide.uncrafter": "Uncrafter",
+  "gui.harmontide.uncrafter.redstone": "Runs on redstone"
 }

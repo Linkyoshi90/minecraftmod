@@ -13,5 +13,8 @@ public final class ModMenus {
 
     public static final DeferredHolder<MenuType<?>, MenuType<FridgeMenu>> FRIDGE = MENUS.register("fridge", () -> new MenuType<>(FridgeMenu::new, FeatureFlags.DEFAULT_FLAGS));
 
+    public static final DeferredHolder<MenuType<?>, MenuType<com.linkyoshi90.harmontide.menu.UncrafterMenu>> UNCRAFTER =
+            MENUS.register("uncrafter", () -> new MenuType<>(com.linkyoshi90.harmontide.menu.UncrafterMenu::new, FeatureFlags.DEFAULT_FLAGS));
+
     private ModMenus() {}
 }

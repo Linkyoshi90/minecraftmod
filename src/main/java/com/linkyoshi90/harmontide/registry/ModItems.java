@@ -258,6 +258,7 @@ public final class ModItems {
     public static final DeferredItem<BlockItem> POST_BOX = ITEMS.registerSimpleBlockItem(ModBlocks.POST_BOX);
     public static final DeferredItem<BlockItem> SCOUT_BOARD = ITEMS.registerSimpleBlockItem(ModBlocks.SCOUT_BOARD);
     public static final DeferredItem<BlockItem> CRAFTER_FILTER = ITEMS.registerSimpleBlockItem(ModBlocks.CRAFTER_FILTER);
+    public static final DeferredItem<BlockItem> UNCRAFTER = ITEMS.registerSimpleBlockItem(ModBlocks.UNCRAFTER);
     /** Sends a friend off for good (entity/Wanderers); becomes her comeback letter. */
     public static final DeferredItem<com.linkyoshi90.harmontide.item.ForeverScoutPackItem> FOREVER_SCOUT_PACK = ITEMS.register("forever_scout_pack",
             () -> new com.linkyoshi90.harmontide.item.ForeverScoutPackItem(new Item.Properties().stacksTo(16)));
@@ -409,6 +410,14 @@ public final class ModItems {
     /** Churned from a bucket of milk (ButterChurnBlock); a little of her family's effects. */
     public static final DeferredItem<com.linkyoshi90.harmontide.item.DairyItem> BUTTER = ITEMS.registerItem("butter",
             props -> new com.linkyoshi90.harmontide.item.DairyItem(props.food(new FoodProperties.Builder().nutrition(2).saturationModifier(0.3F).fast().build())));
+    /** Milk and a bowl (item.DairyBowlRecipe); her family's effects for a little while. Pam's recipes take it as c:cream. */
+    public static final DeferredItem<com.linkyoshi90.harmontide.item.DairyItem> CREAM = ITEMS.registerItem("cream",
+            props -> new com.linkyoshi90.harmontide.item.DairyItem(props.stacksTo(16).craftRemainder(net.minecraft.world.item.Items.BOWL)
+                    .food(new FoodProperties.Builder().nutrition(3).saturationModifier(0.4F).usingConvertsTo(net.minecraft.world.item.Items.BOWL).build())));
+    /** Milk, sugar and a bowl (item.DairyBowlRecipe); her family's effects a while longer. Pam's recipes take it as c:yogurt. */
+    public static final DeferredItem<com.linkyoshi90.harmontide.item.DairyItem> YOGURT = ITEMS.registerItem("yogurt",
+            props -> new com.linkyoshi90.harmontide.item.DairyItem(props.stacksTo(16).craftRemainder(net.minecraft.world.item.Items.BOWL)
+                    .food(new FoodProperties.Builder().nutrition(5).saturationModifier(0.6F).usingConvertsTo(net.minecraft.world.item.Items.BOWL).build())));
     /** Milk, sugar, snow and a bowl (item.IceCreamRecipe). */
     public static final DeferredItem<com.linkyoshi90.harmontide.item.DairyItem> ICE_CREAM = ITEMS.registerItem("ice_cream",
             props -> new com.linkyoshi90.harmontide.item.DairyItem(props.stacksTo(16).food(new FoodProperties.Builder().nutrition(5).saturationModifier(0.4F).alwaysEdible()

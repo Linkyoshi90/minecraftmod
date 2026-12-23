@@ -1,0 +1,34 @@
+{
+  "variants": {
+    "facing=north,triggered=false": {
+      "model": "harmontide:block/uncrafter"
+    },
+    "facing=north,triggered=true": {
+      "model": "harmontide:block/uncrafter_triggered"
+    },
+    "facing=east,triggered=false": {
+      "model": "harmontide:block/uncrafter",
+      "y": 90
+    },
+    "facing=east,triggered=true": {
+      "model": "harmontide:block/uncrafter_triggered",
+      "y": 90
+    },
+    "facing=south,triggered=false": {
+      "model": "harmontide:block/uncrafter",
+      "y": 180
+    },
+    "facing=south,triggered=true": {
+      "model": "harmontide:block/uncrafter_triggered",
+      "y": 180
+    },
+    "facing=west,triggered=false": {
+      "model": "harmontide:block/uncrafter",
+      "y": 270
+    },
+    "facing=west,triggered=true": {
+      "model": "harmontide:block/uncrafter_triggered",
+      "y": 270
+    }
+  }
+}

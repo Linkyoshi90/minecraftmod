@@ -3,7 +3,6 @@ package com.linkyoshi90.harmontide.client;
 import com.linkyoshi90.harmontide.HarmontideMod;
 import com.linkyoshi90.harmontide.entity.BedCall;
 import com.linkyoshi90.harmontide.network.ModPayloads;
-import net.minecraft.client.Minecraft;
 import net.minecraft.client.gui.components.Button;
 import net.minecraft.client.gui.components.EditBox;
 import net.minecraft.client.gui.components.events.GuiEventListener;
@@ -11,7 +10,6 @@ import net.minecraft.client.gui.screens.InBedChatScreen;
 import net.minecraft.client.gui.screens.Screen;
 import net.minecraft.client.player.LocalPlayer;
 import net.minecraft.network.chat.Component;
-import net.minecraft.world.entity.player.ChatVisiblity;
 import net.neoforged.api.distmarker.Dist;
 import net.neoforged.bus.api.SubscribeEvent;
 import net.neoforged.fml.common.EventBusSubscriber;
@@ -32,9 +30,6 @@ public final class BedCallScreen {
     private static int stage = BedCall.NONE;
     /** He asked the bed screen to hide the message log. The buttons stay. */
     private static boolean hideChat;
-    /** The visibility he had before this frame hid the log, so it is put back. */
-    @Nullable
-    private static ChatVisiblity stashed;
     @Nullable
     private static Button leave;
     @Nullable
@@ -69,29 +64,21 @@ public final class BedCallScreen {
         refresh();
     }
 
+    /**
+     * With the log hidden, the bed screen draws only its buttons: Leave Bed, Skip Night and Show Chat. His chat setting is never touched.
+     * (It used to be set to Hidden for each frame, but the vanilla bed screen then draws nothing but Leave Bed, so Show Chat vanished
+     * and the log stayed hidden for the rest of the session.)
+     */
     @SubscribeEvent
     public static void onRender(ScreenEvent.Render.Pre event) {
-        restoreChat();
         if (!(event.getScreen() instanceof InBedChatScreen)) return;
         refresh();
         hideInput(event.getScreen());
         if (!hideChat) return;
-        var option = Minecraft.getInstance().options.chatVisibility();
-        stashed = option.get();
-        if (stashed != ChatVisiblity.HIDDEN) option.set(ChatVisiblity.HIDDEN);
-    }
-
-    @SubscribeEvent
-    public static void onRenderPost(ScreenEvent.Render.Post event) {
-        restoreChat();
-    }
-
-    /** The log is hidden only for the bed screen's own draw. His setting is put back the moment that draw is over. */
-    private static void restoreChat() {
-        if (stashed == null) return;
-        var option = Minecraft.getInstance().options.chatVisibility();
-        if (option.get() != stashed) option.set(stashed);
-        stashed = null;
+        event.setCanceled(true);
+        for (Button button : new Button[] {leave, skip, chat}) {
+            if (button != null && button.visible) button.render(event.getGuiGraphics(), event.getMouseX(), event.getMouseY(), event.getPartialTick());
+        }
     }
 
     /** The text box is part of the bed screen, not the message log. Hide it with the log. The buttons stay. */
@@ -116,6 +103,5 @@ public final class BedCallScreen {
     public static void onLogout(ClientPlayerNetworkEvent.LoggingOut event) {
         stage = BedCall.NONE;
         hideChat = false;
-        restoreChat();
     }
 }

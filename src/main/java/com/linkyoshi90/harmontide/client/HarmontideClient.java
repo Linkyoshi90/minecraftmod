@@ -108,6 +108,7 @@ public final class HarmontideClient {
     @SubscribeEvent
     public static void registerScreens(net.neoforged.neoforge.client.event.RegisterMenuScreensEvent event) {
         event.register(com.linkyoshi90.harmontide.registry.ModMenus.FRIDGE.get(), net.minecraft.client.gui.screens.inventory.ContainerScreen::new);
+        event.register(com.linkyoshi90.harmontide.registry.ModMenus.UNCRAFTER.get(), UncrafterScreen::new);
     }
 
     @SubscribeEvent

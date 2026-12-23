@@ -63,6 +63,9 @@ public final class ModBlockEntities {
     public static final DeferredHolder<BlockEntityType<?>, BlockEntityType<com.linkyoshi90.harmontide.block.CrafterFilterBlockEntity>> CRAFTER_FILTER =
             BLOCK_ENTITIES.register("crafter_filter", () -> BlockEntityType.Builder.of(com.linkyoshi90.harmontide.block.CrafterFilterBlockEntity::new,
                     ModBlocks.CRAFTER_FILTER.get()).build(null));
+    public static final DeferredHolder<BlockEntityType<?>, BlockEntityType<com.linkyoshi90.harmontide.block.UncrafterBlockEntity>> UNCRAFTER =
+            BLOCK_ENTITIES.register("uncrafter", () -> BlockEntityType.Builder.of(com.linkyoshi90.harmontide.block.UncrafterBlockEntity::new,
+                    ModBlocks.UNCRAFTER.get()).build(null));
     public static final DeferredHolder<BlockEntityType<?>, BlockEntityType<com.linkyoshi90.harmontide.block.PostBoxBlockEntity>> POST_BOX =
             BLOCK_ENTITIES.register("post_box", () -> BlockEntityType.Builder.of(com.linkyoshi90.harmontide.block.PostBoxBlockEntity::new,
                     ModBlocks.POST_BOX.get()).build(null));

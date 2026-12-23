@@ -146,7 +146,9 @@ public class PostAndReturnTests {
         BedRespawn data = BedRespawn.get(helper.getLevel().getServer());
         check(data.isWaiting(id), "and waits to come back at her friend's bed");
         helper.runAfterDelay(40, () -> {
-            var dropped = helper.getLevel().getEntitiesOfClass(ItemEntity.class, friend.getBoundingBox().inflate(4));
+            // only this test's ground, and never a merfolk scale: a mermaid in a test running alongside sheds them when hurt
+            var dropped = helper.getLevel().getEntitiesOfClass(ItemEntity.class, friend.getBoundingBox().inflate(4).intersect(helper.getBounds()),
+                    e -> !e.getItem().is(com.linkyoshi90.harmontide.registry.ModItems.MERFOLK_SCALE.get()));
             check(dropped.isEmpty(), "she drops nothing where she fell: " + dropped.stream().map(e -> e.getItem().toString()).toList());
             data.respawnDue(helper.getLevel().getServer());
             check(helper.getLevel().getEntity(id) instanceof AbstractMonsterGirl back && back.isAlive() && back.getHealth() == back.getMaxHealth()

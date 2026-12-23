@@ -75,6 +75,8 @@ public final class HarmontideMod {
                 (filter, side) -> filter.handler());
         event.registerBlockEntity(net.neoforged.neoforge.capabilities.Capabilities.ItemHandler.BLOCK, ModBlockEntities.POST_BOX.get(),   // comeback letters stay in
                 (box, side) -> side == null ? new net.neoforged.neoforge.items.wrapper.InvWrapper(box) : new net.neoforged.neoforge.items.wrapper.SidedInvWrapper(box, side));
+        event.registerBlockEntity(net.neoforged.neoforge.capabilities.Capabilities.ItemHandler.BLOCK, ModBlockEntities.UNCRAFTER.get(),   // in to the input, out of the parts
+                (u, side) -> side == null ? new net.neoforged.neoforge.items.wrapper.InvWrapper(u) : new net.neoforged.neoforge.items.wrapper.SidedInvWrapper(u, side));
         event.registerBlockEntity(net.neoforged.neoforge.capabilities.Capabilities.ItemHandler.BLOCK, ModBlockEntities.NESTING_BOX.get(), (box, side) -> box.hopperHandler());
         for (var holder : ModGirls.TYPES.values()) {
             event.registerEntity(net.neoforged.neoforge.capabilities.Capabilities.ItemHandler.ENTITY, holder.get(),

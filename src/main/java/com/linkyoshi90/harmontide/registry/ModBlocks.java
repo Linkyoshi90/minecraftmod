@@ -170,6 +170,10 @@ public final class ModBlocks {
     public static final DeferredBlock<com.linkyoshi90.harmontide.block.ScoutBoardBlock> SCOUT_BOARD = BLOCKS.registerBlock("scout_board",
             com.linkyoshi90.harmontide.block.ScoutBoardBlock::new,
             BlockBehaviour.Properties.of().mapColor(MapColor.WOOD).strength(1.5F).sound(SoundType.WOOD).noOcclusion().ignitedByLava());
+    /** Takes crafted things apart on a redstone pulse, losing some of the parts (block/UncrafterBlock). */
+    public static final DeferredBlock<com.linkyoshi90.harmontide.block.UncrafterBlock> UNCRAFTER = BLOCKS.registerBlock("uncrafter",
+            com.linkyoshi90.harmontide.block.UncrafterBlock::new,
+            BlockBehaviour.Properties.of().mapColor(MapColor.STONE).strength(3.5F).sound(SoundType.METAL).requiresCorrectToolForDrops());
     /** Sits on a crafter, routing each item into the square whose query it matches (block/CrafterFilterBlock). */
     public static final DeferredBlock<com.linkyoshi90.harmontide.block.CrafterFilterBlock> CRAFTER_FILTER = BLOCKS.registerBlock("crafter_filter",
             com.linkyoshi90.harmontide.block.CrafterFilterBlock::new,

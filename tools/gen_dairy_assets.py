@@ -128,6 +128,17 @@ icon("ice_cream", [
     ".bBBBBBBBBBBBBb.", "..bBBBBBBBBBBb..", "...bBBBBBBBBb...", "....bbbbbbbb....", "................", "................", "................", "................"],
      dict(p="#e88aa8", P="#f8b8cc", w="#e8e0d0", W="#fbf6ea", b="#7a4a24", B="#a87a4a"))
 
+# cream and yogurt (2026-12-23): a wooden bowl, cream white and runny, yogurt thick with a curl on top
+BOWL = ["................", "................", "................", "................", "................"]
+icon("cream", BOWL + [
+    "....cccccccc....", "..cCCCCCCCCCCc..", ".bbbbbbbbbbbbbb.", ".bBBBBBBBBBBBBb.", "..bBBBBBBBBBBb..", "...bBBBBBBBBb...", "....bbbbbbbb....",
+    "................", "................", "................", "................"],
+     dict(c="#f2ecdc", C="#fffbf0", b="#7a4a24", B="#a87a4a"))
+icon("yogurt", ["................", "................", "................", "................", "......yy........", ".....yYYy.......",
+    "...yyYYYYyyy....", "..yYYYYYYYYYYy..", ".bbbbbbbbbbbbbb.", ".bBBBBBBBBBBBBb.", "..bBBBBBBBBBBb..", "...bBBBBBBBBb...", "....bbbbbbbb....",
+    "................", "................", "................"],
+     dict(y="#e8e4f0", Y="#faf8ff", b="#7a4a24", B="#a87a4a"))
+
 # --- butter churn -------------------------------------------------------------------------------------------------------
 churn = {"particle": "harmontide:block/churn_wood", "wood": "harmontide:block/churn_wood", "top": "harmontide:block/churn_top",
          "band": "minecraft:block/iron_block", "stick": "minecraft:block/stripped_oak_log"}
@@ -183,7 +194,7 @@ state("fridge", {"variants": {f"facing={f},open={o}": {"model": "harmontide:bloc
 for name, item_model in (("butter_churn", None), ("cheese_shelf", "cheese_shelf_item"), ("milk_tank", "milk_tank_4"), ("fridge", None)):
     block_item(name, item_model)
     loot(name)
-for name in ("butter", "ice_cream"):
+for name in ("butter", "ice_cream", "cream", "yogurt"):
     plain_item(name)
 
 # --- the umbrella: a 2D icon in the inventory, open over its holder's head in hand ----------------------------------------------
@@ -223,6 +234,8 @@ shaped("cheese_shelf", ["WWW", "S S", "WBW"], dict(W="#minecraft:wooden_slabs", 
 shaped("milk_tank", ["IGI", "GBG", "IGI"], dict(I="minecraft:iron_ingot", G="minecraft:glass", B="minecraft:bucket"))
 shaped("fridge", ["III", "ICI", "IPI"], dict(I="minecraft:iron_ingot", C="#c:chests", P="minecraft:packed_ice"))
 dump(os.path.join(DATA, "recipe", "ice_cream.json"), {"type": "harmontide:ice_cream", "category": "misc"})
+for name in ("cream", "yogurt"):                                  # item.DairyBowlRecipe: milk and bowls (and sugar, for yogurt)
+    dump(os.path.join(DATA, "recipe", name + ".json"), {"type": "harmontide:" + name, "category": "misc"})
 tag_add(os.path.join(MC, "axe.json"), ["harmontide:butter_churn", "harmontide:cheese_shelf"])
 tag_add(os.path.join(MC, "pickaxe.json"), ["harmontide:milk_tank", "harmontide:fridge"])
 CTAGS = os.path.join(I.RES, "data", "c", "tags", "item")
@@ -230,6 +243,11 @@ for t in ("foods/butter", "butter", "butters"):                   # other mods' 
     tag_add(os.path.join(CTAGS, t + ".json"), ["harmontide:butter"])
 for t in ("foods/cheese", "cheese", "cheeses"):
     tag_add(os.path.join(CTAGS, t + ".json"), ["harmontide:cheese"])
+# Pam's HarvestCraft 2 asks for these tags (pamhc2foodcore, 1.21.1): any milk, cream, yogurt or ice cream of ours works there
+tag_add(os.path.join(CTAGS, "milk.json"), ["#c:buckets/milk", "harmontide:holstaur_milk"])
+for t in ("cream", "yogurt"):
+    tag_add(os.path.join(CTAGS, t + ".json"), ["harmontide:" + t])
+tag_add(os.path.join(CTAGS, "icecream.json"), ["harmontide:ice_cream"])
 advancement("first_milk", "harmontide:bovid_milk")
 advancement("churned", "harmontide:butter")
 advancement("hard_cheese", "harmontide:cheese", "goal")
@@ -240,6 +258,7 @@ lang = {
     "block.harmontide.butter_churn": "Butter Churn", "block.harmontide.cheese_shelf": "Cheese Shelf", "block.harmontide.milk_tank": "Milk Tank",
     "block.harmontide.fridge": "Fridge", "item.harmontide.butter": "Butter", "item.harmontide.butter.family": "%s Butter",
     "item.harmontide.ice_cream": "Ice Cream", "item.harmontide.ice_cream.family": "%s Ice Cream", "item.harmontide.cheese.family": "%s Cheese",
+    "item.harmontide.cream": "Cream", "item.harmontide.cream.family": "%s Cream", "item.harmontide.yogurt": "Yogurt", "item.harmontide.yogurt.family": "%s Yogurt",
     "item.harmontide.cheese.soft": "Soft Cheese", "item.harmontide.cheese.firm": "Firm Cheese", "item.harmontide.cheese.hard": "Hard Cheese",
     "item.harmontide.cheese.soft.family": "Soft %s Cheese", "item.harmontide.cheese.firm.family": "Firm %s Cheese", "item.harmontide.cheese.hard.family": "Hard %s Cheese",
     "item.harmontide.cheese.aging": "Ages on a cheese shelf underground", "item.harmontide.homemade_meal.family": "Home-Cooked Meal with %s Dairy",

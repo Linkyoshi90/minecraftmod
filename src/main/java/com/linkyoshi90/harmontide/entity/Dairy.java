@@ -54,7 +54,7 @@ public final class Dairy {
     /** How long a meal flavours her milk, and how many flavours it holds. */
     public static final int DIET_TICKS = 24000, DIET_KINDS = 2;
     /** Seconds of effect from each dairy food (a bucket gives FamilyMilkItem.EFFECT_TICKS). */
-    public static final int BUTTER = 45, ICE_CREAM = 90, MEAL = 60, SOFT = 60, FIRM = 180, HARD = 360;
+    public static final int BUTTER = 45, CREAM = 45, YOGURT = 120, ICE_CREAM = 90, MEAL = 60, SOFT = 60, FIRM = 180, HARD = 360;
     /** Ticks a cheese must age underground to turn firm, then hard. */
     public static final int FIRM_AGE = 24000, HARD_AGE = 72000;
     private static final String DIET = "Diet";
@@ -207,6 +207,8 @@ public final class Dairy {
     public static int seconds(ItemStack stack) {
         if (stack.is(ModItems.BUTTER.get())) return BUTTER;
         if (stack.is(ModItems.ICE_CREAM.get())) return ICE_CREAM;
+        if (stack.is(ModItems.CREAM.get())) return CREAM;
+        if (stack.is(ModItems.YOGURT.get())) return YOGURT;
         if (stack.is(ModItems.HOMEMADE_MEAL.get())) return MEAL;
         if (stack.is(ModItems.CHEESE.get())) return switch (hardness(stack)) { case 2 -> HARD; case 1 -> FIRM; default -> SOFT; };
         return 0;
